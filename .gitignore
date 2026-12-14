@@ -60,3 +60,7 @@ Thumbs.db
 *.synctex.gz
 *.tmp
 ~$*
+
+# Private repository preparation notes
+/docs/GITHUB.md
+/docs/GITHUB_PREPARATION.md
