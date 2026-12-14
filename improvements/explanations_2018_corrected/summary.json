@@ -1,0 +1,136 @@
+{
+  "dataset": "2018_corrected",
+  "cohort": {
+    "rows": 50000,
+    "attack_rows": 1723,
+    "capture_days": [
+      "2018-02-21",
+      "2018-02-22",
+      "2018-02-23",
+      "2018-02-28",
+      "2018-03-01",
+      "2018-03-02"
+    ],
+    "sample_keys_sha256": "2977f256ed1e2b3c6bed5980254dfa430e3ba142c4a478f310229bbb89796d7b",
+    "source_crc32": {
+      "Wednesday-21-02-2018.csv": "d485a089",
+      "Thursday-22-02-2018.csv": "41f6b62e",
+      "Friday-23-02-2018.csv": "04bf895f",
+      "Wednesday-28-02-2018.csv": "2d1fc1d0",
+      "Thursday-01-03-2018.csv": "c7b771ed",
+      "Friday-02-03-2018.csv": "1ddc33bc"
+    }
+  },
+  "interpretation": "Top-three positive model attributions plus raw contextual p05/p95 evidence; unassigned allowed. Descriptive compatibility is not causal explanation accuracy.",
+  "controls": "128 held-out benign feature vectors per scenario; synthetic feature-space checks, not injected packet traces",
+  "models": {
+    "isolation_forest": {
+      "features": [
+        "prior_flow_count",
+        "unique_dst_ip_count",
+        "unique_dst_port_count"
+      ],
+      "summary": {
+        "context_alerts": 10756,
+        "assigned": 10417,
+        "eligible_attack_alerts": 7701,
+        "descriptively_compatible": 7679
+      },
+      "stability": {
+        "joint_alert_pairs": 21069,
+        "alert_union_pairs": 21955,
+        "alert_jaccard": 0.9596447278524254,
+        "same_category": 0.9754141155251792,
+        "top_feature_jaccard": 1.0
+      },
+      "controls": {
+        "payload_volume": {
+          "rows": 640,
+          "original_alerts": 10,
+          "modified_alerts": 10,
+          "new_alerts": 0,
+          "expected_category_with_alert": 0
+        },
+        "packet_dynamics": {
+          "rows": 640,
+          "original_alerts": 10,
+          "modified_alerts": 10,
+          "new_alerts": 0,
+          "expected_category_with_alert": 0
+        },
+        "connection_frequency": {
+          "rows": 640,
+          "original_alerts": 10,
+          "modified_alerts": 638,
+          "new_alerts": 628,
+          "expected_category_with_alert": 638
+        },
+        "destination_diversity": {
+          "rows": 640,
+          "original_alerts": 10,
+          "modified_alerts": 640,
+          "new_alerts": 630,
+          "expected_category_with_alert": 640
+        }
+      }
+    },
+    "autoencoder": {
+      "features": [
+        "duration_us",
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us",
+        "flow_iat_std_us",
+        "packet_payload_mean_bytes",
+        "prior_flow_count",
+        "unique_dst_ip_count",
+        "unique_dst_port_count"
+      ],
+      "summary": {
+        "context_alerts": 11250,
+        "assigned": 9947,
+        "eligible_attack_alerts": 7715,
+        "descriptively_compatible": 7691
+      },
+      "stability": {
+        "joint_alert_pairs": 19244,
+        "alert_union_pairs": 25756,
+        "alert_jaccard": 0.7471657089610187,
+        "same_category": 0.9667948451465391,
+        "top_feature_jaccard": 0.8131365620453223
+      },
+      "controls": {
+        "payload_volume": {
+          "rows": 640,
+          "original_alerts": 3,
+          "modified_alerts": 570,
+          "new_alerts": 567,
+          "expected_category_with_alert": 71
+        },
+        "packet_dynamics": {
+          "rows": 640,
+          "original_alerts": 3,
+          "modified_alerts": 20,
+          "new_alerts": 17,
+          "expected_category_with_alert": 6
+        },
+        "connection_frequency": {
+          "rows": 640,
+          "original_alerts": 3,
+          "modified_alerts": 513,
+          "new_alerts": 510,
+          "expected_category_with_alert": 511
+        },
+        "destination_diversity": {
+          "rows": 640,
+          "original_alerts": 3,
+          "modified_alerts": 640,
+          "new_alerts": 637,
+          "expected_category_with_alert": 639
+        }
+      }
+    }
+  }
+}

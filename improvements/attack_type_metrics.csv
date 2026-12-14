@@ -1,0 +1,31 @@
+﻿dataset,model,label,rows,global_recall,context_recall
+2018_corrected,isolation_forest,Botnet Ares,1883,0.31619755708975045,0.06107275624004248
+2018_corrected,isolation_forest,DDoS-HOIC,14234,0.9991709990164395,0.9991991007446958
+2018_corrected,isolation_forest,DDoS-LOIC-UDP,19,0.0,0.0
+2018_corrected,isolation_forest,Infiltration - Communication Victim Attacker,3,0.3333333333333333,0.3333333333333333
+2018_corrected,isolation_forest,Infiltration - NMAP Portscan,1169,0.9938408896492728,0.97125748502994
+2018_corrected,isolation_forest,Web Attack - Brute Force,3,0.0,0.0
+2018_corrected,isolation_forest,Web Attack - XSS,2,0.0,0.0
+2018_corrected,autoencoder,Botnet Ares,1883,0.3567711099309613,0.27371216144450344
+2018_corrected,autoencoder,DDoS-HOIC,14234,0.9985668118589294,0.9981031333427005
+2018_corrected,autoencoder,DDoS-LOIC-UDP,19,1.0,1.0
+2018_corrected,autoencoder,Infiltration - Communication Victim Attacker,3,0.3333333333333333,0.3333333333333333
+2018_corrected,autoencoder,Infiltration - NMAP Portscan,1169,0.991616766467066,0.9905902480752781
+2018_corrected,autoencoder,Web Attack - Brute Force,3,0.2,0.0
+2018_corrected,autoencoder,Web Attack - XSS,2,0.4,0.2
+2017_corrected,isolation_forest,Botnet,422,0.006161137440758294,0.004265402843601896
+2017_corrected,isolation_forest,DDoS,52770,1.8950161076369148e-05,1.8950161076369148e-05
+2017_corrected,isolation_forest,Infiltration,22,0.22727272727272724,0.22727272727272724
+2017_corrected,isolation_forest,Infiltration - Portscan,39626,0.9840862060263463,0.9724120526926765
+2017_corrected,isolation_forest,Portscan,88016,0.9980139974550083,0.9978072168696599
+2017_corrected,isolation_forest,Web Attack - Brute Force,43,0.9720930232558139,0.9767441860465116
+2017_corrected,isolation_forest,Web Attack - SQL Injection,8,0.0,0.0
+2017_corrected,isolation_forest,Web Attack - XSS,13,0.9846153846153847,1.0
+2017_corrected,autoencoder,Botnet,422,0.05829383886255925,0.04976303317535545
+2017_corrected,autoencoder,DDoS,52770,0.9999545196134167,0.9998180784536668
+2017_corrected,autoencoder,Infiltration,22,0.8727272727272727,0.8545454545454545
+2017_corrected,autoencoder,Infiltration - Portscan,39626,0.9985565033059103,0.9972442335840105
+2017_corrected,autoencoder,Portscan,88016,0.9986888747500455,0.998216233412107
+2017_corrected,autoencoder,Web Attack - Brute Force,43,0.7813953488372093,0.7813953488372093
+2017_corrected,autoencoder,Web Attack - SQL Injection,8,0.0,0.0
+2017_corrected,autoencoder,Web Attack - XSS,13,0.6,0.6

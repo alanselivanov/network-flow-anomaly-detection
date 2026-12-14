@@ -1,0 +1,138 @@
+{
+  "samples": {
+    "calibration": {
+      "rows": 50000,
+      "attack_rows": 0,
+      "capture_days": [
+        "2018-02-20"
+      ],
+      "sample_keys_sha256": "0acf553d8b1e1cac0b0cb1cb9dadce8da503516b545c080aa9ee8aa72e1504e9",
+      "source_crc32": {
+        "Tuesday-20-02-2018.csv": "e0a48bbb"
+      }
+    },
+    "dev": {
+      "rows": 100000,
+      "attack_rows": 24691,
+      "capture_days": [
+        "2018-02-16"
+      ],
+      "sample_keys_sha256": "6c14db9415c6516a39b686823fbdf436c7ae3f529e18a348a1711a924a320ceb",
+      "source_crc32": {
+        "Friday-16-02-2018.csv": "e9afc9aa"
+      }
+    }
+  },
+  "top_k": 3,
+  "quantiles": [
+    0.05,
+    0.5,
+    0.95
+  ],
+  "history_rule_checks": {
+    "connection_frequency": {
+      "input_counts": {
+        "prior_flow_count": 244,
+        "unique_dst_ip_count": 7,
+        "unique_dst_port_count": 2
+      },
+      "observations": [
+        {
+          "feature": "prior_flow_count",
+          "value": 244.0,
+          "p05": 1.0,
+          "median": 37.0,
+          "p95": 243.0,
+          "direction": "above",
+          "category": "connection_frequency"
+        }
+      ]
+    },
+    "destination_diversity": {
+      "input_counts": {
+        "prior_flow_count": 114,
+        "unique_dst_ip_count": 114,
+        "unique_dst_port_count": 5
+      },
+      "observations": [
+        {
+          "feature": "unique_dst_ip_count",
+          "value": 114.0,
+          "p05": 1.0,
+          "median": 7.0,
+          "p95": 113.0,
+          "direction": "above",
+          "category": "destination_diversity"
+        },
+        {
+          "feature": "unique_dst_port_count",
+          "value": 5.0,
+          "p05": 1.0,
+          "median": 2.0,
+          "p95": 4.0,
+          "direction": "above",
+          "category": "destination_diversity"
+        }
+      ]
+    }
+  },
+  "models": {
+    "isolation_forest": {
+      "alerts_explained_union": 1417,
+      "context_alerts": 757,
+      "context_alerts_with_category": 757,
+      "context_alerts_with_history_observation": 80,
+      "attack_alerts_context": 0,
+      "dos_hulk_alerts_with_packet_dynamics": 0,
+      "context_primary_categories": {
+        "packet_dynamics": 560,
+        "payload_volume": 197
+      },
+      "controlled_scenarios": {
+        "payload_volume": {
+          "rows": 128,
+          "original_alerts": 1,
+          "alerts": 106,
+          "new_alerts": 105,
+          "expected_category_with_alert": 38
+        },
+        "packet_dynamics": {
+          "rows": 128,
+          "original_alerts": 1,
+          "alerts": 0,
+          "new_alerts": 0,
+          "expected_category_with_alert": 0
+        }
+      }
+    },
+    "autoencoder": {
+      "alerts_explained_union": 1185,
+      "context_alerts": 709,
+      "context_alerts_with_category": 643,
+      "context_alerts_with_history_observation": 72,
+      "attack_alerts_context": 1,
+      "dos_hulk_alerts_with_packet_dynamics": 0,
+      "context_primary_categories": {
+        "packet_dynamics": 562,
+        "unassigned": 66,
+        "payload_volume": 81
+      },
+      "controlled_scenarios": {
+        "payload_volume": {
+          "rows": 128,
+          "original_alerts": 1,
+          "alerts": 108,
+          "new_alerts": 107,
+          "expected_category_with_alert": 13
+        },
+        "packet_dynamics": {
+          "rows": 128,
+          "original_alerts": 1,
+          "alerts": 6,
+          "new_alerts": 6,
+          "expected_category_with_alert": 0
+        }
+      }
+    }
+  }
+}

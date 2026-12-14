@@ -1,0 +1,24 @@
+{
+  "dataset": "2018_corrected",
+  "variants": [
+    "flow_log",
+    "history_log"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "sample_counts": {
+    "train": 50000,
+    "calibration": 50000,
+    "dev": 100000,
+    "test": 500000
+  },
+  "alpha": 0.01,
+  "min_count": 1000,
+  "selection": "Highest mean dev recall with global threshold, tie-break AP",
+  "status": "Exploratory refinement following inspection of the original test results"
+}

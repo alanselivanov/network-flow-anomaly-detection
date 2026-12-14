@@ -1,0 +1,5590 @@
+{
+  "seed": 46,
+  "training": {
+    "fit_rows": 45000,
+    "holdout_rows": 5000,
+    "holdout_rule": "flow_start_utc >= cutoff from the last 10% of the ordered train pool",
+    "holdout_start_utc": "2018-02-15T19:39:16.862984",
+    "preprocessing": [
+      "log1p",
+      "StandardScaler fitted on fit rows"
+    ],
+    "max_epochs": 60,
+    "patience": 8,
+    "epochs_run": 60,
+    "best_epoch": 60,
+    "best_holdout_mse": 0.011731582131212753,
+    "history": [
+      {
+        "epoch": 1,
+        "holdout_mse": 0.604866886493562
+      },
+      {
+        "epoch": 2,
+        "holdout_mse": 0.26583902856473685
+      },
+      {
+        "epoch": 3,
+        "holdout_mse": 0.14503457590963567
+      },
+      {
+        "epoch": 4,
+        "holdout_mse": 0.09127674780692066
+      },
+      {
+        "epoch": 5,
+        "holdout_mse": 0.07461288588453813
+      },
+      {
+        "epoch": 6,
+        "holdout_mse": 0.06589990485105464
+      },
+      {
+        "epoch": 7,
+        "holdout_mse": 0.06055330034537118
+      },
+      {
+        "epoch": 8,
+        "holdout_mse": 0.05024762441917915
+      },
+      {
+        "epoch": 9,
+        "holdout_mse": 0.035460597503497476
+      },
+      {
+        "epoch": 10,
+        "holdout_mse": 0.0317471049334611
+      },
+      {
+        "epoch": 11,
+        "holdout_mse": 0.029692418896864217
+      },
+      {
+        "epoch": 12,
+        "holdout_mse": 0.027893428530176623
+      },
+      {
+        "epoch": 13,
+        "holdout_mse": 0.026192698732217055
+      },
+      {
+        "epoch": 14,
+        "holdout_mse": 0.02465594716611077
+      },
+      {
+        "epoch": 15,
+        "holdout_mse": 0.02308522537520049
+      },
+      {
+        "epoch": 16,
+        "holdout_mse": 0.022092555901023683
+      },
+      {
+        "epoch": 17,
+        "holdout_mse": 0.02154115796212381
+      },
+      {
+        "epoch": 18,
+        "holdout_mse": 0.02083599292535923
+      },
+      {
+        "epoch": 19,
+        "holdout_mse": 0.02048887511119524
+      },
+      {
+        "epoch": 20,
+        "holdout_mse": 0.01995273421610194
+      },
+      {
+        "epoch": 21,
+        "holdout_mse": 0.019476781364105116
+      },
+      {
+        "epoch": 22,
+        "holdout_mse": 0.019171801410359013
+      },
+      {
+        "epoch": 23,
+        "holdout_mse": 0.01866141089553388
+      },
+      {
+        "epoch": 24,
+        "holdout_mse": 0.018346752136966835
+      },
+      {
+        "epoch": 25,
+        "holdout_mse": 0.01795197973340943
+      },
+      {
+        "epoch": 26,
+        "holdout_mse": 0.0175304287724293
+      },
+      {
+        "epoch": 27,
+        "holdout_mse": 0.017205396503468105
+      },
+      {
+        "epoch": 28,
+        "holdout_mse": 0.016891322404125667
+      },
+      {
+        "epoch": 29,
+        "holdout_mse": 0.01653078756040273
+      },
+      {
+        "epoch": 30,
+        "holdout_mse": 0.016054145444577478
+      },
+      {
+        "epoch": 31,
+        "holdout_mse": 0.01583351993947929
+      },
+      {
+        "epoch": 32,
+        "holdout_mse": 0.015503851666900673
+      },
+      {
+        "epoch": 33,
+        "holdout_mse": 0.015238687789825057
+      },
+      {
+        "epoch": 34,
+        "holdout_mse": 0.014928476300308318
+      },
+      {
+        "epoch": 35,
+        "holdout_mse": 0.014731424636295867
+      },
+      {
+        "epoch": 36,
+        "holdout_mse": 0.014596282478074712
+      },
+      {
+        "epoch": 37,
+        "holdout_mse": 0.014429605583192449
+      },
+      {
+        "epoch": 38,
+        "holdout_mse": 0.014181831181428092
+      },
+      {
+        "epoch": 39,
+        "holdout_mse": 0.014059678627024428
+      },
+      {
+        "epoch": 40,
+        "holdout_mse": 0.01380144693032264
+      },
+      {
+        "epoch": 41,
+        "holdout_mse": 0.013690030535586758
+      },
+      {
+        "epoch": 42,
+        "holdout_mse": 0.013522568987604277
+      },
+      {
+        "epoch": 43,
+        "holdout_mse": 0.013416621218405814
+      },
+      {
+        "epoch": 44,
+        "holdout_mse": 0.013301455831320494
+      },
+      {
+        "epoch": 45,
+        "holdout_mse": 0.013143888821224232
+      },
+      {
+        "epoch": 46,
+        "holdout_mse": 0.013015256015738098
+      },
+      {
+        "epoch": 47,
+        "holdout_mse": 0.012784744577654501
+      },
+      {
+        "epoch": 48,
+        "holdout_mse": 0.012774871822020877
+      },
+      {
+        "epoch": 49,
+        "holdout_mse": 0.012559975007261644
+      },
+      {
+        "epoch": 50,
+        "holdout_mse": 0.012538050447009282
+      },
+      {
+        "epoch": 51,
+        "holdout_mse": 0.012445592505377894
+      },
+      {
+        "epoch": 52,
+        "holdout_mse": 0.012345492408097817
+      },
+      {
+        "epoch": 53,
+        "holdout_mse": 0.012230802917260706
+      },
+      {
+        "epoch": 54,
+        "holdout_mse": 0.012307502701641677
+      },
+      {
+        "epoch": 55,
+        "holdout_mse": 0.012101242217755518
+      },
+      {
+        "epoch": 56,
+        "holdout_mse": 0.012220590115625101
+      },
+      {
+        "epoch": 57,
+        "holdout_mse": 0.012025373742412042
+      },
+      {
+        "epoch": 58,
+        "holdout_mse": 0.012004220735309865
+      },
+      {
+        "epoch": 59,
+        "holdout_mse": 0.011844294581167519
+      },
+      {
+        "epoch": 60,
+        "holdout_mse": 0.011731582131212753
+      }
+    ]
+  },
+  "score_scaling": {
+    "median": 0.0032016741431673554,
+    "scale": 0.007672588999905677
+  },
+  "calibration": {
+    "global_alerts": 500,
+    "unadjusted_context_alerts": 787,
+    "context_alerts": 500,
+    "offset": 2.058960364566735,
+    "scope_counts": {
+      "global": 1516,
+      "protocol": 4742,
+      "protocol_port": 493742
+    },
+    "threshold_table": [
+      {
+        "protocol": null,
+        "dst_port_group": null,
+        "calibration_rows": 50000,
+        "value": 21.059209695672877
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": null,
+        "calibration_rows": 27757,
+        "value": 24.444193084781954
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": "other",
+        "calibration_rows": 13271,
+        "value": 14.83258086390921
+      },
+      {
+        "protocol": 17,
+        "dst_port_group": null,
+        "calibration_rows": 22079,
+        "value": 16.363682482920918
+      },
+      {
+        "protocol": 17,
+        "dst_port_group": "dns",
+        "calibration_rows": 21647,
+        "value": 4.4532946053626485
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": "web",
+        "calibration_rows": 14462,
+        "value": 31.695395215004194
+      },
+      {
+        "protocol": 17,
+        "dst_port_group": "other",
+        "calibration_rows": 431,
+        "value": null
+      },
+      {
+        "protocol": 1,
+        "dst_port_group": null,
+        "calibration_rows": 81,
+        "value": null
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": "ssh",
+        "calibration_rows": 21,
+        "value": null
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": "ftp",
+        "calibration_rows": 3,
+        "value": null
+      },
+      {
+        "protocol": 17,
+        "dst_port_group": "web",
+        "calibration_rows": 1,
+        "value": null
+      }
+    ]
+  },
+  "global": {
+    "confusion": {
+      "tn": 477612,
+      "fp": 5075,
+      "fn": 17245,
+      "tp": 68
+    },
+    "fpr": 0.01051405983587708,
+    "recall": 0.0039276843990065265,
+    "precision": 0.013221854948473654,
+    "f1": 0.006056287851799074,
+    "roc_auc": 0.7320481574565391,
+    "average_precision": 0.06158793455695065,
+    "attack_prevalence": 0.034626,
+    "by_attack_type": {
+      "Botnet Ares": {
+        "rows": 1883,
+        "detected": 14,
+        "recall": 0.007434944237918215
+      },
+      "DDoS-HOIC": {
+        "rows": 14234,
+        "detected": 0,
+        "recall": 0.0
+      },
+      "DDoS-LOIC-UDP": {
+        "rows": 19,
+        "detected": 19,
+        "recall": 1.0
+      },
+      "Infiltration - Communication Victim Attacker": {
+        "rows": 3,
+        "detected": 0,
+        "recall": 0.0
+      },
+      "Infiltration - NMAP Portscan": {
+        "rows": 1169,
+        "detected": 30,
+        "recall": 0.02566295979469632
+      },
+      "Web Attack - Brute Force": {
+        "rows": 3,
+        "detected": 3,
+        "recall": 1.0
+      },
+      "Web Attack - XSS": {
+        "rows": 2,
+        "detected": 2,
+        "recall": 1.0
+      }
+    }
+  },
+  "context": {
+    "confusion": {
+      "tn": 477585,
+      "fp": 5102,
+      "fn": 16717,
+      "tp": 596
+    },
+    "fpr": 0.010569996705939874,
+    "recall": 0.034424998555998385,
+    "precision": 0.1045981045981046,
+    "f1": 0.05180131241580114,
+    "roc_auc": 0.7320481574565391,
+    "average_precision": 0.06158793455695065,
+    "attack_prevalence": 0.034626,
+    "by_attack_type": {
+      "Botnet Ares": {
+        "rows": 1883,
+        "detected": 14,
+        "recall": 0.007434944237918215
+      },
+      "DDoS-HOIC": {
+        "rows": 14234,
+        "detected": 0,
+        "recall": 0.0
+      },
+      "DDoS-LOIC-UDP": {
+        "rows": 19,
+        "detected": 19,
+        "recall": 1.0
+      },
+      "Infiltration - Communication Victim Attacker": {
+        "rows": 3,
+        "detected": 1,
+        "recall": 0.3333333333333333
+      },
+      "Infiltration - NMAP Portscan": {
+        "rows": 1169,
+        "detected": 560,
+        "recall": 0.47904191616766467
+      },
+      "Web Attack - Brute Force": {
+        "rows": 3,
+        "detected": 0,
+        "recall": 0.0
+      },
+      "Web Attack - XSS": {
+        "rows": 2,
+        "detected": 2,
+        "recall": 1.0
+      }
+    }
+  },
+  "mcnemar_benign": {
+    "global_only": 1709,
+    "context_only": 1736,
+    "exact_mcnemar_p": 0.6577904062256379
+  },
+  "sensitivity": [
+    {
+      "alpha": 0.005,
+      "min_count": 1000,
+      "global_fpr": 0.00594588211408221,
+      "context_fpr": 0.005722134633831033,
+      "global_recall": 0.0034656038814763475,
+      "context_recall": 0.004389764916536707,
+      "global_calibration_alerts": 250,
+      "context_calibration_alerts": 250
+    },
+    {
+      "alpha": 0.02,
+      "min_count": 1000,
+      "global_fpr": 0.020655207204668864,
+      "context_fpr": 0.01989488011900051,
+      "global_recall": 0.03546467972044129,
+      "context_recall": 0.0375440420493271,
+      "global_calibration_alerts": 1000,
+      "context_calibration_alerts": 1000
+    },
+    {
+      "alpha": 0.01,
+      "min_count": 500,
+      "global_fpr": 0.01051405983587708,
+      "context_fpr": 0.010569996705939874,
+      "global_recall": 0.0039276843990065265,
+      "context_recall": 0.034424998555998385,
+      "global_calibration_alerts": 500,
+      "context_calibration_alerts": 500
+    },
+    {
+      "alpha": 0.01,
+      "min_count": 2000,
+      "global_fpr": 0.01051405983587708,
+      "context_fpr": 0.010569996705939874,
+      "global_recall": 0.0039276843990065265,
+      "context_recall": 0.034424998555998385,
+      "global_calibration_alerts": 500,
+      "context_calibration_alerts": 500
+    }
+  ],
+  "explanation_agreement": {
+    "eligible_attack_alerts": 53,
+    "compatible_alerts": 53,
+    "category_assigned": 469
+  },
+  "controlled": {
+    "payload_volume": {
+      "rows": 128,
+      "original_alerts": 1,
+      "alerts": 120,
+      "new_alerts": 119,
+      "expected_category_with_alert": 66
+    },
+    "packet_dynamics": {
+      "rows": 128,
+      "original_alerts": 1,
+      "alerts": 1,
+      "new_alerts": 0,
+      "expected_category_with_alert": 1
+    }
+  },
+  "fit_seconds": 6.754029200004879,
+  "score_seconds": 0.36416279996046796,
+  "explanation_seconds": 0.02030870004091412,
+  "block_deltas": [
+    [
+      -1.0,
+      0.0
+    ],
+    [
+      -3.0,
+      0.0
+    ],
+    [
+      -2.0,
+      0.0
+    ],
+    [
+      -4.0,
+      0.0
+    ],
+    [
+      19.0,
+      0.0
+    ],
+    [
+      9.0,
+      0.0
+    ],
+    [
+      3.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      8.0,
+      0.0
+    ],
+    [
+      8.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -2.0,
+      0.0
+    ],
+    [
+      5.0,
+      0.0
+    ],
+    [
+      8.0,
+      0.0
+    ],
+    [
+      6.0,
+      0.0
+    ],
+    [
+      -5.0,
+      0.0
+    ],
+    [
+      3.0,
+      0.0
+    ],
+    [
+      11.0,
+      0.0
+    ],
+    [
+      5.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      -2.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -4.0,
+      0.0
+    ],
+    [
+      3.0,
+      0.0
+    ],
+    [
+      -7.0,
+      0.0
+    ],
+    [
+      3.0,
+      0.0
+    ],
+    [
+      -7.0,
+      0.0
+    ],
+    [
+      3.0,
+      0.0
+    ],
+    [
+      6.0,
+      -1.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      3.0,
+      0.0
+    ],
+    [
+      13.0,
+      0.0
+    ],
+    [
+      3.0,
+      0.0
+    ],
+    [
+      -3.0,
+      0.0
+    ],
+    [
+      4.0,
+      0.0
+    ],
+    [
+      2.0,
+      0.0
+    ],
+    [
+      5.0,
+      0.0
+    ],
+    [
+      -2.0,
+      0.0
+    ],
+    [
+      4.0,
+      0.0
+    ],
+    [
+      9.0,
+      0.0
+    ],
+    [
+      -1.0,
+      0.0
+    ],
+    [
+      -1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -23.0,
+      0.0
+    ],
+    [
+      -3.0,
+      0.0
+    ],
+    [
+      -2.0,
+      0.0
+    ],
+    [
+      -4.0,
+      0.0
+    ],
+    [
+      -1.0,
+      0.0
+    ],
+    [
+      8.0,
+      -2.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      -9.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      10.0,
+      0.0
+    ],
+    [
+      -3.0,
+      0.0
+    ],
+    [
+      -9.0,
+      0.0
+    ],
+    [
+      -1.0,
+      0.0
+    ],
+    [
+      -7.0,
+      0.0
+    ],
+    [
+      -2.0,
+      0.0
+    ],
+    [
+      4.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      -2.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      9.0,
+      0.0
+    ],
+    [
+      12.0,
+      0.0
+    ],
+    [
+      -3.0,
+      0.0
+    ],
+    [
+      -7.0,
+      0.0
+    ],
+    [
+      5.0,
+      0.0
+    ],
+    [
+      -10.0,
+      14.0
+    ],
+    [
+      -7.0,
+      127.0
+    ],
+    [
+      -7.0,
+      12.0
+    ],
+    [
+      -4.0,
+      3.0
+    ],
+    [
+      7.0,
+      0.0
+    ],
+    [
+      5.0,
+      0.0
+    ],
+    [
+      5.0,
+      31.0
+    ],
+    [
+      2.0,
+      52.0
+    ],
+    [
+      3.0,
+      59.0
+    ],
+    [
+      3.0,
+      0.0
+    ],
+    [
+      -1.0,
+      0.0
+    ],
+    [
+      5.0,
+      0.0
+    ],
+    [
+      -2.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      -1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -24.0,
+      0.0
+    ],
+    [
+      -9.0,
+      0.0
+    ],
+    [
+      -17.0,
+      0.0
+    ],
+    [
+      -8.0,
+      0.0
+    ],
+    [
+      3.0,
+      81.0
+    ],
+    [
+      -5.0,
+      64.0
+    ],
+    [
+      2.0,
+      0.0
+    ],
+    [
+      -4.0,
+      0.0
+    ],
+    [
+      6.0,
+      0.0
+    ],
+    [
+      5.0,
+      0.0
+    ],
+    [
+      2.0,
+      0.0
+    ],
+    [
+      -8.0,
+      0.0
+    ],
+    [
+      -2.0,
+      1.0
+    ],
+    [
+      3.0,
+      54.0
+    ],
+    [
+      7.0,
+      20.0
+    ],
+    [
+      2.0,
+      13.0
+    ],
+    [
+      9.0,
+      0.0
+    ],
+    [
+      6.0,
+      0.0
+    ],
+    [
+      9.0,
+      0.0
+    ],
+    [
+      -4.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -6.0,
+      0.0
+    ],
+    [
+      -6.0,
+      0.0
+    ],
+    [
+      -6.0,
+      0.0
+    ],
+    [
+      -2.0,
+      0.0
+    ],
+    [
+      -7.0,
+      0.0
+    ],
+    [
+      2.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -2.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      -8.0,
+      0.0
+    ],
+    [
+      6.0,
+      0.0
+    ],
+    [
+      -1.0,
+      0.0
+    ],
+    [
+      7.0,
+      0.0
+    ],
+    [
+      -2.0,
+      0.0
+    ],
+    [
+      -1.0,
+      0.0
+    ],
+    [
+      2.0,
+      0.0
+    ],
+    [
+      -2.0,
+      0.0
+    ],
+    [
+      2.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "explanations": {
+    "Thursday-22-02-2018.csv:5972362": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6391922": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5502206": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:2000835": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:3392170": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6012796": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-22-02-2018.csv:5156562": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6317896": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Friday-02-03-2018.csv:3382810": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-22-02-2018.csv:5703362": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6331458": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:3214219": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:4333856": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:4223337": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "fwd_payload_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6400211": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:5333834": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:453305": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6400607": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-22-02-2018.csv:351218": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:342835": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6390539": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:5915574": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:3671513": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:2364565": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:1058832": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:1226155": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5870306": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Thursday-22-02-2018.csv:894899": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-22-02-2018.csv:3437325": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:1058477": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:2984095": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:5683511": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:2653807": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:4476816": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:2446484": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6406245": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6307714": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4207050": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "fwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:1341018": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Friday-02-03-2018.csv:634244": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:413946": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Friday-23-02-2018.csv:73852": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Thursday-22-02-2018.csv:253824": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6325980": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:3812684": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:1792730": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:577493": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6421452": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:2480029": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:985192": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:1887950": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:3076758": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6390961": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Friday-02-03-2018.csv:4326978": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5629758": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4456342": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:184779": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:3830741": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Friday-23-02-2018.csv:3852678": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:5431006": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:5360807": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "fwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:580492": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5875619": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:5109646": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:2933275": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6326302": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:894080": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:23564": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:542195": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6311799": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:4307298": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:2898175": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:2040283": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:3224041": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:4243371": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "fwd_payload_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:1109924": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:901914": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:1133334": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:4331697": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Friday-23-02-2018.csv:4820146": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:698963": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:2256370": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:2284465": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:563313": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:4572336": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6391942": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:3823707": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:334441": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:120039": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:5918063": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6391189": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:5181846": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:3277952": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:5101675": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:677945": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:1404509": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "fwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Friday-02-03-2018.csv:4880371": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:925784": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:1488136": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:4194079": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:2364703": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:4458050": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:5253016": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5744275": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:4151375": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:5807779": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:4318265": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:5955854": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:2526630": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6070633": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:3385736": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-22-02-2018.csv:3962776": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6307893": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-22-02-2018.csv:5351132": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-22-02-2018.csv:3469019": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:3543138": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "flow_iat_std_us",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5353005": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:681321": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "duration_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:2132267": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:4310379": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "duration_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:838297": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:6229085": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:4118106": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:2237073": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:4470263": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4813005": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:3872250": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:4489076": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6414936": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:2221247": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:481612": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:1182405": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:4678193": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4266872": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:5982816": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:5813589": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:774173": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:2773233": {
+      "category": "packet_dynamics",
+      "top": [
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:3990992": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "fwd_payload_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6066442": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:5282831": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Thursday-22-02-2018.csv:5070931": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:4418277": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5778229": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:588836": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:4777213": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6391178": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:3990934": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:3726262": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "duration_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6379948": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "fwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:5470850": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:2435617": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4121018": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6401041": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6310783": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-22-02-2018.csv:6069881": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Friday-23-02-2018.csv:1323432": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6323550": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:2349320": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:560721": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:115247": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:5365987": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:5045026": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6408318": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Friday-02-03-2018.csv:85925": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:3743668": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:1915828": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:4913080": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:2864672": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:3956382": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:3980465": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:2118668": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6390313": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-22-02-2018.csv:179726": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6329157": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6324940": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:1843122": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:5786313": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5876474": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:2779914": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:2548858": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:3840529": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:2297931": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4871900": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:176477": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:1438994": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:190389": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:1321304": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:5617602": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:5797628": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-22-02-2018.csv:2968294": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6360418": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:4326834": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:4331068": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:4313106": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:3204622": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:5206308": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:3150869": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:1562646": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_packets",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5342961": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:2761645": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6390785": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:3341343": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:5484332": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:5813846": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "duration_us"
+      ]
+    },
+    "Friday-23-02-2018.csv:232754": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5603966": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "fwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:225119": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:1525854": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:3759178": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "duration_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6391518": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:4729639": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:5877899": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6439259": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:1164617": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Friday-02-03-2018.csv:4403362": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:3728430": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:5894217": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:4241463": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:5761187": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:4513387": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:556922": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:1149569": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:455472": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "fwd_payload_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:3847744": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:5172041": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:1265076": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:3812386": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:2025790": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6360689": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:1758323": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:5278736": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:1110718": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:4786116": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:3864584": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:5779710": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:3323882": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:2869972": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:335552": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:5976949": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:1530307": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:238032": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Thursday-22-02-2018.csv:4201642": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:68346": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "flow_iat_std_us",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-22-02-2018.csv:6067820": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:5903270": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:707688": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:3548096": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:507696": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Thursday-22-02-2018.csv:3050092": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:1214965": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6418518": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:1402233": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4051866": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6415310": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Friday-23-02-2018.csv:5819068": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "fwd_packets"
+      ]
+    },
+    "Thursday-22-02-2018.csv:1330815": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:1304857": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:545868": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:2608425": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6303190": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:5684363": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5375835": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:492803": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:2500740": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:5891532": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:2414736": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:5647605": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6325240": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4282696": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5876151": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:4098340": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:426016": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:4710368": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5873465": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:5297258": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Thursday-22-02-2018.csv:3245334": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:979221": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:2922951": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:605708": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:3586636": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:5451311": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:4081974": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:251277": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:2401399": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:5858410": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:5935866": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6523503": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4160650": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "duration_us"
+      ]
+    },
+    "Friday-23-02-2018.csv:2689459": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:5673485": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:244732": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:2637914": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:2310216": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:100933": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:4963482": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:3143036": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:6961142": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:4095934": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4605708": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:1138968": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:3886367": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4316470": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "duration_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:1847329": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-22-02-2018.csv:4565607": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6329218": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Friday-23-02-2018.csv:4115514": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:2252555": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:98873": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "bwd_packets",
+        "fwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4373588": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:5649321": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "bwd_packets",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:2487893": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:5817132": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6403565": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-22-02-2018.csv:2770586": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:1319534": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:4311669": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "fwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6288776": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:618263": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:658631": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:5702920": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:455007": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:1644360": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4975489": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:393523": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:1162692": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:1412394": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5446659": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:581739": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Friday-23-02-2018.csv:617830": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5811083": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:513050": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:893385": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:357318": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:1645210": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:331026": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:1812824": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-22-02-2018.csv:3009122": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Thursday-22-02-2018.csv:238393": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:4451059": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:4396223": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:3873054": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6402050": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-22-02-2018.csv:3984726": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:2785744": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-22-02-2018.csv:5773141": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6327219": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:2674787": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:3748163": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6313031": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6213723": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:2398842": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:3786855": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:4325385": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:752527": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:4339080": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:2787785": {
+      "category": "unassigned",
+      "top": [
+        "fwd_packets",
+        "fwd_payload_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6250046": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-22-02-2018.csv:3133041": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:3255585": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:5884373": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:900288": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:511967": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:491009": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:1353578": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:1641418": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:679841": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:774330": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4394599": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6309081": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:3740604": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4739506": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:3933597": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:1301169": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:1490823": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6521021": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Thursday-22-02-2018.csv:1261842": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:3996664": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:3729835": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6017954": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6402972": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:16865": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6316979": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Friday-23-02-2018.csv:5781838": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:1536187": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:4646142": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:1998387": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:1752512": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:1858809": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6450814": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6316155": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-22-02-2018.csv:5230637": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "fwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6306394": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Friday-23-02-2018.csv:557238": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:1545343": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:3999136": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:1080705": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:958943": {
+      "category": "unassigned",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:735287": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:196090": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:2189834": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:3230664": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:2056204": {
+      "category": "packet_dynamics",
+      "top": [
+        "flow_iat_mean_us",
+        "duration_us",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:5101796": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:3370999": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:2315223": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5661733": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:4445825": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6395138": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Friday-02-03-2018.csv:1886004": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:3928507": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Friday-02-03-2018.csv:4663872": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:5488890": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:3060318": {
+      "category": "unassigned",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:5703535": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6325919": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-22-02-2018.csv:329756": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:2717703": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:3420426": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:460893": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Friday-02-03-2018.csv:5606510": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:3029487": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:22700": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:631701": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:4012219": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:3847810": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:150259": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:235722": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:2886795": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:2997516": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:2512827": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:1597338": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4298076": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6003334": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:5684494": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "fwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:4827186": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:4407331": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5587902": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:5954060": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:5994188": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:1682293": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:2153190": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-22-02-2018.csv:6066859": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Thursday-22-02-2018.csv:5795686": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:5387444": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:4295432": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:407514": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:1307757": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:169326": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:89968": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:4256762": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "fwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-02-03-2018.csv:4343619": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:5691180": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:1364202": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6306409": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-22-02-2018.csv:174570": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:2233769": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6302794": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:5155674": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:2282576": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:3292727": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5546495": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:2040513": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:1753857": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:341600": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6003927": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:1479679": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6318309": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:3531331": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4399401": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4511976": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:2297366": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:1059060": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:5701784": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:368660": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:531992": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:4641133": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:42980": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Thursday-22-02-2018.csv:3727530": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Thursday-22-02-2018.csv:2701222": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:5849444": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:4593507": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "fwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:2409874": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5554704": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:166236": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:4724497": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:1504514": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:218759": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:744708": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:4286728": {
+      "category": "unassigned",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6361635": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:5261297": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:5905192": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5598963": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:5552937": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:1269665": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Friday-23-02-2018.csv:2639223": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:59017": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:5865409": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:2204902": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:354206": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:49117": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "duration_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6311969": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-22-02-2018.csv:4192804": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:2373744": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6418018": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Friday-02-03-2018.csv:403694": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "duration_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:3326764": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:2082426": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4256953": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6305312": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-22-02-2018.csv:807391": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6334850": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4885016": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:1442356": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:1654016": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6277967": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:5781574": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:507053": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:108401": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:1961194": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:1479119": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5610816": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:5768281": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:3101570": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:1191155": {
+      "category": "unassigned",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:2741635": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:20024": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Friday-02-03-2018.csv:5990320": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Friday-02-03-2018.csv:4009299": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:1162582": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_packets"
+      ]
+    },
+    "Friday-23-02-2018.csv:232658": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6402257": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Thursday-01-03-2018.csv:3585280": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:5366696": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:2759780": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6151879": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "flow_iat_std_us"
+      ]
+    },
+    "Friday-23-02-2018.csv:570771": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:6323882": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "flow_iat_mean_us"
+      ]
+    },
+    "Friday-02-03-2018.csv:4458395": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-22-02-2018.csv:3068035": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:267547": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4633519": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:2718454": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:3712180": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:5673201": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:3054796": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_packets",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:4176813": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-23-02-2018.csv:5049114": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:4394343": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "fwd_packets",
+        "bwd_payload_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:6132096": {
+      "category": "payload_volume",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:348683": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:1142706": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "bwd_payload_bytes",
+        "fwd_payload_bytes"
+      ]
+    },
+    "Thursday-01-03-2018.csv:2951349": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:3736706": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-01-03-2018.csv:3858466": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Thursday-22-02-2018.csv:1148432": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "packet_payload_mean_bytes",
+        "bwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:6406359": {
+      "category": "packet_dynamics",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_std_us"
+      ]
+    },
+    "Wednesday-21-02-2018.csv:3653089": {
+      "category": "packet_dynamics",
+      "top": [
+        "bwd_packets",
+        "fwd_packets",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:4860200": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "packet_payload_mean_bytes"
+      ]
+    },
+    "Friday-02-03-2018.csv:2961780": {
+      "category": "payload_volume",
+      "top": [
+        "bwd_payload_bytes",
+        "fwd_payload_bytes",
+        "fwd_packets"
+      ]
+    },
+    "Wednesday-28-02-2018.csv:1785180": {
+      "category": "unassigned",
+      "top": [
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "bwd_packets"
+      ]
+    }
+  }
+}

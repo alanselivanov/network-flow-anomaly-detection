@@ -1,0 +1,62 @@
+# Local environments and caches
+/.deps/
+/.deps-runtime/
+/.pilot-runtime/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Traffic and saved estimators: regenerate locally
+/data/
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.joblib
+*.pkl
+*.pickle
+*.npy
+*.npz
+# Row-level outputs; aggregate metrics/configurations stay visible
+**/*predictions*.csv
+**/alerts.csv
+**/controls.csv
+**/controlled_cases.csv
+*.jsonl
+# Local drafts, submission reviews, archives and third-party templates
+/.local_archive/
+/article/
+/conference/*
+!/conference/README.md
+!/conference/history_ablation.py
+!/conference/evaluate_history.py
+!/conference/results/
+/conference/results/history_ablation/models/
+/conference/retrained_history_ablation/
+/conference/github_reproduction/
+# Documents and temporary build files
+*.doc
+*.docx
+*.pdf
+*.zip
+*.7z
+*.tar
+*.gz
+*.log
+*.aux
+*.out
+*.synctex.gz
+*.tmp
+~$*

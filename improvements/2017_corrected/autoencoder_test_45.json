@@ -1,0 +1,352 @@
+{
+  "seed": 45,
+  "variant": "history_log",
+  "calibration": {
+    "global_alerts": 500,
+    "unadjusted_context_alerts": 564,
+    "context_alerts": 500,
+    "offset": 0.007478719500510267,
+    "scope_counts": {
+      "global": 511,
+      "protocol": 134063,
+      "protocol_port": 365426
+    },
+    "threshold_table": [
+      {
+        "protocol": null,
+        "dst_port_group": null,
+        "calibration_rows": 50000,
+        "value": 0.30494055154484045
+      },
+      {
+        "protocol": 17,
+        "dst_port_group": null,
+        "calibration_rows": 31805,
+        "value": 0.15319459173077515
+      },
+      {
+        "protocol": 17,
+        "dst_port_group": "dns",
+        "calibration_rows": 30646,
+        "value": 0.12438845620355038
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": null,
+        "calibration_rows": 18134,
+        "value": 0.4412161544378864
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": "web",
+        "calibration_rows": 17332,
+        "value": 0.3434912519671202
+      },
+      {
+        "protocol": 17,
+        "dst_port_group": "other",
+        "calibration_rows": 1158,
+        "value": 1.5552500414956676
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": "other",
+        "calibration_rows": 528,
+        "value": null
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": "ssh",
+        "calibration_rows": 192,
+        "value": null
+      },
+      {
+        "protocol": 1,
+        "dst_port_group": null,
+        "calibration_rows": 6,
+        "value": null
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": "ftp",
+        "calibration_rows": 82,
+        "value": null
+      },
+      {
+        "protocol": 17,
+        "dst_port_group": "web",
+        "calibration_rows": 1,
+        "value": null
+      }
+    ]
+  },
+  "global": {
+    "confusion": {
+      "tn": 313653,
+      "fp": 5427,
+      "fn": 508,
+      "tp": 180412
+    },
+    "fpr": 0.017008273787138022,
+    "recall": 0.9971921291178422,
+    "precision": 0.9707973030418804,
+    "f1": 0.9838177113581398,
+    "roc_auc": 0.9971391538119585,
+    "average_precision": 0.9941381117933433,
+    "attack_prevalence": 0.36184,
+    "by_attack_type": {
+      "Botnet": {
+        "rows": 422,
+        "detected": 23,
+        "recall": 0.054502369668246446
+      },
+      "DDoS": {
+        "rows": 52770,
+        "detected": 52770,
+        "recall": 1.0
+      },
+      "Infiltration": {
+        "rows": 22,
+        "detected": 19,
+        "recall": 0.8636363636363636
+      },
+      "Infiltration - Portscan": {
+        "rows": 39626,
+        "detected": 39593,
+        "recall": 0.9991672134457175
+      },
+      "Portscan": {
+        "rows": 88016,
+        "detected": 87952,
+        "recall": 0.9992728594800945
+      },
+      "Web Attack - Brute Force": {
+        "rows": 43,
+        "detected": 42,
+        "recall": 0.9767441860465116
+      },
+      "Web Attack - SQL Injection": {
+        "rows": 8,
+        "detected": 0,
+        "recall": 0.0
+      },
+      "Web Attack - XSS": {
+        "rows": 13,
+        "detected": 13,
+        "recall": 1.0
+      }
+    },
+    "pr_auc_trapezoid": 0.9941377464871376,
+    "accuracy": 0.98813
+  },
+  "context": {
+    "confusion": {
+      "tn": 313672,
+      "fp": 5408,
+      "fn": 589,
+      "tp": 180331
+    },
+    "fpr": 0.0169487275918265,
+    "recall": 0.996744417422065,
+    "precision": 0.9708838746843689,
+    "f1": 0.9836442034697089,
+    "roc_auc": 0.9971391538119585,
+    "average_precision": 0.9941381117933433,
+    "attack_prevalence": 0.36184,
+    "by_attack_type": {
+      "Botnet": {
+        "rows": 422,
+        "detected": 23,
+        "recall": 0.054502369668246446
+      },
+      "DDoS": {
+        "rows": 52770,
+        "detected": 52770,
+        "recall": 1.0
+      },
+      "Infiltration": {
+        "rows": 22,
+        "detected": 19,
+        "recall": 0.8636363636363636
+      },
+      "Infiltration - Portscan": {
+        "rows": 39626,
+        "detected": 39563,
+        "recall": 0.9984101347600061
+      },
+      "Portscan": {
+        "rows": 88016,
+        "detected": 87901,
+        "recall": 0.9986934193782948
+      },
+      "Web Attack - Brute Force": {
+        "rows": 43,
+        "detected": 42,
+        "recall": 0.9767441860465116
+      },
+      "Web Attack - SQL Injection": {
+        "rows": 8,
+        "detected": 0,
+        "recall": 0.0
+      },
+      "Web Attack - XSS": {
+        "rows": 13,
+        "detected": 13,
+        "recall": 1.0
+      }
+    },
+    "pr_auc_trapezoid": 0.9941377464871376,
+    "accuracy": 0.988006
+  },
+  "block_deltas": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -43.0,
+      0.0
+    ],
+    [
+      20.0,
+      0.0
+    ],
+    [
+      6.0,
+      0.0
+    ],
+    [
+      14.0,
+      0.0
+    ],
+    [
+      -13.0,
+      0.0
+    ],
+    [
+      -39.0,
+      0.0
+    ],
+    [
+      2.0,
+      0.0
+    ],
+    [
+      -11.0,
+      0.0
+    ],
+    [
+      -12.0,
+      0.0
+    ],
+    [
+      -23.0,
+      0.0
+    ],
+    [
+      -41.0,
+      -1.0
+    ],
+    [
+      -19.0,
+      -4.0
+    ],
+    [
+      31.0,
+      -20.0
+    ],
+    [
+      81.0,
+      -5.0
+    ],
+    [
+      15.0,
+      0.0
+    ],
+    [
+      4.0,
+      0.0
+    ],
+    [
+      -14.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -53.0,
+      0.0
+    ],
+    [
+      2.0,
+      0.0
+    ],
+    [
+      34.0,
+      0.0
+    ],
+    [
+      34.0,
+      0.0
+    ],
+    [
+      7.0,
+      0.0
+    ],
+    [
+      8.0,
+      0.0
+    ],
+    [
+      -16.0,
+      0.0
+    ],
+    [
+      -17.0,
+      0.0
+    ],
+    [
+      20.0,
+      0.0
+    ],
+    [
+      4.0,
+      -18.0
+    ],
+    [
+      33.0,
+      -26.0
+    ],
+    [
+      -18.0,
+      -3.0
+    ],
+    [
+      -22.0,
+      -4.0
+    ],
+    [
+      -21.0,
+      0.0
+    ],
+    [
+      27.0,
+      0.0
+    ],
+    [
+      3.0,
+      0.0
+    ],
+    [
+      -2.0,
+      0.0
+    ]
+  ],
+  "mcnemar_benign": {
+    "global_only": 1537,
+    "context_only": 1518,
+    "exact_mcnemar_p": 0.7446862164651067
+  }
+}

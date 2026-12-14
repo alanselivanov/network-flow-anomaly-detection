@@ -1,0 +1,5792 @@
+{
+  "samples": {
+    "train": {
+      "rows": 50000,
+      "attack_rows": 0,
+      "capture_days": [
+        "2018-02-14",
+        "2018-02-15"
+      ],
+      "sample_keys_sha256": "8321e113c923e2eaca60b39b3e9dfeade506edb4e858bf63929e3542b5a31864",
+      "source_crc32": {
+        "Wednesday-14-02-2018.csv": "af553b82",
+        "Thursday-15-02-2018.csv": "8aec59d2"
+      }
+    },
+    "calibration": {
+      "rows": 50000,
+      "attack_rows": 0,
+      "capture_days": [
+        "2018-02-20"
+      ],
+      "sample_keys_sha256": "0acf553d8b1e1cac0b0cb1cb9dadce8da503516b545c080aa9ee8aa72e1504e9",
+      "source_crc32": {
+        "Tuesday-20-02-2018.csv": "e0a48bbb"
+      }
+    },
+    "dev": {
+      "rows": 100000,
+      "attack_rows": 24691,
+      "capture_days": [
+        "2018-02-16"
+      ],
+      "sample_keys_sha256": "6c14db9415c6516a39b686823fbdf436c7ae3f529e18a348a1711a924a320ceb",
+      "source_crc32": {
+        "Friday-16-02-2018.csv": "e9afc9aa"
+      }
+    },
+    "test": {
+      "rows": 500000,
+      "attack_rows": 17313,
+      "capture_days": [
+        "2018-02-21",
+        "2018-02-22",
+        "2018-02-23",
+        "2018-02-28",
+        "2018-03-01",
+        "2018-03-02"
+      ],
+      "sample_keys_sha256": "93d8c1aa7236296e22d3f2e66eaf1f816a7e9c89382b91c254c559920a61003b",
+      "source_crc32": {
+        "Wednesday-21-02-2018.csv": "d485a089",
+        "Thursday-22-02-2018.csv": "41f6b62e",
+        "Friday-23-02-2018.csv": "04bf895f",
+        "Wednesday-28-02-2018.csv": "2d1fc1d0",
+        "Thursday-01-03-2018.csv": "c7b771ed",
+        "Friday-02-03-2018.csv": "1ddc33bc"
+      }
+    }
+  },
+  "results": [
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 42,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.654799185429356,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 480143,
+        "fp": 2544,
+        "fn": 16772,
+        "tp": 541
+      },
+      "fpr": 0.005270496201472175,
+      "recall": 0.031248194997978398,
+      "precision": 0.1753646677471637,
+      "f1": 0.053044416119227375,
+      "roc_auc": 0.9020083822004867,
+      "average_precision": 0.156096653888506,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 503,
+          "recall": 0.43028229255774164
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.15109517840400805,
+      "accuracy": 0.961368
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 42,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.6302759424488068,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 477508,
+        "fp": 5179,
+        "fn": 16689,
+        "tp": 624
+      },
+      "fpr": 0.01072952037241525,
+      "recall": 0.03604228036735401,
+      "precision": 0.10753058762708943,
+      "f1": 0.05398857933898599,
+      "roc_auc": 0.9020083822004867,
+      "average_precision": 0.156096653888506,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 586,
+          "recall": 0.5012831479897348
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.15109517840400805,
+      "accuracy": 0.956264
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 42,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.6138899486104419,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 472676,
+        "fp": 10011,
+        "fn": 16294,
+        "tp": 1019
+      },
+      "fpr": 0.020740148377727183,
+      "recall": 0.05885750592040663,
+      "precision": 0.09238440616500453,
+      "f1": 0.07190487951169601,
+      "roc_auc": 0.9020083822004867,
+      "average_precision": 0.156096653888506,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 981,
+          "recall": 0.8391787852865698
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.15109517840400805,
+      "accuracy": 0.94739
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 42,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.6381224166058613,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 479982,
+        "fp": 2705,
+        "fn": 16559,
+        "tp": 754
+      },
+      "fpr": 0.005604045685920689,
+      "recall": 0.04355108877721943,
+      "precision": 0.21798207574443482,
+      "f1": 0.07259772771037935,
+      "roc_auc": 0.9434683858041251,
+      "average_precision": 0.23162808339927787,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 7,
+          "recall": 0.0037174721189591076
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 723,
+          "recall": 0.6184773310521814
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.2312155215553997,
+      "accuracy": 0.961472
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 42,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.6076434935410542,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 477428,
+        "fp": 5259,
+        "fn": 16197,
+        "tp": 1116
+      },
+      "fpr": 0.010895259246675382,
+      "recall": 0.06446023219546006,
+      "precision": 0.17505882352941177,
+      "f1": 0.09422492401215805,
+      "roc_auc": 0.9434683858041251,
+      "average_precision": 0.23162808339927787,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1078,
+          "recall": 0.9221556886227545
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.2312155215553997,
+      "accuracy": 0.957088
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 42,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.588167390723297,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 472598,
+        "fp": 10089,
+        "fn": 16171,
+        "tp": 1142
+      },
+      "fpr": 0.02090174378013081,
+      "recall": 0.06596199387743314,
+      "precision": 0.10168284213338082,
+      "f1": 0.08001681614349776,
+      "roc_auc": 0.9434683858041251,
+      "average_precision": 0.23162808339927787,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1104,
+          "recall": 0.9443969204448246
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.2312155215553997,
+      "accuracy": 0.94748
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 43,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.6564106307044358,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 480214,
+        "fp": 2473,
+        "fn": 16772,
+        "tp": 541
+      },
+      "fpr": 0.005123402950566309,
+      "recall": 0.031248194997978398,
+      "precision": 0.17949568679495687,
+      "f1": 0.05322969449500664,
+      "roc_auc": 0.9075829993759456,
+      "average_precision": 0.1621096703693941,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 503,
+          "recall": 0.43028229255774164
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.15763045389366845,
+      "accuracy": 0.96151
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 43,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.6373725755146287,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 494,
+        "calibration_fpr": 0.00988,
+        "calibration_ties_at_threshold": 11
+      },
+      "confusion": {
+        "tn": 477804,
+        "fp": 4883,
+        "fn": 16738,
+        "tp": 575
+      },
+      "fpr": 0.010116286537652765,
+      "recall": 0.03321203719748166,
+      "precision": 0.10534994503481128,
+      "f1": 0.05050283255017347,
+      "roc_auc": 0.9075829993759456,
+      "average_precision": 0.1621096703693941,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 537,
+          "recall": 0.4593669803250642
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.15763045389366845,
+      "accuracy": 0.956758
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 43,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.6184420394877501,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 473107,
+        "fp": 9580,
+        "fn": 16457,
+        "tp": 856
+      },
+      "fpr": 0.019847230192650726,
+      "recall": 0.04944261537572922,
+      "precision": 0.08202376389421234,
+      "f1": 0.0616959169699809,
+      "roc_auc": 0.9075829993759456,
+      "average_precision": 0.1621096703693941,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 818,
+          "recall": 0.699743370402053
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.15763045389366845,
+      "accuracy": 0.947926
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 43,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.6409968976018433,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 480081,
+        "fp": 2606,
+        "fn": 16363,
+        "tp": 950
+      },
+      "fpr": 0.005398943829023777,
+      "recall": 0.05487206145670883,
+      "precision": 0.2671541057367829,
+      "f1": 0.09104413244525372,
+      "roc_auc": 0.9448449243139455,
+      "average_precision": 0.24151272127569517,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 6,
+          "recall": 0.003186404673393521
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 920,
+          "recall": 0.7869974337040205
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.24106638200849614,
+      "accuracy": 0.962062
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 43,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.611918945893938,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 477628,
+        "fp": 5059,
+        "fn": 16190,
+        "tp": 1123
+      },
+      "fpr": 0.010480912061025053,
+      "recall": 0.06486455264829896,
+      "precision": 0.181656421869945,
+      "f1": 0.09559480740583103,
+      "roc_auc": 0.9448449243139455,
+      "average_precision": 0.24151272127569517,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1085,
+          "recall": 0.9281437125748503
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.24106638200849614,
+      "accuracy": 0.957502
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 43,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.5900001597902219,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 472746,
+        "fp": 9941,
+        "fn": 16173,
+        "tp": 1140
+      },
+      "fpr": 0.020595126862749568,
+      "recall": 0.0658464737480506,
+      "precision": 0.10287880155220648,
+      "f1": 0.0802986546453476,
+      "roc_auc": 0.9448449243139455,
+      "average_precision": 0.24151272127569517,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1102,
+          "recall": 0.9426860564585116
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.24106638200849614,
+      "accuracy": 0.947772
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 44,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.654674120514185,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 3
+      },
+      "confusion": {
+        "tn": 480118,
+        "fp": 2569,
+        "fn": 16772,
+        "tp": 541
+      },
+      "fpr": 0.005322289599678467,
+      "recall": 0.031248194997978398,
+      "precision": 0.17395498392282957,
+      "f1": 0.05297948391519365,
+      "roc_auc": 0.9030207196935603,
+      "average_precision": 0.16165659981629557,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 503,
+          "recall": 0.43028229255774164
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.1560009128701676,
+      "accuracy": 0.961318
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 44,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.6347649224208849,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 477734,
+        "fp": 4953,
+        "fn": 16361,
+        "tp": 952
+      },
+      "fpr": 0.01026130805263038,
+      "recall": 0.05498758158609138,
+      "precision": 0.16121930567315834,
+      "f1": 0.0820053406839521,
+      "roc_auc": 0.9030207196935603,
+      "average_precision": 0.16165659981629557,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 914,
+          "recall": 0.7818648417450813
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.1560009128701676,
+      "accuracy": 0.957372
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 44,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.6162557287001612,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 995,
+        "calibration_fpr": 0.0199,
+        "calibration_ties_at_threshold": 17
+      },
+      "confusion": {
+        "tn": 473088,
+        "fp": 9599,
+        "fn": 16248,
+        "tp": 1065
+      },
+      "fpr": 0.019886593175287504,
+      "recall": 0.06151446889620516,
+      "precision": 0.09986871717929482,
+      "f1": 0.07613396718733245,
+      "roc_auc": 0.9030207196935603,
+      "average_precision": 0.16165659981629557,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1027,
+          "recall": 0.8785286569717707
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.1560009128701676,
+      "accuracy": 0.948306
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 44,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.642197576052339,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 479987,
+        "fp": 2700,
+        "fn": 16563,
+        "tp": 750
+      },
+      "fpr": 0.005593687006279432,
+      "recall": 0.04332004851845434,
+      "precision": 0.21739130434782608,
+      "f1": 0.07224389539083947,
+      "roc_auc": 0.9387607828749917,
+      "average_precision": 0.21412020935469414,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 6,
+          "recall": 0.003186404673393521
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 720,
+          "recall": 0.6159110350727117
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.2139360677107098,
+      "accuracy": 0.961474
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 44,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.6112836110192096,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 477358,
+        "fp": 5329,
+        "fn": 16196,
+        "tp": 1117
+      },
+      "fpr": 0.011040280761652997,
+      "recall": 0.06451799226015133,
+      "precision": 0.17328575860999068,
+      "f1": 0.09402752641104424,
+      "roc_auc": 0.9387607828749917,
+      "average_precision": 0.21412020935469414,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1079,
+          "recall": 0.9230111206159111
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.2139360677107098,
+      "accuracy": 0.95695
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 44,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.5918164707318159,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 998,
+        "calibration_fpr": 0.01996,
+        "calibration_ties_at_threshold": 7
+      },
+      "confusion": {
+        "tn": 472678,
+        "fp": 10009,
+        "fn": 16174,
+        "tp": 1139
+      },
+      "fpr": 0.02073600490587068,
+      "recall": 0.06578871368335933,
+      "precision": 0.1021707929673484,
+      "f1": 0.08003935209585046,
+      "roc_auc": 0.9387607828749917,
+      "average_precision": 0.21412020935469414,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1101,
+          "recall": 0.941830624465355
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.2139360677107098,
+      "accuracy": 0.947634
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 45,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.6536072795710219,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 480123,
+        "fp": 2564,
+        "fn": 16772,
+        "tp": 541
+      },
+      "fpr": 0.005311930920037208,
+      "recall": 0.031248194997978398,
+      "precision": 0.1742351046698873,
+      "f1": 0.05299245763541973,
+      "roc_auc": 0.9000972080802832,
+      "average_precision": 0.15377410155638957,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 503,
+          "recall": 0.43028229255774164
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.14887137778731915,
+      "accuracy": 0.961328
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 45,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.634013315067783,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 477560,
+        "fp": 5127,
+        "fn": 16709,
+        "tp": 604
+      },
+      "fpr": 0.010621790104146165,
+      "recall": 0.03488707907352856,
+      "precision": 0.10539172919211307,
+      "f1": 0.0524214546085749,
+      "roc_auc": 0.9000972080802832,
+      "average_precision": 0.15377410155638957,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 566,
+          "recall": 0.48417450812660395
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.14887137778731915,
+      "accuracy": 0.956328
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 45,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.6161066180615677,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 472947,
+        "fp": 9740,
+        "fn": 16286,
+        "tp": 1027
+      },
+      "fpr": 0.020178707941170985,
+      "recall": 0.05931958643793681,
+      "precision": 0.09538404383765209,
+      "f1": 0.07314814814814814,
+      "roc_auc": 0.9000972080802832,
+      "average_precision": 0.15377410155638957,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 989,
+          "recall": 0.8460222412318221
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.14887137778731915,
+      "accuracy": 0.947948
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 45,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.6409072414465969,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 4
+      },
+      "confusion": {
+        "tn": 479985,
+        "fp": 2702,
+        "fn": 16369,
+        "tp": 944
+      },
+      "fpr": 0.005597830478135935,
+      "recall": 0.054525501068561195,
+      "precision": 0.25891387822270984,
+      "f1": 0.09008063361801613,
+      "roc_auc": 0.9412727370201543,
+      "average_precision": 0.22375866138852807,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 6,
+          "recall": 0.003186404673393521
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 914,
+          "recall": 0.7818648417450813
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.22347536214878497,
+      "accuracy": 0.961858
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 45,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.6115435151605978,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 477443,
+        "fp": 5244,
+        "fn": 16185,
+        "tp": 1128
+      },
+      "fpr": 0.010864183207751607,
+      "recall": 0.06515335297175533,
+      "precision": 0.17702448210922786,
+      "f1": 0.09525015832805574,
+      "roc_auc": 0.9412727370201543,
+      "average_precision": 0.22375866138852807,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1090,
+          "recall": 0.932420872540633
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.22347536214878497,
+      "accuracy": 0.957142
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 45,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.5888872145666983,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 999,
+        "calibration_fpr": 0.01998,
+        "calibration_ties_at_threshold": 2
+      },
+      "confusion": {
+        "tn": 472522,
+        "fp": 10165,
+        "fn": 16169,
+        "tp": 1144
+      },
+      "fpr": 0.021059195710677932,
+      "recall": 0.06607751400681569,
+      "precision": 0.10115836944026882,
+      "f1": 0.07993850883935434,
+      "roc_auc": 0.9412727370201543,
+      "average_precision": 0.22375866138852807,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1106,
+          "recall": 0.9461077844311377
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.22347536214878497,
+      "accuracy": 0.947332
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 46,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.650526460958956,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 2
+      },
+      "confusion": {
+        "tn": 480062,
+        "fp": 2625,
+        "fn": 16772,
+        "tp": 541
+      },
+      "fpr": 0.005438306811660559,
+      "recall": 0.031248194997978398,
+      "precision": 0.17087807959570436,
+      "f1": 0.05283461106499341,
+      "roc_auc": 0.9137208657631252,
+      "average_precision": 0.175625664298254,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 503,
+          "recall": 0.43028229255774164
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.16980953987599423,
+      "accuracy": 0.961206
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 46,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.6300800676882266,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 2
+      },
+      "confusion": {
+        "tn": 477568,
+        "fp": 5119,
+        "fn": 16439,
+        "tp": 874
+      },
+      "fpr": 0.010605216216720151,
+      "recall": 0.050482296540172125,
+      "precision": 0.1458368096112131,
+      "f1": 0.07500214537029092,
+      "roc_auc": 0.9137208657631252,
+      "average_precision": 0.175625664298254,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 836,
+          "recall": 0.7151411462788708
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.16980953987599423,
+      "accuracy": 0.956884
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 46,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.6157255241133908,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 999,
+        "calibration_fpr": 0.01998,
+        "calibration_ties_at_threshold": 4
+      },
+      "confusion": {
+        "tn": 472935,
+        "fp": 9752,
+        "fn": 16249,
+        "tp": 1064
+      },
+      "fpr": 0.020203568772310006,
+      "recall": 0.06145670883151389,
+      "precision": 0.09837278106508876,
+      "f1": 0.07565146290305379,
+      "roc_auc": 0.9137208657631252,
+      "average_precision": 0.175625664298254,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1026,
+          "recall": 0.8776732249786142
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.16980953987599423,
+      "accuracy": 0.947998
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 46,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.6416082119099872,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 479970,
+        "fp": 2717,
+        "fn": 16565,
+        "tp": 748
+      },
+      "fpr": 0.00562890651705971,
+      "recall": 0.043204528389071795,
+      "precision": 0.21587301587301588,
+      "f1": 0.07199922995475984,
+      "roc_auc": 0.9421921515984716,
+      "average_precision": 0.22349401363879523,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 4,
+          "recall": 0.002124269782262347
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 720,
+          "recall": 0.6159110350727117
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.22322937035815163,
+      "accuracy": 0.961436
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 46,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.6079552687859049,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 477294,
+        "fp": 5393,
+        "fn": 16198,
+        "tp": 1115
+      },
+      "fpr": 0.011172871861061102,
+      "recall": 0.06440247213076879,
+      "precision": 0.1713275968039336,
+      "f1": 0.09361487762898284,
+      "roc_auc": 0.9421921515984716,
+      "average_precision": 0.22349401363879523,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1077,
+          "recall": 0.9213002566295979
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.22322937035815163,
+      "accuracy": 0.956818
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 46,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.5874583601516387,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 472504,
+        "fp": 10183,
+        "fn": 16171,
+        "tp": 1142
+      },
+      "fpr": 0.021096486957386463,
+      "recall": 0.06596199387743314,
+      "precision": 0.10083885209713024,
+      "f1": 0.07975417277742859,
+      "roc_auc": 0.9421921515984716,
+      "average_precision": 0.22349401363879523,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1104,
+          "recall": 0.9443969204448246
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.22322937035815163,
+      "accuracy": 0.947292
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 42,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.02370991198729,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 479268,
+        "fp": 3419,
+        "fn": 17231,
+        "tp": 82
+      },
+      "fpr": 0.0070832651386923615,
+      "recall": 0.0047363253046843416,
+      "precision": 0.023421879463010567,
+      "f1": 0.007879312001537428,
+      "roc_auc": 0.8263167493603,
+      "average_precision": 0.09662488345318417,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 43,
+          "recall": 0.036783575705731396
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.09642686353057879,
+      "accuracy": 0.9587
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 42,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.01763068081280658,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 476405,
+        "fp": 6282,
+        "fn": 17226,
+        "tp": 87
+      },
+      "fpr": 0.013014645101276812,
+      "recall": 0.005025125628140704,
+      "precision": 0.013659915214319359,
+      "f1": 0.007347352419559159,
+      "roc_auc": 0.8263167493603,
+      "average_precision": 0.09662488345318417,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 48,
+          "recall": 0.041060735671514116
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.09642686353057879,
+      "accuracy": 0.952984
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 42,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.01159140911359513,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 471512,
+        "fp": 11175,
+        "fn": 16493,
+        "tp": 820
+      },
+      "fpr": 0.023151648998212093,
+      "recall": 0.04736325304684341,
+      "precision": 0.06836181742392664,
+      "f1": 0.05595741776989218,
+      "roc_auc": 0.8263167493603,
+      "average_precision": 0.09662488345318417,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 279,
+          "recall": 0.14816781731279874
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 10,
+          "recall": 0.000702543206407194
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 2,
+          "recall": 0.6666666666666666
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 505,
+          "recall": 0.43199315654405473
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.09642686353057879,
+      "accuracy": 0.944664
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 42,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.6577449686172123,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 479302,
+        "fp": 3385,
+        "fn": 1893,
+        "tp": 15420
+      },
+      "fpr": 0.007012826117131806,
+      "recall": 0.8906601975394213,
+      "precision": 0.819994682265355,
+      "f1": 0.8538678775125976,
+      "roc_auc": 0.9912481842569736,
+      "average_precision": 0.7931042264932803,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 14229,
+          "recall": 0.9996487283967964
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1157,
+          "recall": 0.9897348160821214
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.7930617316523285,
+      "accuracy": 0.989444
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 42,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.42523737302404974,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 475761,
+        "fp": 6926,
+        "fn": 1331,
+        "tp": 15982
+      },
+      "fpr": 0.014348843039070868,
+      "recall": 0.9231213538959163,
+      "precision": 0.6976602060415575,
+      "f1": 0.7947092314959847,
+      "roc_auc": 0.9912481842569736,
+      "average_precision": 0.7931042264932803,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 571,
+          "recall": 0.3032395114179501
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 14230,
+          "recall": 0.9997189827174371
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1161,
+          "recall": 0.9931565440547476
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.7930617316523285,
+      "accuracy": 0.983486
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 42,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.32771771341212363,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 470912,
+        "fp": 11775,
+        "fn": 1220,
+        "tp": 16093
+      },
+      "fpr": 0.024394690555163075,
+      "recall": 0.9295327210766476,
+      "precision": 0.5774723697430745,
+      "f1": 0.7123790974082026,
+      "roc_auc": 0.9912481842569736,
+      "average_precision": 0.7931042264932803,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 680,
+          "recall": 0.36112586298459903
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 14231,
+          "recall": 0.9997892370380779
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1162,
+          "recall": 0.9940119760479041
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.7930617316523285,
+      "accuracy": 0.97401
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 43,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.023478904282162816,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 479424,
+        "fp": 3263,
+        "fn": 16833,
+        "tp": 480
+      },
+      "fpr": 0.006760074333885106,
+      "recall": 0.02772483105181078,
+      "precision": 0.12823938017632916,
+      "f1": 0.04559270516717325,
+      "roc_auc": 0.8308466469353857,
+      "average_precision": 0.10016911042543034,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 441,
+          "recall": 0.3772455089820359
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.09955689030536088,
+      "accuracy": 0.959808
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 43,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.014915353870615267,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 476713,
+        "fp": 5974,
+        "fn": 16769,
+        "tp": 544
+      },
+      "fpr": 0.012376550435375305,
+      "recall": 0.03142147519205221,
+      "precision": 0.08346118441239644,
+      "f1": 0.045654819352943646,
+      "roc_auc": 0.8308466469353857,
+      "average_precision": 0.10016911042543034,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 505,
+          "recall": 0.43199315654405473
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.09955689030536088,
+      "accuracy": 0.954514
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 43,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.010367357576776648,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 471797,
+        "fp": 10890,
+        "fn": 16744,
+        "tp": 569
+      },
+      "fpr": 0.022561204258660376,
+      "recall": 0.03286547680933403,
+      "precision": 0.049655292782965356,
+      "f1": 0.03955234255526206,
+      "roc_auc": 0.8308466469353857,
+      "average_precision": 0.10016911042543034,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 21,
+          "recall": 0.011152416356877323
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 523,
+          "recall": 0.4473909324208725
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.09955689030536088,
+      "accuracy": 0.944732
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 43,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.25321430690348345,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 479273,
+        "fp": 3414,
+        "fn": 1256,
+        "tp": 16057
+      },
+      "fpr": 0.007072906459051104,
+      "recall": 0.9274533587477618,
+      "precision": 0.8246623183195522,
+      "f1": 0.8730426272292301,
+      "roc_auc": 0.9976897022376637,
+      "average_precision": 0.8961006508629942,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 681,
+          "recall": 0.3616569304301646
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 14218,
+          "recall": 0.9988759308697485
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1138,
+          "recall": 0.9734816082121471
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.8960912295285284,
+      "accuracy": 0.99066
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 43,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.18052129618334786,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 476651,
+        "fp": 6036,
+        "fn": 873,
+        "tp": 16440
+      },
+      "fpr": 0.012504998062926907,
+      "recall": 0.9495754635245192,
+      "precision": 0.7314468766684463,
+      "f1": 0.8263590439568725,
+      "roc_auc": 0.9976897022376637,
+      "average_precision": 0.8961006508629942,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 1039,
+          "recall": 0.5517790759426447
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 14226,
+          "recall": 0.9994379654348743
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1150,
+          "recall": 0.9837467921300257
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.8960912295285284,
+      "accuracy": 0.986182
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 43,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.13078261148944126,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 471786,
+        "fp": 10901,
+        "fn": 23,
+        "tp": 17290
+      },
+      "fpr": 0.02258399335387114,
+      "recall": 0.9986715185121008,
+      "precision": 0.613316306622681,
+      "f1": 0.7599331926863573,
+      "roc_auc": 0.9976897022376637,
+      "average_precision": 0.8961006508629942,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 1876,
+          "recall": 0.9962825278810409
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 14232,
+          "recall": 0.9998594913587185
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1157,
+          "recall": 0.9897348160821214
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.8960912295285284,
+      "accuracy": 0.978152
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 44,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.02937587440548628,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 479816,
+        "fp": 2871,
+        "fn": 17224,
+        "tp": 89
+      },
+      "fpr": 0.005947953850010462,
+      "recall": 0.005140645757523248,
+      "precision": 0.03006756756756757,
+      "f1": 0.008780150939673458,
+      "roc_auc": 0.8248371072556888,
+      "average_precision": 0.0863024977346882,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 50,
+          "recall": 0.0427715996578272
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.086279500706053,
+      "accuracy": 0.95981
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 44,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.018459334603641686,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 477102,
+        "fp": 5585,
+        "fn": 17188,
+        "tp": 125
+      },
+      "fpr": 0.011570645159285417,
+      "recall": 0.007220008086409057,
+      "precision": 0.021891418563922942,
+      "f1": 0.010858706510880424,
+      "roc_auc": 0.8248371072556888,
+      "average_precision": 0.0863024977346882,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 86,
+          "recall": 0.07356715141146279
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.086279500706053,
+      "accuracy": 0.954454
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 44,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.01256611541921382,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 472366,
+        "fp": 10321,
+        "fn": 17175,
+        "tp": 138
+      },
+      "fpr": 0.02138238651548519,
+      "recall": 0.007970888927395598,
+      "precision": 0.013194378047614495,
+      "f1": 0.009938067117960536,
+      "roc_auc": 0.8248371072556888,
+      "average_precision": 0.0863024977346882,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 2,
+          "recall": 0.6666666666666666
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 98,
+          "recall": 0.08383233532934131
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.086279500706053,
+      "accuracy": 0.945008
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 44,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.2929390843145422,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 479178,
+        "fp": 3509,
+        "fn": 1451,
+        "tp": 15862
+      },
+      "fpr": 0.007269721372235009,
+      "recall": 0.9161901461329637,
+      "precision": 0.8188529244747302,
+      "f1": 0.8647911896194527,
+      "roc_auc": 0.9952183905183624,
+      "average_precision": 0.850915711132936,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 498,
+          "recall": 0.26447158789166225
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 14183,
+          "recall": 0.9964170296473233
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1161,
+          "recall": 0.9931565440547476
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.8508895529024572,
+      "accuracy": 0.99008
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 44,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.21426072569313268,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 476342,
+        "fp": 6345,
+        "fn": 1193,
+        "tp": 16120
+      },
+      "fpr": 0.013145164464756665,
+      "recall": 0.9310922428233119,
+      "precision": 0.7175606498998442,
+      "f1": 0.8104982653728191,
+      "roc_auc": 0.9952183905183624,
+      "average_precision": 0.850915711132936,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 730,
+          "recall": 0.3876792352628784
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 14205,
+          "recall": 0.9979626247014192
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1163,
+          "recall": 0.9948674080410608
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.8508895529024572,
+      "accuracy": 0.984924
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 44,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.1352571180264435,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 469432,
+        "fp": 13255,
+        "fn": 1036,
+        "tp": 16277
+      },
+      "fpr": 0.027460859728975506,
+      "recall": 0.9401605729798418,
+      "precision": 0.5511648381416768,
+      "f1": 0.6949300885900309,
+      "roc_auc": 0.9952183905183624,
+      "average_precision": 0.850915711132936,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 868,
+          "recall": 0.46096654275092935
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 14221,
+          "recall": 0.9990866938316707
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1163,
+          "recall": 0.9948674080410608
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.8508895529024572,
+      "accuracy": 0.971418
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 45,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.09152462415737234,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 479325,
+        "fp": 3362,
+        "fn": 17255,
+        "tp": 58
+      },
+      "fpr": 0.006965176190782018,
+      "recall": 0.0033500837520938024,
+      "precision": 0.01695906432748538,
+      "f1": 0.005594945256354604,
+      "roc_auc": 0.8222702367316548,
+      "average_precision": 0.0952650644294553,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 4,
+          "recall": 0.0002810172825628776
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 18,
+          "recall": 0.015397775876817793
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.09488360945740207,
+      "accuracy": 0.958766
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 45,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.05946754143484978,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 476734,
+        "fp": 5953,
+        "fn": 16811,
+        "tp": 502
+      },
+      "fpr": 0.012333043980882022,
+      "recall": 0.02899555247501877,
+      "precision": 0.07776917118512781,
+      "f1": 0.0422416694715584,
+      "roc_auc": 0.8222702367316548,
+      "average_precision": 0.0952650644294553,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 4,
+          "recall": 0.0002810172825628776
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 459,
+          "recall": 0.39264328485885375
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.09488360945740207,
+      "accuracy": 0.954472
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 45,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.03413259367369248,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 472213,
+        "fp": 10474,
+        "fn": 14915,
+        "tp": 2398
+      },
+      "fpr": 0.02169936211250769,
+      "recall": 0.13850863512967135,
+      "precision": 0.1862958359229335,
+      "f1": 0.15888686433659102,
+      "roc_auc": 0.8222702367316548,
+      "average_precision": 0.0952650644294553,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 1808,
+          "recall": 0.960169941582581
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 4,
+          "recall": 0.0002810172825628776
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 2,
+          "recall": 0.6666666666666666
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 560,
+          "recall": 0.47904191616766467
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.09488360945740207,
+      "accuracy": 0.949222
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 45,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.28077984590801075,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 479557,
+        "fp": 3130,
+        "fn": 1096,
+        "tp": 16217
+      },
+      "fpr": 0.006484533455427637,
+      "recall": 0.9366949690983654,
+      "precision": 0.8382178115470099,
+      "f1": 0.8847244953627932,
+      "roc_auc": 0.9973483930473295,
+      "average_precision": 0.9385959709682719,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 824,
+          "recall": 0.43759957514604353
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 14222,
+          "recall": 0.9991569481523114
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1151,
+          "recall": 0.9846022241231822
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9385850157888898,
+      "accuracy": 0.991548
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 45,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.18966055021729875,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 475607,
+        "fp": 7080,
+        "fn": 899,
+        "tp": 16414
+      },
+      "fpr": 0.014667890372021621,
+      "recall": 0.948073701842546,
+      "precision": 0.6986464629267047,
+      "f1": 0.8044698213541794,
+      "roc_auc": 0.9973483930473295,
+      "average_precision": 0.9385959709682719,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 1004,
+          "recall": 0.5331917153478491
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 14232,
+          "recall": 0.9998594913587185
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1158,
+          "recall": 0.9905902480752781
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9385850157888898,
+      "accuracy": 0.984042
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 45,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.12341146599574294,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 469405,
+        "fp": 13282,
+        "fn": 306,
+        "tp": 17007
+      },
+      "fpr": 0.0275167965990383,
+      "recall": 0.9823254202044707,
+      "precision": 0.5614909703192578,
+      "f1": 0.7145498088315617,
+      "roc_auc": 0.9973483930473295,
+      "average_precision": 0.9385959709682719,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 1592,
+          "recall": 0.8454593733404142
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 14234,
+          "recall": 1.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1161,
+          "recall": 0.9931565440547476
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9385850157888898,
+      "accuracy": 0.972824
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 46,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.034556978294936674,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 480074,
+        "fp": 2613,
+        "fn": 16802,
+        "tp": 511
+      },
+      "fpr": 0.005413445980521539,
+      "recall": 0.029515393057240224,
+      "precision": 0.16357234314980793,
+      "f1": 0.05000733962910408,
+      "roc_auc": 0.8855560125632139,
+      "average_precision": 0.21483040305884749,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 472,
+          "recall": 0.4037639007698888
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.21414969726849434,
+      "accuracy": 0.96117
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 46,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.020657714003997296,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 476959,
+        "fp": 5728,
+        "fn": 16708,
+        "tp": 605
+      },
+      "fpr": 0.011866903397025402,
+      "recall": 0.03494483913821984,
+      "precision": 0.09553134375493447,
+      "f1": 0.0511714454876089,
+      "roc_auc": 0.8855560125632139,
+      "average_precision": 0.21483040305884749,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 7,
+          "recall": 0.0004917802444850359
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 559,
+          "recall": 0.47818648417450815
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.21414969726849434,
+      "accuracy": 0.955128
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 46,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.014455055438461817,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 472464,
+        "fp": 10223,
+        "fn": 13077,
+        "tp": 4236
+      },
+      "fpr": 0.02117935639451653,
+      "recall": 0.2446716340322301,
+      "precision": 0.2929663185559167,
+      "f1": 0.26664988039783455,
+      "roc_auc": 0.8855560125632139,
+      "average_precision": 0.21483040305884749,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 22,
+          "recall": 0.01168348380244291
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 3598,
+          "recall": 0.2527750456653084
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 591,
+          "recall": 0.5055603079555175
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 3,
+          "recall": 1.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.21414969726849434,
+      "accuracy": 0.9534
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 46,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.3352449787770956,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 478441,
+        "fp": 4246,
+        "fn": 2039,
+        "tp": 15274
+      },
+      "fpr": 0.008796590751356468,
+      "recall": 0.8822272280944955,
+      "precision": 0.7824795081967213,
+      "f1": 0.8293649716287025,
+      "roc_auc": 0.9936721114637926,
+      "average_precision": 0.8640443005316503,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 14,
+          "recall": 0.007434944237918215
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 14079,
+          "recall": 0.9891105803006885
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1161,
+          "recall": 0.9931565440547476
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.8640177826300629,
+      "accuracy": 0.98743
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 46,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.22918074842314826,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 474009,
+        "fp": 8678,
+        "fn": 1939,
+        "tp": 15374
+      },
+      "fpr": 0.017978524385367744,
+      "recall": 0.8880032345636227,
+      "precision": 0.6391984034591718,
+      "f1": 0.7433337362504533,
+      "roc_auc": 0.9936721114637926,
+      "average_precision": 0.8640443005316503,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 15,
+          "recall": 0.007966011683483803
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 14175,
+          "recall": 0.9958549950821975
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1164,
+          "recall": 0.9957228400342173
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.8640177826300629,
+      "accuracy": 0.978766
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 46,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.15943666051244534,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 468587,
+        "fp": 14100,
+        "fn": 1876,
+        "tp": 15437
+      },
+      "fpr": 0.02921147658834814,
+      "recall": 0.8916421186391729,
+      "precision": 0.5226326302603514,
+      "f1": 0.6589967982924226,
+      "roc_auc": 0.9936721114637926,
+      "average_precision": 0.8640443005316503,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 49,
+          "recall": 0.026022304832713755
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 14197,
+          "recall": 0.9974005901362933
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 19,
+          "recall": 1.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1169,
+          "recall": 1.0
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 2,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.8640177826300629,
+      "accuracy": 0.968048
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "history_rank",
+      "variant": "history_only",
+      "seed": null,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.99928,
+        "score": "history_rank",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 125,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 480512,
+        "fp": 2175,
+        "fn": 2082,
+        "tp": 15231
+      },
+      "fpr": 0.00450602564394732,
+      "recall": 0.8797435453127708,
+      "precision": 0.8750430885901413,
+      "f1": 0.8773870215155967,
+      "roc_auc": 0.9262406982235385,
+      "average_precision": 0.8119857252881288,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 14068,
+          "recall": 0.9883377827736406
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1162,
+          "recall": 0.9940119760479041
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.8085430236419989,
+      "accuracy": 0.991486
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "history_rank",
+      "variant": "history_only",
+      "seed": null,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.99692,
+        "score": "history_rank",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 227,
+        "calibration_fpr": 0.00908,
+        "calibration_ties_at_threshold": 666
+      },
+      "confusion": {
+        "tn": 478519,
+        "fp": 4168,
+        "fn": 2009,
+        "tp": 15304
+      },
+      "fpr": 0.008634995348952842,
+      "recall": 0.8839600300352336,
+      "precision": 0.7859490550534101,
+      "f1": 0.8320782927823841,
+      "roc_auc": 0.9262406982235385,
+      "average_precision": 0.8119857252881288,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 14141,
+          "recall": 0.9934663481804131
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1162,
+          "recall": 0.9940119760479041
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.8085430236419989,
+      "accuracy": 0.987646
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "history_rank",
+      "variant": "history_only",
+      "seed": null,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.99692,
+        "score": "history_rank",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 227,
+        "calibration_fpr": 0.00908,
+        "calibration_ties_at_threshold": 666
+      },
+      "confusion": {
+        "tn": 478519,
+        "fp": 4168,
+        "fn": 2009,
+        "tp": 15304
+      },
+      "fpr": 0.008634995348952842,
+      "recall": 0.8839600300352336,
+      "precision": 0.7859490550534101,
+      "f1": 0.8320782927823841,
+      "roc_auc": 0.9262406982235385,
+      "average_precision": 0.8119857252881288,
+      "attack_prevalence": 0.034626,
+      "by_attack_type": {
+        "Botnet Ares": {
+          "rows": 1883,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS-HOIC": {
+          "rows": 14234,
+          "detected": 14141,
+          "recall": 0.9934663481804131
+        },
+        "DDoS-LOIC-UDP": {
+          "rows": 19,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration - Communication Victim Attacker": {
+          "rows": 3,
+          "detected": 1,
+          "recall": 0.3333333333333333
+        },
+        "Infiltration - NMAP Portscan": {
+          "rows": 1169,
+          "detected": 1162,
+          "recall": 0.9940119760479041
+        },
+        "Web Attack - Brute Force": {
+          "rows": 3,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 2,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.8085430236419989,
+      "accuracy": 0.987646
+    }
+  ],
+  "paired_history_minus_flow_1pct": {
+    "isolation_forest": {
+      "fpr": {
+        "delta_pp": 0.042387717092028585,
+        "ci95_pp": [
+          0.011632883184689947,
+          0.07616587116777601
+        ],
+        "valid_bootstrap_replicates": 2000,
+        "blocks_with_class": 143
+      },
+      "recall": {
+        "delta_pp": 2.275746548836135,
+        "ci95_pp": [
+          0.7563851042179893,
+          12.976761659250224
+        ],
+        "valid_bootstrap_replicates": 2000,
+        "blocks_with_class": 35
+      }
+    },
+    "autoencoder": {
+      "fpr": {
+        "delta_pp": 0.22967264500597692,
+        "ci95_pp": [
+          0.1593929279976805,
+          0.30651006089285954
+        ],
+        "valid_bootstrap_replicates": 2000,
+        "blocks_with_class": 143
+      },
+      "recall": {
+        "delta_pp": 90.64517992260151,
+        "ci95_pp": [
+          49.90635387039507,
+          96.00320742320906
+        ],
+        "valid_bootstrap_replicates": 2000,
+        "blocks_with_class": 35
+      }
+    }
+  },
+  "daily_at_1pct": [
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 42,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 19,
+      "fp": 788
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 42,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 19,
+      "fp": 824
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 42,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 2,
+      "fp": 729
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 42,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 2,
+      "fp": 731
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 42,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 3,
+      "fp": 868
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 42,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 3,
+      "fp": 848
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 42,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 345,
+      "fp": 990
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 42,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 603,
+      "fp": 1047
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 42,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 241,
+      "fp": 933
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 42,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 475,
+      "fp": 927
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 42,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 14,
+      "fp": 871
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 42,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 14,
+      "fp": 882
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 43,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 19,
+      "fp": 762
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 43,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 19,
+      "fp": 804
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 43,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 2,
+      "fp": 705
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 43,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 2,
+      "fp": 716
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 43,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 3,
+      "fp": 811
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 43,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 3,
+      "fp": 831
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 43,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 303,
+      "fp": 915
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 43,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 611,
+      "fp": 985
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 43,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 234,
+      "fp": 845
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 43,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 474,
+      "fp": 878
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 43,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 14,
+      "fp": 845
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 43,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 14,
+      "fp": 845
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 44,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 19,
+      "fp": 763
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 44,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 19,
+      "fp": 841
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 44,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 2,
+      "fp": 712
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 44,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 2,
+      "fp": 753
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 44,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 3,
+      "fp": 799
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 44,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 3,
+      "fp": 857
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 44,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 515,
+      "fp": 950
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 44,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 604,
+      "fp": 1049
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 44,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 399,
+      "fp": 878
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 44,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 475,
+      "fp": 927
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 44,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 14,
+      "fp": 851
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 44,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 14,
+      "fp": 902
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 45,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 19,
+      "fp": 777
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 45,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 19,
+      "fp": 827
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 45,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 2,
+      "fp": 739
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 45,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 2,
+      "fp": 745
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 45,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 3,
+      "fp": 821
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 45,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 3,
+      "fp": 855
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 45,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 329,
+      "fp": 978
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 45,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 614,
+      "fp": 1029
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 45,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 237,
+      "fp": 928
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 45,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 476,
+      "fp": 912
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 45,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 14,
+      "fp": 884
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 45,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 14,
+      "fp": 876
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 46,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 19,
+      "fp": 769
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 46,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 19,
+      "fp": 850
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 46,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 2,
+      "fp": 715
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 46,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 2,
+      "fp": 753
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 46,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 3,
+      "fp": 861
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 46,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 3,
+      "fp": 874
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 46,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 475,
+      "fp": 974
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 46,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 602,
+      "fp": 1083
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 46,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 361,
+      "fp": 920
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 46,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 475,
+      "fp": 940
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 46,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 14,
+      "fp": 880
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 46,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 14,
+      "fp": 893
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 42,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 19,
+      "fp": 1033
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 42,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 14249,
+      "fp": 910
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 42,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 2,
+      "fp": 987
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 42,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 0,
+      "fp": 986
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 42,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 3,
+      "fp": 982
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 42,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 0,
+      "fp": 921
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 42,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 32,
+      "fp": 1263
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 42,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 656,
+      "fp": 1421
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 42,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 17,
+      "fp": 1037
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 42,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 506,
+      "fp": 1562
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 42,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 14,
+      "fp": 980
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 42,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 571,
+      "fp": 1126
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 43,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 19,
+      "fp": 1022
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 43,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 14245,
+      "fp": 727
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 43,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 2,
+      "fp": 846
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 43,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 2,
+      "fp": 871
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 43,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 3,
+      "fp": 957
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 43,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 3,
+      "fp": 1002
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 43,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 287,
+      "fp": 1255
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 43,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 649,
+      "fp": 1587
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 43,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 219,
+      "fp": 988
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 43,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 502,
+      "fp": 1005
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 43,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 14,
+      "fp": 906
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 43,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 1039,
+      "fp": 844
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 44,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 19,
+      "fp": 970
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 44,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 14224,
+      "fp": 806
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 44,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 2,
+      "fp": 769
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 44,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 1,
+      "fp": 1009
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 44,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 3,
+      "fp": 861
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 44,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 1,
+      "fp": 1019
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 44,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 48,
+      "fp": 1163
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 44,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 657,
+      "fp": 1384
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 44,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 39,
+      "fp": 920
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 44,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 507,
+      "fp": 1075
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 44,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 14,
+      "fp": 902
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 44,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 730,
+      "fp": 1052
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 45,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 23,
+      "fp": 841
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 45,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 14251,
+      "fp": 857
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 45,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 2,
+      "fp": 965
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 45,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 0,
+      "fp": 1427
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 45,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 3,
+      "fp": 1045
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 45,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 0,
+      "fp": 1357
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 45,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 267,
+      "fp": 1077
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 45,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 653,
+      "fp": 1245
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 45,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 193,
+      "fp": 1035
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 45,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 506,
+      "fp": 1162
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 45,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 14,
+      "fp": 990
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 45,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 1004,
+      "fp": 1032
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 46,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 26,
+      "fp": 770
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 46,
+      "day": "2018-02-21",
+      "attacks": 14253,
+      "benign": 76719,
+      "tp": 14194,
+      "fp": 950
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 46,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 2,
+      "fp": 839
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 46,
+      "day": "2018-02-22",
+      "attacks": 2,
+      "benign": 79195,
+      "tp": 0,
+      "fp": 2394
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 46,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 3,
+      "fp": 894
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 46,
+      "day": "2018-02-23",
+      "attacks": 3,
+      "benign": 77602,
+      "tp": 0,
+      "fp": 1867
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 46,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 315,
+      "fp": 1249
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 46,
+      "day": "2018-02-28",
+      "attacks": 660,
+      "benign": 84287,
+      "tp": 658,
+      "fp": 1258
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 46,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 245,
+      "fp": 992
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 46,
+      "day": "2018-03-01",
+      "attacks": 512,
+      "benign": 84622,
+      "tp": 507,
+      "fp": 1275
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 46,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 14,
+      "fp": 984
+    },
+    {
+      "dataset": "2018_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 46,
+      "day": "2018-03-02",
+      "attacks": 1883,
+      "benign": 80262,
+      "tp": 15,
+      "fp": 934
+    }
+  ],
+  "checkpoint_sha256": [
+    {
+      "path": "improvements/2018_corrected/isolation_forest_flow_log_42.joblib",
+      "sha256": "b092d0cd8a48252d248e91c2cb8200a98429d1d2572654c21d04adc7813dff60"
+    },
+    {
+      "path": "improvements/2018_corrected/isolation_forest_history_log_42.joblib",
+      "sha256": "0a629806befbe85024f07683f3f240b8eb0c0b29ceea8b0c02ec79f0b85f4a59"
+    },
+    {
+      "path": "improvements/2018_corrected/isolation_forest_flow_log_43.joblib",
+      "sha256": "208ee8cd213d38f35ed7c368f0d43ddc8876440c6a1a65d0d87a6ce48b18a4f4"
+    },
+    {
+      "path": "improvements/2018_corrected/isolation_forest_history_log_43.joblib",
+      "sha256": "bc83eadf1972a80968832286ce0a470b357e574106eb1442bff0488a0236638a"
+    },
+    {
+      "path": "improvements/2018_corrected/isolation_forest_flow_log_44.joblib",
+      "sha256": "5d1869ea8716945f95e325dc1ca1c2bd7fe0dc75e55d8c0b239bde68414e0cb3"
+    },
+    {
+      "path": "improvements/2018_corrected/isolation_forest_history_log_44.joblib",
+      "sha256": "b58b9da3d53391e73c78d2109696fdcfdce5b31a5440ad3093e52c8c958ddae5"
+    },
+    {
+      "path": "improvements/2018_corrected/isolation_forest_flow_log_45.joblib",
+      "sha256": "64ab7be78e537a601490ed3649b825e60938395a78aac7eff7314214c3a44df3"
+    },
+    {
+      "path": "improvements/2018_corrected/isolation_forest_history_log_45.joblib",
+      "sha256": "a2ba5102446c01cfa1006ce03a296c61b76ec0814d4637b045604046a53ba394"
+    },
+    {
+      "path": "improvements/2018_corrected/isolation_forest_flow_log_46.joblib",
+      "sha256": "92d744daf5ee5511707db5b2655e166e9ac74ccaaaef902423f3c9247e87963a"
+    },
+    {
+      "path": "improvements/2018_corrected/isolation_forest_history_log_46.joblib",
+      "sha256": "502b097bdf9bd0675868dbc73ecae39fdbd91e079addc161685dd3707c198b26"
+    },
+    {
+      "path": "improvements/2018_corrected/autoencoder_flow_log_42.joblib",
+      "sha256": "d52601c64b7067b6f052dd4c24c9edae78179d09acbbcbf72612bcf0f2d18a0a"
+    },
+    {
+      "path": "improvements/2018_corrected/autoencoder_history_log_42.joblib",
+      "sha256": "c4c472c0d6f093314f071c3d71884159e4939f4461861683616de9baa8c213a8"
+    },
+    {
+      "path": "improvements/2018_corrected/autoencoder_flow_log_43.joblib",
+      "sha256": "d8d98821651b050bcceac02dd35922ceb5b56d18443824effeb8a6775624ccb7"
+    },
+    {
+      "path": "improvements/2018_corrected/autoencoder_history_log_43.joblib",
+      "sha256": "c06acf0e8809c31ea302f18482b744bc7c2395eb878426e37e7884908600b330"
+    },
+    {
+      "path": "improvements/2018_corrected/autoencoder_flow_log_44.joblib",
+      "sha256": "32d8e59085314b0f4c38c396ce01474e5ccede5d42d0686fe37cf66caeca8f67"
+    },
+    {
+      "path": "improvements/2018_corrected/autoencoder_history_log_44.joblib",
+      "sha256": "857dd23853c3eefde75cbcb71e946cfe72d67dcbb28b2a1ea30b1468c3bd37bd"
+    },
+    {
+      "path": "improvements/2018_corrected/autoencoder_flow_log_45.joblib",
+      "sha256": "59ef9941006dddd125eac7f5ed3601bfa48c5e4861be26191f1b400fb64bc701"
+    },
+    {
+      "path": "improvements/2018_corrected/autoencoder_history_log_45.joblib",
+      "sha256": "1465413d406fb81d7263888acabb9fe459dd0a1553cf169e2a9baaa3bde3f036"
+    },
+    {
+      "path": "improvements/2018_corrected/autoencoder_flow_log_46.joblib",
+      "sha256": "781db61cb6a4ce2a0bb60c5c7ac75cda13292a7479df8747534b866be0bf3091"
+    },
+    {
+      "path": "improvements/2018_corrected/autoencoder_history_log_46.joblib",
+      "sha256": "a26d9947e3b755e29a12bc061fb3579cfeba94a4a8ce737748d64d6d222400c1"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "chosen": "history_only",
+  "dev_candidates": {
+    "history_log_11": {
+      "mean_recall": 0.0,
+      "mean_ap": 0.6190737484388802
+    },
+    "history_only": {
+      "mean_recall": 0.9999594994127415,
+      "mean_ap": 0.9999564040364884
+    },
+    "history_with_size": {
+      "mean_recall": 0.0,
+      "mean_ap": 0.8134158673835881
+    }
+  }
+}

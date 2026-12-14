@@ -1,0 +1,46 @@
+{
+  "dataset": "2017_corrected",
+  "sample_counts": {
+    "train": 50000,
+    "calibration": 50000,
+    "test": 500000
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "alpha": 0.01,
+  "min_count": 1000,
+  "max_recall_loss_pp": 2.0,
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 1729,
+  "block_minutes": 30,
+  "explanation_cohort_size": 50000,
+  "controlled_rows": 128,
+  "sensitivity": [
+    {
+      "alpha": 0.005,
+      "min_count": 1000
+    },
+    {
+      "alpha": 0.02,
+      "min_count": 1000
+    },
+    {
+      "alpha": 0.01,
+      "min_count": 500
+    },
+    {
+      "alpha": 0.01,
+      "min_count": 2000
+    }
+  ],
+  "expected_explanations": {
+    "DDoS": "packet_dynamics",
+    "Portscan": "destination_diversity",
+    "Infiltration - Portscan": "destination_diversity"
+  }
+}

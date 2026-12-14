@@ -1,0 +1,28 @@
+{
+  "isolation_forest": {
+    "chosen": "history_log",
+    "dev_candidates": {
+      "flow_log": {
+        "mean_recall": 0.0,
+        "mean_ap": 0.0850781137988941
+      },
+      "history_log": {
+        "mean_recall": 0.0,
+        "mean_ap": 0.14008320568754784
+      }
+    }
+  },
+  "autoencoder": {
+    "chosen": "history_log",
+    "dev_candidates": {
+      "flow_log": {
+        "mean_recall": 0.5671785028790787,
+        "mean_ap": 0.38521359115468023
+      },
+      "history_log": {
+        "mean_recall": 0.8222648752399232,
+        "mean_ap": 0.5732922981111864
+      }
+    }
+  }
+}

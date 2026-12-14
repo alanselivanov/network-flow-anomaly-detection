@@ -1,0 +1,384 @@
+{
+  "dataset": "2018_corrected",
+  "evaluation_split": "dev",
+  "sampling": "Lowest MD5 ranks by source_file, source_row and seed, after the eligibility filters",
+  "model": "Dense autoencoder via MLPRegressor with identical input and target",
+  "model_parameters": {
+    "hidden_layer_sizes": [
+      16,
+      8,
+      3,
+      8,
+      16
+    ],
+    "activation": "relu",
+    "loss": "squared_error",
+    "solver": "adam",
+    "batch_size": 512,
+    "learning_rate_init": 0.001,
+    "shuffle": false,
+    "random_state": 42
+  },
+  "features": [
+    "duration_us",
+    "fwd_packets",
+    "bwd_packets",
+    "fwd_payload_bytes",
+    "bwd_payload_bytes",
+    "flow_iat_mean_us",
+    "flow_iat_std_us",
+    "packet_payload_mean_bytes"
+  ],
+  "versions": {
+    "numpy": "2.2.6",
+    "sklearn": "1.7.2",
+    "duckdb": "1.4.4"
+  },
+  "samples": {
+    "train": {
+      "rows": 50000,
+      "attack_rows": 0,
+      "capture_days": [
+        "2018-02-14",
+        "2018-02-15"
+      ],
+      "sample_keys_sha256": "8321e113c923e2eaca60b39b3e9dfeade506edb4e858bf63929e3542b5a31864",
+      "source_crc32": {
+        "Wednesday-14-02-2018.csv": "af553b82",
+        "Thursday-15-02-2018.csv": "8aec59d2"
+      }
+    },
+    "calibration": {
+      "rows": 50000,
+      "attack_rows": 0,
+      "capture_days": [
+        "2018-02-20"
+      ],
+      "sample_keys_sha256": "0acf553d8b1e1cac0b0cb1cb9dadce8da503516b545c080aa9ee8aa72e1504e9",
+      "source_crc32": {
+        "Tuesday-20-02-2018.csv": "e0a48bbb"
+      }
+    },
+    "dev": {
+      "rows": 100000,
+      "attack_rows": 24691,
+      "capture_days": [
+        "2018-02-16"
+      ],
+      "sample_keys_sha256": "6c14db9415c6516a39b686823fbdf436c7ae3f529e18a348a1711a924a320ceb",
+      "source_crc32": {
+        "Friday-16-02-2018.csv": "e9afc9aa"
+      }
+    }
+  },
+  "training": {
+    "fit_rows": 45000,
+    "holdout_rows": 5000,
+    "holdout_rule": "flow_start_utc >= cutoff from the last 10% of the ordered train pool",
+    "holdout_start_utc": "2018-02-15T19:39:16.862984",
+    "preprocessing": [
+      "log1p",
+      "StandardScaler fitted on fit rows"
+    ],
+    "max_epochs": 60,
+    "patience": 8,
+    "epochs_run": 60,
+    "best_epoch": 60,
+    "best_holdout_mse": 0.0322150626823712,
+    "history": [
+      {
+        "epoch": 1,
+        "holdout_mse": 0.7875693712693668
+      },
+      {
+        "epoch": 2,
+        "holdout_mse": 0.3203369647446081
+      },
+      {
+        "epoch": 3,
+        "holdout_mse": 0.2922224945578221
+      },
+      {
+        "epoch": 4,
+        "holdout_mse": 0.2849374721564554
+      },
+      {
+        "epoch": 5,
+        "holdout_mse": 0.2803776253763923
+      },
+      {
+        "epoch": 6,
+        "holdout_mse": 0.26329197766835066
+      },
+      {
+        "epoch": 7,
+        "holdout_mse": 0.16992305674589278
+      },
+      {
+        "epoch": 8,
+        "holdout_mse": 0.11370743942076647
+      },
+      {
+        "epoch": 9,
+        "holdout_mse": 0.10331694145322037
+      },
+      {
+        "epoch": 10,
+        "holdout_mse": 0.09844230311793374
+      },
+      {
+        "epoch": 11,
+        "holdout_mse": 0.08093628399816766
+      },
+      {
+        "epoch": 12,
+        "holdout_mse": 0.07106191237995105
+      },
+      {
+        "epoch": 13,
+        "holdout_mse": 0.0678396573806805
+      },
+      {
+        "epoch": 14,
+        "holdout_mse": 0.0608135652082118
+      },
+      {
+        "epoch": 15,
+        "holdout_mse": 0.05851961378288082
+      },
+      {
+        "epoch": 16,
+        "holdout_mse": 0.056910765879216944
+      },
+      {
+        "epoch": 17,
+        "holdout_mse": 0.05574590269564242
+      },
+      {
+        "epoch": 18,
+        "holdout_mse": 0.054609921338872144
+      },
+      {
+        "epoch": 19,
+        "holdout_mse": 0.05343998918110517
+      },
+      {
+        "epoch": 20,
+        "holdout_mse": 0.05245304266158687
+      },
+      {
+        "epoch": 21,
+        "holdout_mse": 0.05188766300858053
+      },
+      {
+        "epoch": 22,
+        "holdout_mse": 0.05122663287287495
+      },
+      {
+        "epoch": 23,
+        "holdout_mse": 0.05087389631605782
+      },
+      {
+        "epoch": 24,
+        "holdout_mse": 0.05027467749663299
+      },
+      {
+        "epoch": 25,
+        "holdout_mse": 0.049891607154105864
+      },
+      {
+        "epoch": 26,
+        "holdout_mse": 0.049357979008792734
+      },
+      {
+        "epoch": 27,
+        "holdout_mse": 0.04883376653891471
+      },
+      {
+        "epoch": 28,
+        "holdout_mse": 0.04850179325743472
+      },
+      {
+        "epoch": 29,
+        "holdout_mse": 0.04813098410638117
+      },
+      {
+        "epoch": 30,
+        "holdout_mse": 0.047699035419237826
+      },
+      {
+        "epoch": 31,
+        "holdout_mse": 0.04687246821588542
+      },
+      {
+        "epoch": 32,
+        "holdout_mse": 0.046064587931565024
+      },
+      {
+        "epoch": 33,
+        "holdout_mse": 0.04537344435812275
+      },
+      {
+        "epoch": 34,
+        "holdout_mse": 0.044907166385520156
+      },
+      {
+        "epoch": 35,
+        "holdout_mse": 0.04425311700055654
+      },
+      {
+        "epoch": 36,
+        "holdout_mse": 0.04360087945197127
+      },
+      {
+        "epoch": 37,
+        "holdout_mse": 0.04292297599946006
+      },
+      {
+        "epoch": 38,
+        "holdout_mse": 0.04212927367886656
+      },
+      {
+        "epoch": 39,
+        "holdout_mse": 0.04154698506554617
+      },
+      {
+        "epoch": 40,
+        "holdout_mse": 0.04110815070796714
+      },
+      {
+        "epoch": 41,
+        "holdout_mse": 0.04121475021387754
+      },
+      {
+        "epoch": 42,
+        "holdout_mse": 0.040536991075189266
+      },
+      {
+        "epoch": 43,
+        "holdout_mse": 0.040143201058759424
+      },
+      {
+        "epoch": 44,
+        "holdout_mse": 0.04003044656276109
+      },
+      {
+        "epoch": 45,
+        "holdout_mse": 0.039291607907356654
+      },
+      {
+        "epoch": 46,
+        "holdout_mse": 0.03856601552678488
+      },
+      {
+        "epoch": 47,
+        "holdout_mse": 0.03727700443068199
+      },
+      {
+        "epoch": 48,
+        "holdout_mse": 0.03653634297216961
+      },
+      {
+        "epoch": 49,
+        "holdout_mse": 0.03593725546804853
+      },
+      {
+        "epoch": 50,
+        "holdout_mse": 0.035652450067484256
+      },
+      {
+        "epoch": 51,
+        "holdout_mse": 0.03502171404120657
+      },
+      {
+        "epoch": 52,
+        "holdout_mse": 0.03461629825531894
+      },
+      {
+        "epoch": 53,
+        "holdout_mse": 0.0345756784551895
+      },
+      {
+        "epoch": 54,
+        "holdout_mse": 0.033933560583839895
+      },
+      {
+        "epoch": 55,
+        "holdout_mse": 0.03353990788771589
+      },
+      {
+        "epoch": 56,
+        "holdout_mse": 0.03327159776206273
+      },
+      {
+        "epoch": 57,
+        "holdout_mse": 0.03301218203158752
+      },
+      {
+        "epoch": 58,
+        "holdout_mse": 0.03277563227124419
+      },
+      {
+        "epoch": 59,
+        "holdout_mse": 0.033034376065340584
+      },
+      {
+        "epoch": 60,
+        "holdout_mse": 0.0322150626823712
+      }
+    ]
+  },
+  "threshold": {
+    "value": 0.31301635133430816,
+    "score": "Mean squared error on scaled features",
+    "comparison": "score > threshold",
+    "calibration_target_fpr": 0.01,
+    "calibration_alerts": 500,
+    "calibration_fpr": 0.01,
+    "calibration_ties_at_threshold": 1
+  },
+  "dev": {
+    "confusion": {
+      "tn": 74653,
+      "fp": 656,
+      "fn": 24690,
+      "tp": 1
+    },
+    "fpr": 0.008710778260234501,
+    "recall": 4.050058725851525e-05,
+    "precision": 0.0015220700152207,
+    "f1": 7.890168849613381e-05,
+    "roc_auc": 0.7375332770911402,
+    "average_precision": 0.3696996822074507,
+    "attack_prevalence": 0.24691,
+    "by_attack_type": {
+      "DoS Hulk": {
+        "rows": 24691,
+        "detected": 1,
+        "recall": 4.050058725851525e-05
+      }
+    }
+  },
+  "isolation_forest_dev": {
+    "confusion": {
+      "tn": 74657,
+      "fp": 652,
+      "fn": 24691,
+      "tp": 0
+    },
+    "fpr": 0.008657663758647705,
+    "recall": 0.0,
+    "precision": 0.0,
+    "f1": 0.0,
+    "roc_auc": 0.6892188208449533,
+    "average_precision": 0.3144296415838106,
+    "attack_prevalence": 0.24691,
+    "by_attack_type": {
+      "DoS Hulk": {
+        "rows": 24691,
+        "detected": 0,
+        "recall": 0.0
+      }
+    }
+  }
+}

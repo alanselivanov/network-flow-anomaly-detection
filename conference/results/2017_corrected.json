@@ -1,0 +1,5217 @@
+{
+  "samples": {
+    "train": {
+      "rows": 50000,
+      "attack_rows": 0,
+      "capture_days": [
+        "2017-07-03"
+      ],
+      "sample_keys_sha256": "9dc7ebde88ccccb591ffe7c297b96b8e4d93daf712de0cd68618ddd1f377a8ac",
+      "source_crc32": {
+        "monday.csv": "e08d4445"
+      }
+    },
+    "calibration": {
+      "rows": 50000,
+      "attack_rows": 0,
+      "capture_days": [
+        "2017-07-05"
+      ],
+      "sample_keys_sha256": "650b8e72f706c1ef377558dcbc7778443406da574159d66fa77901565979e0f4",
+      "source_crc32": {
+        "wednesday.csv": "f5b1c8f4"
+      }
+    },
+    "dev": {
+      "rows": 100000,
+      "attack_rows": 2084,
+      "capture_days": [
+        "2017-07-04"
+      ],
+      "sample_keys_sha256": "7728d5407a168397f948cb8e641b0829735009759c513600a8b4253e7705f9f8",
+      "source_crc32": {
+        "tuesday.csv": "df090cf7"
+      }
+    },
+    "test": {
+      "rows": 500000,
+      "attack_rows": 180920,
+      "capture_days": [
+        "2017-07-06",
+        "2017-07-07"
+      ],
+      "sample_keys_sha256": "9a7e1631058bfac38c9b9c54badaa8aa8cff717347e7fbe3ed789967454942b0",
+      "source_crc32": {
+        "thursday.csv": "fe95440c",
+        "friday.csv": "2acdecd2"
+      }
+    }
+  },
+  "results": [
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 42,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.6823595353118358,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 242,
+        "calibration_fpr": 0.00484,
+        "calibration_ties_at_threshold": 9
+      },
+      "confusion": {
+        "tn": 316325,
+        "fp": 2755,
+        "fn": 66136,
+        "tp": 114784
+      },
+      "fpr": 0.00863419832017049,
+      "recall": 0.634446164050409,
+      "precision": 0.9765609712520951,
+      "f1": 0.7691776759956979,
+      "roc_auc": 0.9779305047806164,
+      "average_precision": 0.9475449279735596,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 27421,
+          "recall": 0.6919951546964115
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87358,
+          "recall": 0.9925240865297219
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9425765640344821,
+      "accuracy": 0.862218
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 42,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.6620738608723646,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 314439,
+        "fp": 4641,
+        "fn": 54920,
+        "tp": 126000
+      },
+      "fpr": 0.0145449417074088,
+      "recall": 0.6964404156533275,
+      "precision": 0.9644751647645073,
+      "f1": 0.8088303735063118,
+      "roc_auc": 0.9779305047806164,
+      "average_precision": 0.9475449279735596,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 8,
+          "recall": 0.018957345971563982
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 38609,
+          "recall": 0.9743350325543835
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87378,
+          "recall": 0.9927513179421923
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9425765640344821,
+      "accuracy": 0.880878
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 42,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.6203188876017525,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 2
+      },
+      "confusion": {
+        "tn": 310902,
+        "fp": 8178,
+        "fn": 53937,
+        "tp": 126983
+      },
+      "fpr": 0.0256299360661903,
+      "recall": 0.7018737563564006,
+      "precision": 0.9394943807755196,
+      "f1": 0.8034839170971998,
+      "roc_auc": 0.9779305047806164,
+      "average_precision": 0.9475449279735596,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 22,
+          "recall": 0.052132701421800945
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 38974,
+          "recall": 0.9835461565638722
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87927,
+          "recall": 0.9989888202145064
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9425765640344821,
+      "accuracy": 0.87577
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 42,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.6589276157185684,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 249,
+        "calibration_fpr": 0.00498,
+        "calibration_ties_at_threshold": 2
+      },
+      "confusion": {
+        "tn": 316879,
+        "fp": 2201,
+        "fn": 57777,
+        "tp": 123143
+      },
+      "fpr": 0.006897956625297731,
+      "recall": 0.6806489055936326,
+      "precision": 0.9824403242277253,
+      "f1": 0.8041624219627511,
+      "roc_auc": 0.9867930223149293,
+      "average_precision": 0.9602858802274642,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 1,
+          "recall": 0.002369668246445498
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 35380,
+          "recall": 0.8928481300156463
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87757,
+          "recall": 0.9970573532085075
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9596428135987034,
+      "accuracy": 0.880044
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 42,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.6373425106192723,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 315013,
+        "fp": 4067,
+        "fn": 54048,
+        "tp": 126872
+      },
+      "fpr": 0.012746019806944967,
+      "recall": 0.7012602255140393,
+      "precision": 0.9689397352965885,
+      "f1": 0.8136497583843981,
+      "roc_auc": 0.9867930223149293,
+      "average_precision": 0.9602858802274642,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 4,
+          "recall": 0.009478672985781991
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 1,
+          "recall": 1.8950161076369148e-05
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 38967,
+          "recall": 0.9833695048705395
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87840,
+          "recall": 0.99800036357026
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9596428135987034,
+      "accuracy": 0.88377
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 42,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.6039935894161967,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 311129,
+        "fp": 7951,
+        "fn": 53558,
+        "tp": 127362
+      },
+      "fpr": 0.024918515732731603,
+      "recall": 0.7039686049082468,
+      "precision": 0.9412399399909839,
+      "f1": 0.8054946827181224,
+      "roc_auc": 0.9867930223149293,
+      "average_precision": 0.9602858802274642,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 16,
+          "recall": 0.037914691943127965
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 1,
+          "recall": 1.8950161076369148e-05
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 14,
+          "recall": 0.6363636363636364
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39324,
+          "recall": 0.9923787412305052
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87951,
+          "recall": 0.999261497909471
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 1,
+          "recall": 0.125
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9596428135987034,
+      "accuracy": 0.876982
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 43,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.686578642260479,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 248,
+        "calibration_fpr": 0.00496,
+        "calibration_ties_at_threshold": 20
+      },
+      "confusion": {
+        "tn": 316785,
+        "fp": 2295,
+        "fn": 67133,
+        "tp": 113787
+      },
+      "fpr": 0.0071925535915757805,
+      "recall": 0.62893544107893,
+      "precision": 0.9802294929446426,
+      "f1": 0.766237264395526,
+      "roc_auc": 0.977641116815892,
+      "average_precision": 0.9472346087011005,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 26420,
+          "recall": 0.666733962549841
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87362,
+          "recall": 0.9925695328122159
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.942892573138044,
+      "accuracy": 0.861144
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 43,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.6706504680661445,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 472,
+        "calibration_fpr": 0.00944,
+        "calibration_ties_at_threshold": 40
+      },
+      "confusion": {
+        "tn": 314491,
+        "fp": 4589,
+        "fn": 60441,
+        "tp": 120479
+      },
+      "fpr": 0.014381973172872008,
+      "recall": 0.6659241653769622,
+      "precision": 0.9633079604695046,
+      "f1": 0.7874753258297711,
+      "roc_auc": 0.977641116815892,
+      "average_precision": 0.9472346087011005,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 1,
+          "recall": 0.002369668246445498
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 33095,
+          "recall": 0.8351839701206278
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87378,
+          "recall": 0.9927513179421923
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.942892573138044,
+      "accuracy": 0.86994
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 43,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.6334309766078561,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 999,
+        "calibration_fpr": 0.01998,
+        "calibration_ties_at_threshold": 2
+      },
+      "confusion": {
+        "tn": 310966,
+        "fp": 8114,
+        "fn": 53939,
+        "tp": 126981
+      },
+      "fpr": 0.02542935940829886,
+      "recall": 0.7018627017466283,
+      "precision": 0.9399385617528406,
+      "f1": 0.8036390677657707,
+      "roc_auc": 0.977641116815892,
+      "average_precision": 0.9472346087011005,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 20,
+          "recall": 0.04739336492890995
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 38976,
+          "recall": 0.983596628476253
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87925,
+          "recall": 0.9989660970732595
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.942892573138044,
+      "accuracy": 0.875894
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 43,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.6613219338529134,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 316945,
+        "fp": 2135,
+        "fn": 56769,
+        "tp": 124151
+      },
+      "fpr": 0.006691111946847185,
+      "recall": 0.6862204289188591,
+      "precision": 0.9830939296517429,
+      "f1": 0.8082589532756521,
+      "roc_auc": 0.9878301334849326,
+      "average_precision": 0.9628767902756872,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 1,
+          "recall": 0.002369668246445498
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 4,
+          "recall": 0.18181818181818182
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 36789,
+          "recall": 0.9284055922878918
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87357,
+          "recall": 0.9925127249590984
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9621507101953561,
+      "accuracy": 0.882192
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 43,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.638593370129863,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 315331,
+        "fp": 3749,
+        "fn": 54093,
+        "tp": 126827
+      },
+      "fpr": 0.011749404538046885,
+      "recall": 0.7010114967941632,
+      "precision": 0.9712887513785076,
+      "f1": 0.8143090119937335,
+      "roc_auc": 0.9878301334849326,
+      "average_precision": 0.9628767902756872,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 3,
+          "recall": 0.0071090047393364926
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 1,
+          "recall": 1.8950161076369148e-05
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 38921,
+          "recall": 0.982208650885782
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87842,
+          "recall": 0.998023086711507
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9621507101953561,
+      "accuracy": 0.884316
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 43,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.5980800259528126,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 311007,
+        "fp": 8073,
+        "fn": 53450,
+        "tp": 127470
+      },
+      "fpr": 0.025300864986837156,
+      "recall": 0.7045655538359495,
+      "precision": 0.9404395653039994,
+      "f1": 0.8055918069410958,
+      "roc_auc": 0.9878301334849326,
+      "average_precision": 0.9628767902756872,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 19,
+          "recall": 0.045023696682464455
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 61,
+          "recall": 0.0011559598256585181
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 11,
+          "recall": 0.5
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39352,
+          "recall": 0.9930853480038359
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87971,
+          "recall": 0.9994887293219414
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 1,
+          "recall": 0.125
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9621507101953561,
+      "accuracy": 0.876954
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 44,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.6944791096677112,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 237,
+        "calibration_fpr": 0.00474,
+        "calibration_ties_at_threshold": 16
+      },
+      "confusion": {
+        "tn": 316367,
+        "fp": 2713,
+        "fn": 66111,
+        "tp": 114809
+      },
+      "fpr": 0.008502569888429234,
+      "recall": 0.6345843466725625,
+      "precision": 0.9769149606031211,
+      "f1": 0.7693890270136241,
+      "roc_auc": 0.9791490470138543,
+      "average_precision": 0.9540622230300975,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 27443,
+          "recall": 0.6925503457325998
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87361,
+          "recall": 0.9925581712415924
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.94969751028572,
+      "accuracy": 0.862352
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 44,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.663057648126329,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 314448,
+        "fp": 4632,
+        "fn": 54276,
+        "tp": 126644
+      },
+      "fpr": 0.014516735614892817,
+      "recall": 0.7,
+      "precision": 0.9647155611078948,
+      "f1": 0.8113108431882535,
+      "roc_auc": 0.9791490470138543,
+      "average_precision": 0.9540622230300975,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 1,
+          "recall": 0.002369668246445498
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 38730,
+          "recall": 0.9773885832534195
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87908,
+          "recall": 0.9987729503726596
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.94969751028572,
+      "accuracy": 0.882184
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 44,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.6254121436520172,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 999,
+        "calibration_fpr": 0.01998,
+        "calibration_ties_at_threshold": 3
+      },
+      "confusion": {
+        "tn": 310893,
+        "fp": 8187,
+        "fn": 53802,
+        "tp": 127118
+      },
+      "fpr": 0.02565814215870628,
+      "recall": 0.7026199425160292,
+      "precision": 0.9394922582314031,
+      "f1": 0.8039718554826468,
+      "roc_auc": 0.9791490470138543,
+      "average_precision": 0.9540622230300975,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 21,
+          "recall": 0.04976303317535545
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39100,
+          "recall": 0.9867258870438601
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87938,
+          "recall": 0.9991137974913652
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 12,
+          "recall": 0.9230769230769231
+        }
+      },
+      "pr_auc_trapezoid": 0.94969751028572,
+      "accuracy": 0.876022
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 44,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.6595544492949681,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 316931,
+        "fp": 2149,
+        "fn": 55720,
+        "tp": 125200
+      },
+      "fpr": 0.006734988090760938,
+      "recall": 0.6920185717444174,
+      "precision": 0.9831251128787819,
+      "f1": 0.8122775887293241,
+      "roc_auc": 0.9863120129378709,
+      "average_precision": 0.959433649359791,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 1,
+          "recall": 0.002369668246445498
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 37444,
+          "recall": 0.9449351435925907
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87750,
+          "recall": 0.9969778222141429
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.958575797712973,
+      "accuracy": 0.884262
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 44,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.6388632220855417,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 315364,
+        "fp": 3716,
+        "fn": 54002,
+        "tp": 126918
+      },
+      "fpr": 0.011645982198821613,
+      "recall": 0.7015144815388017,
+      "precision": 0.9715541130180504,
+      "f1": 0.8147415857283168,
+      "roc_auc": 0.9863120129378709,
+      "average_precision": 0.959433649359791,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 3,
+          "recall": 0.0071090047393364926
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 1,
+          "recall": 1.8950161076369148e-05
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39012,
+          "recall": 0.9845051228991066
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87844,
+          "recall": 0.998045809852754
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 41,
+          "recall": 0.9534883720930233
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 12,
+          "recall": 0.9230769230769231
+        }
+      },
+      "pr_auc_trapezoid": 0.958575797712973,
+      "accuracy": 0.884564
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 44,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.6015410691899321,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 311176,
+        "fp": 7904,
+        "fn": 53523,
+        "tp": 127397
+      },
+      "fpr": 0.024771217249592577,
+      "recall": 0.7041620605792616,
+      "precision": 0.9415821021278483,
+      "f1": 0.8057466139187467,
+      "roc_auc": 0.9863120129378709,
+      "average_precision": 0.959433649359791,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 20,
+          "recall": 0.04739336492890995
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 10,
+          "recall": 0.00018950161076369148
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 12,
+          "recall": 0.5454545454545454
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39344,
+          "recall": 0.9928834603543129
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87955,
+          "recall": 0.9993069441919651
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 1,
+          "recall": 0.125
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.958575797712973,
+      "accuracy": 0.877146
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 45,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.689758541888352,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 316910,
+        "fp": 2170,
+        "fn": 67278,
+        "tp": 113642
+      },
+      "fpr": 0.0068008023066315655,
+      "recall": 0.62813398187044,
+      "precision": 0.9812627361586018,
+      "f1": 0.7659571599962256,
+      "roc_auc": 0.9780265153119857,
+      "average_precision": 0.9494699012201904,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 26345,
+          "recall": 0.6648412658355625
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87292,
+          "recall": 0.9917742228685693
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9440748576620885,
+      "accuracy": 0.861104
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 45,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.6654926679166873,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 314459,
+        "fp": 4621,
+        "fn": 55285,
+        "tp": 125635
+      },
+      "fpr": 0.014482261501817726,
+      "recall": 0.6944229493698872,
+      "precision": 0.9645237071612824,
+      "f1": 0.8074851530966398,
+      "roc_auc": 0.9780265153119857,
+      "average_precision": 0.9494699012201904,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 4,
+          "recall": 0.009478672985781991
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 38212,
+          "recall": 0.9643163579468026
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87414,
+          "recall": 0.9931603344846391
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9440748576620885,
+      "accuracy": 0.880188
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 45,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.6239330558787206,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 310823,
+        "fp": 8257,
+        "fn": 53933,
+        "tp": 126987
+      },
+      "fpr": 0.02587752287827504,
+      "recall": 0.7018958655759452,
+      "precision": 0.9389473839874597,
+      "f1": 0.803298288230159,
+      "roc_auc": 0.9780265153119857,
+      "average_precision": 0.9494699012201904,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 21,
+          "recall": 0.04976303317535545
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 38977,
+          "recall": 0.9836218644324434
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87929,
+          "recall": 0.9990115433557535
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9440748576620885,
+      "accuracy": 0.87562
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 45,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.6639437349396295,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 316887,
+        "fp": 2193,
+        "fn": 55467,
+        "tp": 125453
+      },
+      "fpr": 0.006872884543061301,
+      "recall": 0.6934169798806102,
+      "precision": 0.9828196731585792,
+      "f1": 0.8131356014596554,
+      "roc_auc": 0.9892555862312779,
+      "average_precision": 0.9702003825358787,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 37696,
+          "recall": 0.9512946045525665
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87752,
+          "recall": 0.99700054535539
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9696756292799501,
+      "accuracy": 0.88468
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 45,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.6401046753531545,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 315174,
+        "fp": 3906,
+        "fn": 53896,
+        "tp": 127024
+      },
+      "fpr": 0.012241444151936818,
+      "recall": 0.7021003758567322,
+      "precision": 0.970167264950737,
+      "f1": 0.8146480679814013,
+      "roc_auc": 0.9892555862312779,
+      "average_precision": 0.9702003825358787,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 1,
+          "recall": 0.002369668246445498
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 1,
+          "recall": 1.8950161076369148e-05
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39116,
+          "recall": 0.9871296623429062
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87846,
+          "recall": 0.9980685329940011
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9696756292799501,
+      "accuracy": 0.884396
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 45,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.6044325128742387,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 311119,
+        "fp": 7961,
+        "fn": 53017,
+        "tp": 127903
+      },
+      "fpr": 0.02494985583552714,
+      "recall": 0.7069588768516472,
+      "precision": 0.9414046399340517,
+      "f1": 0.8075092176372544,
+      "roc_auc": 0.9892555862312779,
+      "average_precision": 0.9702003825358787,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 6,
+          "recall": 0.014218009478672985
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 497,
+          "recall": 0.009418230054955467
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 12,
+          "recall": 0.5454545454545454
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39360,
+          "recall": 0.9932872356533589
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87973,
+          "recall": 0.9995114524631885
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9696756292799501,
+      "accuracy": 0.878044
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 46,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.6853906474580344,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 247,
+        "calibration_fpr": 0.00494,
+        "calibration_ties_at_threshold": 7
+      },
+      "confusion": {
+        "tn": 316070,
+        "fp": 3010,
+        "fn": 59747,
+        "tp": 121173
+      },
+      "fpr": 0.009433370941456689,
+      "recall": 0.6697601149679416,
+      "precision": 0.9757615776716619,
+      "f1": 0.7943088071897032,
+      "roc_auc": 0.9781940570382526,
+      "average_precision": 0.9497642238824685,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 33804,
+          "recall": 0.8530762630596074
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87364,
+          "recall": 0.992592255953463
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9452085533562242,
+      "accuracy": 0.874486
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 46,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.6722024079244052,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 314477,
+        "fp": 4603,
+        "fn": 54874,
+        "tp": 126046
+      },
+      "fpr": 0.014425849316785758,
+      "recall": 0.6966946716780897,
+      "precision": 0.9647681956999288,
+      "f1": 0.8091048852742089,
+      "roc_auc": 0.9781940570382526,
+      "average_precision": 0.9497642238824685,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 3,
+          "recall": 0.0071090047393364926
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 38660,
+          "recall": 0.9756220663200929
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87378,
+          "recall": 0.9927513179421923
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9452085533562242,
+      "accuracy": 0.881046
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 46,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.6232820897081506,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 998,
+        "calibration_fpr": 0.01996,
+        "calibration_ties_at_threshold": 7
+      },
+      "confusion": {
+        "tn": 310915,
+        "fp": 8165,
+        "fn": 53809,
+        "tp": 127111
+      },
+      "fpr": 0.025589193932556098,
+      "recall": 0.7025812513818263,
+      "precision": 0.9396419172654426,
+      "f1": 0.8040013156396665,
+      "roc_auc": 0.9781940570382526,
+      "average_precision": 0.9497642238824685,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 21,
+          "recall": 0.04976303317535545
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39090,
+          "recall": 0.9864735274819563
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87940,
+          "recall": 0.9991365206326123
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9452085533562242,
+      "accuracy": 0.876052
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 46,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.6586073492367368,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 316930,
+        "fp": 2150,
+        "fn": 57007,
+        "tp": 123913
+      },
+      "fpr": 0.006738122101040491,
+      "recall": 0.6849049303559585,
+      "precision": 0.9829450354187985,
+      "f1": 0.807295517992853,
+      "roc_auc": 0.9873768179095821,
+      "average_precision": 0.9612667974311535,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 1,
+          "recall": 0.002369668246445498
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 36153,
+          "recall": 0.9123555241508101
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87742,
+          "recall": 0.9968869296491547
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 12,
+          "recall": 0.9230769230769231
+        }
+      },
+      "pr_auc_trapezoid": 0.9605459326276095,
+      "accuracy": 0.881686
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 46,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.636282621152029,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 315261,
+        "fp": 3819,
+        "fn": 54062,
+        "tp": 126858
+      },
+      "fpr": 0.011968785257615645,
+      "recall": 0.7011828432456334,
+      "precision": 0.9707752703230101,
+      "f1": 0.8142440395767611,
+      "roc_auc": 0.9873768179095821,
+      "average_precision": 0.9612667974311535,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 2,
+          "recall": 0.004739336492890996
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 1,
+          "recall": 1.8950161076369148e-05
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 5,
+          "recall": 0.22727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 38961,
+          "recall": 0.9832180891333973
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87834,
+          "recall": 0.9979321941465188
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9605459326276095,
+      "accuracy": 0.884238
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 46,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.603170973444596,
+        "score": "isolation_forest",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 311225,
+        "fp": 7855,
+        "fn": 53567,
+        "tp": 127353
+      },
+      "fpr": 0.024617650745894448,
+      "recall": 0.7039188591642715,
+      "precision": 0.9419043251878587,
+      "f1": 0.805705283935621,
+      "roc_auc": 0.9873768179095821,
+      "average_precision": 0.9612667974311535,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 21,
+          "recall": 0.04976303317535545
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 1,
+          "recall": 1.8950161076369148e-05
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 10,
+          "recall": 0.45454545454545453
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39312,
+          "recall": 0.9920759097562206
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87953,
+          "recall": 0.999284221050718
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 1,
+          "recall": 0.125
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9605459326276095,
+      "accuracy": 0.877156
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 42,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.02434887828838095,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 317182,
+        "fp": 1898,
+        "fn": 118857,
+        "tp": 62063
+      },
+      "fpr": 0.005948351510592954,
+      "recall": 0.3430411231483529,
+      "precision": 0.9703256672034521,
+      "f1": 0.5068829349765804,
+      "roc_auc": 0.8833427120565729,
+      "average_precision": 0.7916114091751857,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 22,
+          "recall": 0.052132701421800945
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52220,
+          "recall": 0.9895774114079969
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 9697,
+          "recall": 0.2447130671781154
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 50,
+          "recall": 0.0005680785311761498
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.7910413420363693,
+      "accuracy": 0.75849
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 42,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.017088585080861307,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 315765,
+        "fp": 3315,
+        "fn": 110456,
+        "tp": 70464
+      },
+      "fpr": 0.010389244076720571,
+      "recall": 0.38947601149679417,
+      "precision": 0.9550685154312203,
+      "f1": 0.553311948613854,
+      "roc_auc": 0.8833427120565729,
+      "average_precision": 0.7916114091751857,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 23,
+          "recall": 0.054502369668246446
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52740,
+          "recall": 0.9994314951677089
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 17556,
+          "recall": 0.44304244687831223
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 71,
+          "recall": 0.0008066715142701327
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.7910413420363693,
+      "accuracy": 0.772458
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 42,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.011212959866818029,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 312328,
+        "fp": 6752,
+        "fn": 109465,
+        "tp": 71455
+      },
+      "fpr": 0.021160837407546696,
+      "recall": 0.3949535706389564,
+      "precision": 0.913665017197949,
+      "f1": 0.5515056323733151,
+      "roc_auc": 0.8833427120565729,
+      "average_precision": 0.7916114091751857,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 23,
+          "recall": 0.054502369668246446
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52759,
+          "recall": 0.99979154822816
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 17827,
+          "recall": 0.44988139100590524
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 771,
+          "recall": 0.00875977095073623
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 43,
+          "recall": 1.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.7910413420363693,
+      "accuracy": 0.767566
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 42,
+      "target": 0.005,
+      "calibration": {
+        "value": 1.2131706933960749,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 314803,
+        "fp": 4277,
+        "fn": 726,
+        "tp": 180194
+      },
+      "fpr": 0.013404161965651248,
+      "recall": 0.9959871766526641,
+      "precision": 0.9768147838955716,
+      "f1": 0.9863078182002294,
+      "roc_auc": 0.9975877022254258,
+      "average_precision": 0.9951571649743234,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 21,
+          "recall": 0.04976303317535545
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52766,
+          "recall": 0.9999241993556945
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39577,
+          "recall": 0.9987634381466713
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87811,
+          "recall": 0.9976708780221778
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9951567030841018,
+      "accuracy": 0.989994
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 42,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.8614581611137502,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 312638,
+        "fp": 6442,
+        "fn": 589,
+        "tp": 180331
+      },
+      "fpr": 0.020189294220885043,
+      "recall": 0.996744417422065,
+      "precision": 0.9655089333040643,
+      "f1": 0.9808780694764382,
+      "roc_auc": 0.9975877022254258,
+      "average_precision": 0.9951571649743234,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 31,
+          "recall": 0.07345971563981042
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52770,
+          "recall": 1.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39623,
+          "recall": 0.9999242921314289
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87888,
+          "recall": 0.9985457189601891
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9951567030841018,
+      "accuracy": 0.985938
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 42,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.6028959335426752,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 309068,
+        "fp": 10012,
+        "fn": 417,
+        "tp": 180503
+      },
+      "fpr": 0.03137771091889181,
+      "recall": 0.9976951138624807,
+      "precision": 0.9474477075295908,
+      "f1": 0.9719224090352282,
+      "roc_auc": 0.9975877022254258,
+      "average_precision": 0.9951571649743234,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 37,
+          "recall": 0.08767772511848342
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52770,
+          "recall": 1.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39625,
+          "recall": 0.9999747640438096
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 88011,
+          "recall": 0.9999431921468824
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 41,
+          "recall": 0.9534883720930233
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9951567030841018,
+      "accuracy": 0.979142
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 43,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.06773504418428264,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 317216,
+        "fp": 1864,
+        "fn": 128741,
+        "tp": 52179
+      },
+      "fpr": 0.005841795161088128,
+      "recall": 0.28840924165376963,
+      "precision": 0.9655089465795755,
+      "f1": 0.4441465251975843,
+      "roc_auc": 0.9809166856990406,
+      "average_precision": 0.9436885205022721,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 13,
+          "recall": 0.030805687203791468
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 51645,
+          "recall": 0.9786810687890847
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 17,
+          "recall": 0.7727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 462,
+          "recall": 0.011659011759955585
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 42,
+          "recall": 0.0004771859661879658
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9434712342586912,
+      "accuracy": 0.73879
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 43,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.030237932901202136,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 315460,
+        "fp": 3620,
+        "fn": 109738,
+        "tp": 71182
+      },
+      "fpr": 0.011345117211984456,
+      "recall": 0.3934446164050409,
+      "precision": 0.9516055720435282,
+      "f1": 0.5567139315350264,
+      "roc_auc": 0.9809166856990406,
+      "average_precision": 0.9436885205022721,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 22,
+          "recall": 0.052132701421800945
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52760,
+          "recall": 0.9998104983892363
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 17,
+          "recall": 0.7727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 18285,
+          "recall": 0.4614394589410993
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 43,
+          "recall": 0.0004885475368114888
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9434712342586912,
+      "accuracy": 0.773284
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 43,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.016662835253146407,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 311767,
+        "fp": 7313,
+        "fn": 96763,
+        "tp": 84157
+      },
+      "fpr": 0.022919017174376333,
+      "recall": 0.4651613973026752,
+      "precision": 0.920050289712474,
+      "f1": 0.6179154888211755,
+      "roc_auc": 0.9809166856990406,
+      "average_precision": 0.9436885205022721,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 22,
+          "recall": 0.052132701421800945
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52770,
+          "recall": 1.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 17,
+          "recall": 0.7727272727272727
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 22508,
+          "recall": 0.5680109019330742
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 8785,
+          "recall": 0.09981139792764952
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9434712342586912,
+      "accuracy": 0.791848
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 43,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.6659498059686707,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 314827,
+        "fp": 4253,
+        "fn": 1037,
+        "tp": 179883
+      },
+      "fpr": 0.013328945718941958,
+      "recall": 0.9942681848330754,
+      "precision": 0.9769029413042534,
+      "f1": 0.9855090725806451,
+      "roc_auc": 0.9941664177404689,
+      "average_precision": 0.9696802061110249,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 22,
+          "recall": 0.052132701421800945
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52566,
+          "recall": 0.9961341671404207
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 18,
+          "recall": 0.8181818181818182
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39492,
+          "recall": 0.9966183818704891
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87785,
+          "recall": 0.9973754771859662
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9696754874863461,
+      "accuracy": 0.98942
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 43,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.4690009680807291,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 313294,
+        "fp": 5786,
+        "fn": 705,
+        "tp": 180215
+      },
+      "fpr": 0.018133383477497805,
+      "recall": 0.996103250055273,
+      "precision": 0.9688926403621486,
+      "f1": 0.9823095434712105,
+      "roc_auc": 0.9941664177404689,
+      "average_precision": 0.9696802061110249,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 22,
+          "recall": 0.052132701421800945
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52758,
+          "recall": 0.9997725980670835
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39570,
+          "recall": 0.9985867864533388
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87804,
+          "recall": 0.9975913470278132
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9696754874863461,
+      "accuracy": 0.987018
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 43,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.264898917983534,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 309415,
+        "fp": 9665,
+        "fn": 531,
+        "tp": 180389
+      },
+      "fpr": 0.030290209351886675,
+      "recall": 0.9970650011054609,
+      "precision": 0.9491460321803277,
+      "f1": 0.9725155940847606,
+      "roc_auc": 0.9941664177404689,
+      "average_precision": 0.9696802061110249,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 24,
+          "recall": 0.05687203791469194
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52770,
+          "recall": 1.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 21,
+          "recall": 0.9545454545454546
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39609,
+          "recall": 0.9995709887447636
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87910,
+          "recall": 0.9987956735139065
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9696754874863461,
+      "accuracy": 0.979608
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 44,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.045337394363006656,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 317162,
+        "fp": 1918,
+        "fn": 136464,
+        "tp": 44456
+      },
+      "fpr": 0.006011031716184029,
+      "recall": 0.24572186601812956,
+      "precision": 0.9586406175874412,
+      "f1": 0.39117618590899894,
+      "roc_auc": 0.9452641819179262,
+      "average_precision": 0.8549100177606829,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 17,
+          "recall": 0.04028436018957346
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 43177,
+          "recall": 0.8182111047943907
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 1163,
+          "recall": 0.029349417049412
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 42,
+          "recall": 0.0004771859661879658
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 26,
+          "recall": 0.6046511627906976
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 12,
+          "recall": 0.9230769230769231
+        }
+      },
+      "pr_auc_trapezoid": 0.8544144959005492,
+      "accuracy": 0.723236
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 44,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.028002931823461807,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 315182,
+        "fp": 3898,
+        "fn": 126737,
+        "tp": 54183
+      },
+      "fpr": 0.01221637206970039,
+      "recall": 0.2994859606455892,
+      "precision": 0.932886830460908,
+      "f1": 0.45341232881870785,
+      "roc_auc": 0.9452641819179262,
+      "average_precision": 0.8549100177606829,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 22,
+          "recall": 0.052132701421800945
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52770,
+          "recall": 1.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 1267,
+          "recall": 0.031973956493211525
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 50,
+          "recall": 0.0005680785311761498
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.8544144959005492,
+      "accuracy": 0.73873
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 44,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.01703982385762029,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 311735,
+        "fp": 7345,
+        "fn": 125824,
+        "tp": 55096
+      },
+      "fpr": 0.02301930550332205,
+      "recall": 0.3045323900066328,
+      "precision": 0.8823689562947422,
+      "f1": 0.4527923537460809,
+      "roc_auc": 0.9452641819179262,
+      "average_precision": 0.8549100177606829,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 24,
+          "recall": 0.05687203791469194
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52770,
+          "recall": 1.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 2163,
+          "recall": 0.054585373239792054
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 65,
+          "recall": 0.0007385020905289947
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.8544144959005492,
+      "accuracy": 0.733662
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 44,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.4700320793609563,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 315143,
+        "fp": 3937,
+        "fn": 646,
+        "tp": 180274
+      },
+      "fpr": 0.012338598470602983,
+      "recall": 0.9964293610435552,
+      "precision": 0.9786277692428791,
+      "f1": 0.98744834045863,
+      "roc_auc": 0.9966693925904209,
+      "average_precision": 0.9914022811999107,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 23,
+          "recall": 0.054502369668246446
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52770,
+          "recall": 1.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39562,
+          "recall": 0.9983848988038156
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87846,
+          "recall": 0.9980685329940011
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 12,
+          "recall": 0.9230769230769231
+        }
+      },
+      "pr_auc_trapezoid": 0.9914017193008875,
+      "accuracy": 0.990834
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 44,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.34484396120201277,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 313463,
+        "fp": 5617,
+        "fn": 506,
+        "tp": 180414
+      },
+      "fpr": 0.01760373574025323,
+      "recall": 0.9972031837276144,
+      "precision": 0.9698061075842198,
+      "f1": 0.9833138484429801,
+      "roc_auc": 0.9966693925904209,
+      "average_precision": 0.9914022811999107,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 25,
+          "recall": 0.05924170616113744
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52770,
+          "recall": 1.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 20,
+          "recall": 0.9090909090909091
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39585,
+          "recall": 0.9989653257961945
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87959,
+          "recall": 0.9993523904744592
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9914017193008875,
+      "accuracy": 0.987754
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 44,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.2373974794647008,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 309778,
+        "fp": 9302,
+        "fn": 444,
+        "tp": 180476
+      },
+      "fpr": 0.029152563620408675,
+      "recall": 0.9975458766305549,
+      "precision": 0.9509848349123713,
+      "f1": 0.973709056968206,
+      "roc_auc": 0.9966693925904209,
+      "average_precision": 0.9914022811999107,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 28,
+          "recall": 0.06635071090047394
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52770,
+          "recall": 1.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 21,
+          "recall": 0.9545454545454546
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39605,
+          "recall": 0.999470044920002
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87997,
+          "recall": 0.999784130158153
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9914017193008875,
+      "accuracy": 0.980508
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 45,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.2586882598200586,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 316274,
+        "fp": 2806,
+        "fn": 157088,
+        "tp": 23832
+      },
+      "fpr": 0.00879403284442773,
+      "recall": 0.13172673004642937,
+      "precision": 0.894661761393498,
+      "f1": 0.2296418350533345,
+      "roc_auc": 0.9787105541967454,
+      "average_precision": 0.9145353133543108,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 23,
+          "recall": 0.054502369668246446
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 1781,
+          "recall": 0.03375023687701346
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 20962,
+          "recall": 0.5289961136627467
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 1047,
+          "recall": 0.011895564442828577
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9137684106638606,
+      "accuracy": 0.680212
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 45,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.1780509772819845,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 314474,
+        "fp": 4606,
+        "fn": 140124,
+        "tp": 40796
+      },
+      "fpr": 0.01443525134762442,
+      "recall": 0.22549193013486624,
+      "precision": 0.8985507246376812,
+      "f1": 0.3605128975530439,
+      "roc_auc": 0.9787105541967454,
+      "average_precision": 0.9145353133543108,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 26,
+          "recall": 0.061611374407582936
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 16928,
+          "recall": 0.32078832670077695
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 21876,
+          "recall": 0.552061777620754
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 1947,
+          "recall": 0.022120978003999273
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9137684106638606,
+      "accuracy": 0.71054
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 45,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.100293077977467,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 311028,
+        "fp": 8052,
+        "fn": 74579,
+        "tp": 106341
+      },
+      "fpr": 0.02523505077096653,
+      "recall": 0.58777912889675,
+      "precision": 0.9296110776009021,
+      "f1": 0.720191796500662,
+      "roc_auc": 0.9787105541967454,
+      "average_precision": 0.9145353133543108,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 29,
+          "recall": 0.06872037914691943
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52206,
+          "recall": 0.9893121091529278
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 37551,
+          "recall": 0.9476353909049614
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 16536,
+          "recall": 0.18787493183057627
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9137684106638606,
+      "accuracy": 0.834738
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 45,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.4337374349373761,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 315128,
+        "fp": 3952,
+        "fn": 641,
+        "tp": 180279
+      },
+      "fpr": 0.012385608624796289,
+      "recall": 0.9964569975679859,
+      "precision": 0.9785486698764052,
+      "f1": 0.987421642005636,
+      "roc_auc": 0.9971391538119585,
+      "average_precision": 0.9941381117933433,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 23,
+          "recall": 0.054502369668246446
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52724,
+          "recall": 0.999128292590487
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39565,
+          "recall": 0.9984606066723868
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87893,
+          "recall": 0.9986025268133066
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9941377464871376,
+      "accuracy": 0.990814
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 45,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.30494055154484045,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 313653,
+        "fp": 5427,
+        "fn": 508,
+        "tp": 180412
+      },
+      "fpr": 0.017008273787138022,
+      "recall": 0.9971921291178422,
+      "precision": 0.9707973030418804,
+      "f1": 0.9838177113581398,
+      "roc_auc": 0.9971391538119585,
+      "average_precision": 0.9941381117933433,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 23,
+          "recall": 0.054502369668246446
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52770,
+          "recall": 1.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39593,
+          "recall": 0.9991672134457175
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87952,
+          "recall": 0.9992728594800945
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9941377464871376,
+      "accuracy": 0.98813
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 45,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.20651233185882514,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 310273,
+        "fp": 8807,
+        "fn": 441,
+        "tp": 180479
+      },
+      "fpr": 0.027601228532029586,
+      "recall": 0.9975624585452133,
+      "precision": 0.9534725230603426,
+      "f1": 0.975019313571363,
+      "roc_auc": 0.9971391538119585,
+      "average_precision": 0.9941381117933433,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 24,
+          "recall": 0.05687203791469194
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52770,
+          "recall": 1.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 21,
+          "recall": 0.9545454545454546
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39606,
+          "recall": 0.9994952808761924
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 88003,
+          "recall": 0.9998522995818943
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9941377464871376,
+      "accuracy": 0.981504
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 46,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.03290842094308323,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 315939,
+        "fp": 3141,
+        "fn": 108431,
+        "tp": 72489
+      },
+      "fpr": 0.009843926288078226,
+      "recall": 0.4006688038912226,
+      "precision": 0.9584688615628719,
+      "f1": 0.5651062171116742,
+      "roc_auc": 0.9700810320513423,
+      "average_precision": 0.9195797539469845,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 30,
+          "recall": 0.07109004739336493
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 40656,
+          "recall": 0.7704377487208641
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 30679,
+          "recall": 0.7742138999646697
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 1050,
+          "recall": 0.011929649154699146
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9174381773101821,
+      "accuracy": 0.776856
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 46,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.020365912100918565,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 314048,
+        "fp": 5032,
+        "fn": 96283,
+        "tp": 84637
+      },
+      "fpr": 0.015770339726714305,
+      "recall": 0.46781450364802124,
+      "precision": 0.9438825011988535,
+      "f1": 0.6255760581546183,
+      "roc_auc": 0.9700810320513423,
+      "average_precision": 0.9195797539469845,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 36,
+          "recall": 0.08530805687203792
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 50839,
+          "recall": 0.9634072389615311
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 31307,
+          "recall": 0.7900620804522284
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 2381,
+          "recall": 0.027051899654608254
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9174381773101821,
+      "accuracy": 0.79737
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 46,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.014086581444566537,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 310886,
+        "fp": 8194,
+        "fn": 86892,
+        "tp": 94028
+      },
+      "fpr": 0.025680080230663156,
+      "recall": 0.5197214238337386,
+      "precision": 0.9198411300894133,
+      "f1": 0.6641755726808457,
+      "roc_auc": 0.9700810320513423,
+      "average_precision": 0.9195797539469845,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 235,
+          "recall": 0.556872037914692
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52549,
+          "recall": 0.9958120144021224
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 33645,
+          "recall": 0.8490637460253369
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 7525,
+          "recall": 0.08549581894201054
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9174381773101821,
+      "accuracy": 0.809828
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 46,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.4470284420963799,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.005,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 315149,
+        "fp": 3931,
+        "fn": 779,
+        "tp": 180141
+      },
+      "fpr": 0.012319794408925661,
+      "recall": 0.9956942294936989,
+      "precision": 0.9786442261723673,
+      "f1": 0.9870956075749605,
+      "roc_auc": 0.9974911756095923,
+      "average_precision": 0.9946968770888773,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 16,
+          "recall": 0.037914691943127965
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52770,
+          "recall": 1.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39407,
+          "recall": 0.9944733255943068
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87874,
+          "recall": 0.9983866569714598
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9946968588875138,
+      "accuracy": 0.99058
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 46,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.339782042369038,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 313631,
+        "fp": 5449,
+        "fn": 681,
+        "tp": 180239
+      },
+      "fpr": 0.017077222013288203,
+      "recall": 0.9962359053725404,
+      "precision": 0.9706550773340227,
+      "f1": 0.9832791428446733,
+      "roc_auc": 0.9974911756095923,
+      "average_precision": 0.9946968770888773,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 22,
+          "recall": 0.052132701421800945
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52770,
+          "recall": 1.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 19,
+          "recall": 0.8636363636363636
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39473,
+          "recall": 0.9961388987028719
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87900,
+          "recall": 0.9986820578076714
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9946968588875138,
+      "accuracy": 0.98774
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 46,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.2326024893117104,
+        "score": "autoencoder",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 1000,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 310275,
+        "fp": 8805,
+        "fn": 523,
+        "tp": 180397
+      },
+      "fpr": 0.02759496051147048,
+      "recall": 0.9971092195445501,
+      "precision": 0.9534624369721251,
+      "f1": 0.9747974992029655,
+      "roc_auc": 0.9974911756095923,
+      "average_precision": 0.9946968770888773,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 29,
+          "recall": 0.06872037914691943
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 52770,
+          "recall": 1.0
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 21,
+          "recall": 0.9545454545454546
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39547,
+          "recall": 0.99800635946096
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87975,
+          "recall": 0.9995341756044356
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 42,
+          "recall": 0.9767441860465116
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 13,
+          "recall": 1.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9946968588875138,
+      "accuracy": 0.981344
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "history_rank",
+      "variant": "history_only",
+      "seed": null,
+      "target": 0.005,
+      "calibration": {
+        "value": 0.99836,
+        "score": "history_rank",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.005,
+        "calibration_alerts": 124,
+        "calibration_fpr": 0.00496,
+        "calibration_ties_at_threshold": 3
+      },
+      "confusion": {
+        "tn": 315320,
+        "fp": 3760,
+        "fn": 2316,
+        "tp": 178604
+      },
+      "fpr": 0.011783878651121975,
+      "recall": 0.9871987618837055,
+      "precision": 0.9793818955495602,
+      "f1": 0.9832747932746831,
+      "roc_auc": 0.9932859376553408,
+      "average_precision": 0.984137756856662,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 51214,
+          "recall": 0.9705135493651696
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 14,
+          "recall": 0.6363636363636364
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39590,
+          "recall": 0.9990915055771463
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87786,
+          "recall": 0.9973868387565897
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9822554437980642,
+      "accuracy": 0.987848
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "history_rank",
+      "variant": "history_only",
+      "seed": null,
+      "target": 0.01,
+      "calibration": {
+        "value": 0.99688,
+        "score": "history_rank",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.01,
+        "calibration_alerts": 250,
+        "calibration_fpr": 0.01,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 313409,
+        "fp": 5671,
+        "fn": 2149,
+        "tp": 178771
+      },
+      "fpr": 0.01777297229534913,
+      "recall": 0.9881218217996904,
+      "precision": 0.9692532069702129,
+      "f1": 0.9785965699771734,
+      "roc_auc": 0.9932859376553408,
+      "average_precision": 0.984137756856662,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 51361,
+          "recall": 0.9732992230433959
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 14,
+          "recall": 0.6363636363636364
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39605,
+          "recall": 0.999470044920002
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87791,
+          "recall": 0.9974436466097073
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9822554437980642,
+      "accuracy": 0.98436
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "history_rank",
+      "variant": "history_only",
+      "seed": null,
+      "target": 0.02,
+      "calibration": {
+        "value": 0.99448,
+        "score": "history_rank",
+        "comparison": "score > threshold",
+        "calibration_target_fpr": 0.02,
+        "calibration_alerts": 500,
+        "calibration_fpr": 0.02,
+        "calibration_ties_at_threshold": 1
+      },
+      "confusion": {
+        "tn": 309605,
+        "fp": 9475,
+        "fn": 1961,
+        "tp": 178959
+      },
+      "fpr": 0.029694747398771468,
+      "recall": 0.9891609551182843,
+      "precision": 0.9497171423416156,
+      "f1": 0.9690378336230283,
+      "roc_auc": 0.9932859376553408,
+      "average_precision": 0.984137756856662,
+      "attack_prevalence": 0.36184,
+      "by_attack_type": {
+        "Botnet": {
+          "rows": 422,
+          "detected": 14,
+          "recall": 0.03317535545023697
+        },
+        "DDoS": {
+          "rows": 52770,
+          "detected": 51529,
+          "recall": 0.9764828501042259
+        },
+        "Infiltration": {
+          "rows": 22,
+          "detected": 14,
+          "recall": 0.6363636363636364
+        },
+        "Infiltration - Portscan": {
+          "rows": 39626,
+          "detected": 39609,
+          "recall": 0.9995709887447636
+        },
+        "Portscan": {
+          "rows": 88016,
+          "detected": 87793,
+          "recall": 0.9974663697509544
+        },
+        "Web Attack - Brute Force": {
+          "rows": 43,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - SQL Injection": {
+          "rows": 8,
+          "detected": 0,
+          "recall": 0.0
+        },
+        "Web Attack - XSS": {
+          "rows": 13,
+          "detected": 0,
+          "recall": 0.0
+        }
+      },
+      "pr_auc_trapezoid": 0.9822554437980642,
+      "accuracy": 0.977128
+    }
+  ],
+  "paired_history_minus_flow_1pct": {
+    "isolation_forest": {
+      "fpr": {
+        "delta_pp": -0.2400025072082236,
+        "ci95_pp": [
+          -0.5218554723223418,
+          -0.0446226842028466
+        ],
+        "valid_bootstrap_replicates": 2000,
+        "blocks_with_class": 36
+      },
+      "recall": {
+        "delta_pp": 1.0717444174220647,
+        "ci95_pp": [
+          0.18220465636427463,
+          3.381913884591998
+        ],
+        "valid_bootstrap_replicates": 2000,
+        "blocks_with_class": 17
+      }
+    },
+    "autoencoder": {
+      "fpr": {
+        "delta_pp": 0.5171116961263633,
+        "ci95_pp": [
+          -0.021477410309111895,
+          1.2786478059637139
+        ],
+        "valid_bootstrap_replicates": 2000,
+        "blocks_with_class": 36
+      },
+      "recall": {
+        "delta_pp": 64.15531726730048,
+        "ci95_pp": [
+          22.526659359247823,
+          93.72540729143466
+        ],
+        "valid_bootstrap_replicates": 2000,
+        "blocks_with_class": 17
+      }
+    }
+  },
+  "daily_at_1pct": [
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 42,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 38614,
+      "fp": 2665
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 42,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 39027,
+      "fp": 2195
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 42,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 87386,
+      "fp": 1976
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 42,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 87845,
+      "fp": 1872
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 43,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 33100,
+      "fp": 2677
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 43,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 38981,
+      "fp": 1870
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 43,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 87379,
+      "fp": 1912
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 43,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 87846,
+      "fp": 1879
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 44,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 38735,
+      "fp": 2641
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 44,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 39070,
+      "fp": 1842
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 44,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 87909,
+      "fp": 1991
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 44,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 87848,
+      "fp": 1874
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 45,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 38217,
+      "fp": 2662
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 45,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 39176,
+      "fp": 2007
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 45,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 87418,
+      "fp": 1959
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 45,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 87848,
+      "fp": 1899
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 46,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 38665,
+      "fp": 2642
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 46,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 39021,
+      "fp": 1915
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "flow_log",
+      "seed": 46,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 87381,
+      "fp": 1961
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "isolation_forest",
+      "variant": "history_log",
+      "seed": 46,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 87837,
+      "fp": 1904
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 42,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 17630,
+      "fp": 1532
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 42,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 39642,
+      "fp": 4189
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 42,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 52834,
+      "fp": 1783
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 42,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 140689,
+      "fp": 2253
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 43,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 18357,
+      "fp": 1786
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 43,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 39631,
+      "fp": 3589
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 43,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 52825,
+      "fp": 1834
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 43,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 140584,
+      "fp": 2197
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 44,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 1341,
+      "fp": 1768
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 44,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 39660,
+      "fp": 3393
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 44,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 52842,
+      "fp": 2130
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 44,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 140754,
+      "fp": 2224
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 45,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 21895,
+      "fp": 2400
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 45,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 39667,
+      "fp": 3231
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 45,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 18901,
+      "fp": 2206
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 45,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 140745,
+      "fp": 2196
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 46,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 31381,
+      "fp": 2605
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 46,
+      "day": "2017-07-06",
+      "attacks": 39712,
+      "benign": 159305,
+      "tp": 39547,
+      "fp": 3241
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "flow_log",
+      "seed": 46,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 53256,
+      "fp": 2427
+    },
+    {
+      "dataset": "2017_corrected",
+      "model": "autoencoder",
+      "variant": "history_log",
+      "seed": 46,
+      "day": "2017-07-07",
+      "attacks": 141208,
+      "benign": 159775,
+      "tp": 140692,
+      "fp": 2208
+    }
+  ],
+  "checkpoint_sha256": [
+    {
+      "path": "improvements/2017_corrected/isolation_forest_flow_log_42.joblib",
+      "sha256": "a761d6f3491f7449e95690a3bf27ec9a226b93dc50ce7b1710ac66540b3fab7c"
+    },
+    {
+      "path": "improvements/2017_corrected/isolation_forest_history_log_42.joblib",
+      "sha256": "ca1f501233dadf70129a5ece3250fd031e4f9da73fb9c11734baae85a194d21f"
+    },
+    {
+      "path": "improvements/2017_corrected/isolation_forest_flow_log_43.joblib",
+      "sha256": "82a1e6279b8bb3cfe46ce55412fee65575e41a80a0c50e9b755a714d6720a742"
+    },
+    {
+      "path": "improvements/2017_corrected/isolation_forest_history_log_43.joblib",
+      "sha256": "0e31ce6757dd9455b2ec2fc7ccc36a7aac5ea761facaa6efbcb7c7df4ad0e56e"
+    },
+    {
+      "path": "improvements/2017_corrected/isolation_forest_flow_log_44.joblib",
+      "sha256": "ba4066fcef04fbdcd8543c7d728fb72f38b44b21878ec93fb9256ddb1e6aba4a"
+    },
+    {
+      "path": "improvements/2017_corrected/isolation_forest_history_log_44.joblib",
+      "sha256": "961bcf6284c3dbbee241e64fa4c499d1730b7d20cbbd71f47da568cf47d70799"
+    },
+    {
+      "path": "improvements/2017_corrected/isolation_forest_flow_log_45.joblib",
+      "sha256": "56574f82bac55c5e0ac569b853033f31ddebc041cf0ff95b46f82e83bb1ca5d8"
+    },
+    {
+      "path": "improvements/2017_corrected/isolation_forest_history_log_45.joblib",
+      "sha256": "24563a6de05c7d9824e45fd44511ab453b8118016ae8998ee8ff6bd5a73cdcc4"
+    },
+    {
+      "path": "improvements/2017_corrected/isolation_forest_flow_log_46.joblib",
+      "sha256": "d190ea49c8bb2eaab84f60149a8a6870207500cfd4e14d37aec2075e4d2886c9"
+    },
+    {
+      "path": "improvements/2017_corrected/isolation_forest_history_log_46.joblib",
+      "sha256": "f4a80edbedef3b3f7de0199c0c84813a641a5df1170364c4b64d96e078cbce66"
+    },
+    {
+      "path": "improvements/2017_corrected/autoencoder_flow_log_42.joblib",
+      "sha256": "47a34f5476ebfdf2d1541f035029b47b975e01e0f5f0080b1b30ef8ae8f36221"
+    },
+    {
+      "path": "improvements/2017_corrected/autoencoder_history_log_42.joblib",
+      "sha256": "f01c279e7f92c4182a8c83659f241ef975dcaf2a264179ddb7a401f78d1be583"
+    },
+    {
+      "path": "improvements/2017_corrected/autoencoder_flow_log_43.joblib",
+      "sha256": "9418aba7f74b6e76391fac508d89b34751defaa6a2b2b07fc53f5361decc5288"
+    },
+    {
+      "path": "improvements/2017_corrected/autoencoder_history_log_43.joblib",
+      "sha256": "df4c8b9a2ff050127db87ece4b436c3304ba882c166440573e21855bd6d59655"
+    },
+    {
+      "path": "improvements/2017_corrected/autoencoder_flow_log_44.joblib",
+      "sha256": "0855832cccbc391d7354bcac0f4e45325c52ebdbb5822f84dbc3670b85881e57"
+    },
+    {
+      "path": "improvements/2017_corrected/autoencoder_history_log_44.joblib",
+      "sha256": "94354a8b9758c483bf883913bfd80c25c818807cca2c52a23ba8c09a3f5a0699"
+    },
+    {
+      "path": "improvements/2017_corrected/autoencoder_flow_log_45.joblib",
+      "sha256": "4df5ab4c9057a47ed33427e714ab357f26f133e2b1cac9d63fe607fb3ecacfb5"
+    },
+    {
+      "path": "improvements/2017_corrected/autoencoder_history_log_45.joblib",
+      "sha256": "8ca6f4004578c7e66d57c249e3acc3afab991ca25f89477a78989ac419121c62"
+    },
+    {
+      "path": "improvements/2017_corrected/autoencoder_flow_log_46.joblib",
+      "sha256": "ee065a64da6b89a359392d9bfa8ad9464e4a8d00cdcb467701219a9322a4ae04"
+    },
+    {
+      "path": "improvements/2017_corrected/autoencoder_history_log_46.joblib",
+      "sha256": "1aabfc5060425e0ea42a3b3bac89b00f481eddd46794e657fb388bbbcf7c7c0e"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "config": {
+    "dataset": "2018_corrected",
+    "variants": {
+      "history_only": [
+        "prior_flow_count",
+        "unique_dst_ip_count",
+        "unique_dst_port_count"
+      ],
+      "history_with_size": [
+        "prior_flow_count",
+        "unique_dst_ip_count",
+        "unique_dst_port_count",
+        "total_payload_bytes",
+        "total_packets",
+        "duration_us"
+      ]
+    },
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "selection": "Compare mean dev Recall then AP with the already saved 11-feature candidate",
+    "status": "Exploratory additional feature ablation after original and first-refinement test inspection; no confirmatory claim",
+    "model": {
+      "n_estimators": 300,
+      "max_samples": 1024
+    },
+    "alpha": 0.01,
+    "min_count": 1000
+  },
+  "selection": {
+    "chosen": "history_only",
+    "dev_candidates": {
+      "history_log_11": {
+        "mean_recall": 0.0,
+        "mean_ap": 0.6190737484388802
+      },
+      "history_only": {
+        "mean_recall": 0.9999594994127415,
+        "mean_ap": 0.9999564040364884
+      },
+      "history_with_size": {
+        "mean_recall": 0.0,
+        "mean_ap": 0.8134158673835881
+      }
+    }
+  },
+  "samples": {
+    "train": {
+      "rows": 50000,
+      "attack_rows": 0,
+      "capture_days": [
+        "2018-02-14",
+        "2018-02-15"
+      ],
+      "sample_keys_sha256": "8321e113c923e2eaca60b39b3e9dfeade506edb4e858bf63929e3542b5a31864",
+      "source_crc32": {
+        "Wednesday-14-02-2018.csv": "af553b82",
+        "Thursday-15-02-2018.csv": "8aec59d2"
+      }
+    },
+    "calibration": {
+      "rows": 50000,
+      "attack_rows": 0,
+      "capture_days": [
+        "2018-02-20"
+      ],
+      "sample_keys_sha256": "0acf553d8b1e1cac0b0cb1cb9dadce8da503516b545c080aa9ee8aa72e1504e9",
+      "source_crc32": {
+        "Tuesday-20-02-2018.csv": "e0a48bbb"
+      }
+    },
+    "dev": {
+      "rows": 100000,
+      "attack_rows": 24691,
+      "capture_days": [
+        "2018-02-16"
+      ],
+      "sample_keys_sha256": "6c14db9415c6516a39b686823fbdf436c7ae3f529e18a348a1711a924a320ceb",
+      "source_crc32": {
+        "Friday-16-02-2018.csv": "e9afc9aa"
+      }
+    },
+    "test": {
+      "rows": 500000,
+      "attack_rows": 17313,
+      "capture_days": [
+        "2018-02-21",
+        "2018-02-22",
+        "2018-02-23",
+        "2018-02-28",
+        "2018-03-01",
+        "2018-03-02"
+      ],
+      "sample_keys_sha256": "93d8c1aa7236296e22d3f2e66eaf1f816a7e9c89382b91c254c559920a61003b",
+      "source_crc32": {
+        "Wednesday-21-02-2018.csv": "d485a089",
+        "Thursday-22-02-2018.csv": "41f6b62e",
+        "Friday-23-02-2018.csv": "04bf895f",
+        "Wednesday-28-02-2018.csv": "2d1fc1d0",
+        "Thursday-01-03-2018.csv": "c7b771ed",
+        "Friday-02-03-2018.csv": "1ddc33bc"
+      }
+    }
+  },
+  "means": {
+    "global": {
+      "fpr": 0.012566321446403156,
+      "recall": 0.9230289377924104,
+      "precision": 0.7248783417706786,
+      "f1": 0.8120371209088393,
+      "roc_auc": 0.9695012017510928,
+      "average_precision": 0.8474901110428013,
+      "pr_auc_trapezoid": 0.7697275741836269,
+      "accuracy": 0.9852036
+    },
+    "context": {
+      "fpr": 0.012962851703070521,
+      "recall": 0.89377924103275,
+      "precision": 0.7120398048283401,
+      "f1": 0.7926064873561179,
+      "roc_auc": 0.9695012017510928,
+      "average_precision": 0.8474901110428013,
+      "pr_auc_trapezoid": 0.7697275741836269,
+      "accuracy": 0.983808
+    }
+  },
+  "tests": {
+    "fpr": {
+      "delta_pp": 0.03965302566673641,
+      "ci95_pp": [
+        0.015613970625392206,
+        0.06417478235547129
+      ],
+      "valid_bootstrap_replicates": 2000,
+      "blocks_with_class": 143
+    },
+    "recall": {
+      "delta_pp": -2.9249696759660373,
+      "ci95_pp": [
+        -17.05361068906962,
+        -0.5429538522158905
+      ],
+      "valid_bootstrap_replicates": 2000,
+      "blocks_with_class": 35
+    },
+    "hypothesis_supported": false
+  }
+}

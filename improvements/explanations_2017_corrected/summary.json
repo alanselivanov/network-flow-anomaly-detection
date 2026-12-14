@@ -1,0 +1,136 @@
+{
+  "dataset": "2017_corrected",
+  "cohort": {
+    "rows": 50000,
+    "attack_rows": 18246,
+    "capture_days": [
+      "2017-07-06",
+      "2017-07-07"
+    ],
+    "sample_keys_sha256": "13e74cd99b2644c25c4b4708069dc299e82a1ce1cb83de728b1806c5563bd0f1",
+    "source_crc32": {
+      "thursday.csv": "fe95440c",
+      "friday.csv": "2acdecd2"
+    }
+  },
+  "interpretation": "Top-three positive model attributions plus raw contextual p05/p95 evidence; unassigned allowed. Descriptive compatibility is not causal explanation accuracy.",
+  "controls": "128 held-out benign feature vectors per scenario; synthetic feature-space checks, not injected packet traces",
+  "models": {
+    "isolation_forest": {
+      "features": [
+        "duration_us",
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us",
+        "flow_iat_std_us",
+        "packet_payload_mean_bytes",
+        "prior_flow_count",
+        "unique_dst_ip_count",
+        "unique_dst_port_count"
+      ],
+      "summary": {
+        "context_alerts": 65364,
+        "assigned": 65022,
+        "eligible_attack_alerts": 63617,
+        "descriptively_compatible": 57254
+      },
+      "stability": {
+        "joint_alert_pairs": 130032,
+        "alert_union_pairs": 131424,
+        "alert_jaccard": 0.9894083272461651,
+        "same_category": 0.7998569582871908,
+        "top_feature_jaccard": 0.5749015626921669
+      },
+      "controls": {
+        "payload_volume": {
+          "rows": 640,
+          "original_alerts": 5,
+          "modified_alerts": 465,
+          "new_alerts": 460,
+          "expected_category_with_alert": 65
+        },
+        "packet_dynamics": {
+          "rows": 640,
+          "original_alerts": 5,
+          "modified_alerts": 40,
+          "new_alerts": 35,
+          "expected_category_with_alert": 35
+        },
+        "connection_frequency": {
+          "rows": 640,
+          "original_alerts": 5,
+          "modified_alerts": 7,
+          "new_alerts": 2,
+          "expected_category_with_alert": 5
+        },
+        "destination_diversity": {
+          "rows": 640,
+          "original_alerts": 5,
+          "modified_alerts": 234,
+          "new_alerts": 234,
+          "expected_category_with_alert": 234
+        }
+      }
+    },
+    "autoencoder": {
+      "features": [
+        "duration_us",
+        "fwd_packets",
+        "bwd_packets",
+        "fwd_payload_bytes",
+        "bwd_payload_bytes",
+        "flow_iat_mean_us",
+        "flow_iat_std_us",
+        "packet_payload_mean_bytes",
+        "prior_flow_count",
+        "unique_dst_ip_count",
+        "unique_dst_port_count"
+      ],
+      "summary": {
+        "context_alerts": 93563,
+        "assigned": 92991,
+        "eligible_attack_alerts": 90873,
+        "descriptively_compatible": 89963
+      },
+      "stability": {
+        "joint_alert_pairs": 185099,
+        "alert_union_pairs": 189153,
+        "alert_jaccard": 0.9785676145765597,
+        "same_category": 0.906098898427328,
+        "top_feature_jaccard": 0.464845839253468
+      },
+      "controls": {
+        "payload_volume": {
+          "rows": 640,
+          "original_alerts": 6,
+          "modified_alerts": 521,
+          "new_alerts": 516,
+          "expected_category_with_alert": 81
+        },
+        "packet_dynamics": {
+          "rows": 640,
+          "original_alerts": 6,
+          "modified_alerts": 105,
+          "new_alerts": 100,
+          "expected_category_with_alert": 20
+        },
+        "connection_frequency": {
+          "rows": 640,
+          "original_alerts": 6,
+          "modified_alerts": 409,
+          "new_alerts": 403,
+          "expected_category_with_alert": 392
+        },
+        "destination_diversity": {
+          "rows": 640,
+          "original_alerts": 6,
+          "modified_alerts": 635,
+          "new_alerts": 629,
+          "expected_category_with_alert": 635
+        }
+      }
+    }
+  }
+}

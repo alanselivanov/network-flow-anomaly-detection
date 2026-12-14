@@ -1,0 +1,371 @@
+{
+  "dataset": "2018_corrected",
+  "evaluation_split": "dev",
+  "target_calibration_fpr": 0.01,
+  "minimum_context_rows": 1000,
+  "context_budget_rule": "Cap calibration alerts at the observed global count, preserving global fallback",
+  "hierarchy": [
+    [
+      "protocol",
+      "dst_port_group"
+    ],
+    [
+      "protocol"
+    ],
+    []
+  ],
+  "samples": {
+    "calibration": {
+      "rows": 50000,
+      "attack_rows": 0,
+      "capture_days": [
+        "2018-02-20"
+      ],
+      "sample_keys_sha256": "0acf553d8b1e1cac0b0cb1cb9dadce8da503516b545c080aa9ee8aa72e1504e9",
+      "source_crc32": {
+        "Tuesday-20-02-2018.csv": "e0a48bbb"
+      }
+    },
+    "dev": {
+      "rows": 100000,
+      "attack_rows": 24691,
+      "capture_days": [
+        "2018-02-16"
+      ],
+      "sample_keys_sha256": "6c14db9415c6516a39b686823fbdf436c7ae3f529e18a348a1711a924a320ceb",
+      "source_crc32": {
+        "Friday-16-02-2018.csv": "e9afc9aa"
+      }
+    }
+  },
+  "models": {
+    "isolation_forest": {
+      "score_scaling": {
+        "median": 0.3702012472270119,
+        "scale": 0.10058505447827432,
+        "method": "calibration median and IQR"
+      },
+      "calibration": {
+        "rows": 50000,
+        "global_alerts": 500,
+        "context_unadjusted_alerts": 640,
+        "context_alerts": 494,
+        "global_fpr": 0.01,
+        "context_unadjusted_fpr": 0.0128,
+        "context_fpr": 0.00988,
+        "context_offset_scaled": 0.11085819827430421,
+        "scope_usage": {
+          "global": 164,
+          "protocol": 456,
+          "protocol_port": 49380
+        }
+      },
+      "dev": {
+        "global": {
+          "confusion": {
+            "tn": 74657,
+            "fp": 652,
+            "fn": 24691,
+            "tp": 0
+          },
+          "fpr": 0.008657663758647705,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0,
+          "roc_auc": 0.6892188208449533,
+          "average_precision": 0.3144296415838106,
+          "attack_prevalence": 0.24691,
+          "by_attack_type": {
+            "DoS Hulk": {
+              "rows": 24691,
+              "detected": 0,
+              "recall": 0.0
+            }
+          }
+        },
+        "context_unadjusted": {
+          "confusion": {
+            "tn": 74295,
+            "fp": 1014,
+            "fn": 24691,
+            "tp": 0
+          },
+          "fpr": 0.013464526152252718,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0,
+          "roc_auc": 0.6892188208449533,
+          "average_precision": 0.3144296415838106,
+          "attack_prevalence": 0.24691,
+          "by_attack_type": {
+            "DoS Hulk": {
+              "rows": 24691,
+              "detected": 0,
+              "recall": 0.0
+            }
+          }
+        },
+        "context": {
+          "confusion": {
+            "tn": 74552,
+            "fp": 757,
+            "fn": 24691,
+            "tp": 0
+          },
+          "fpr": 0.010051919425301092,
+          "recall": 0.0,
+          "precision": 0.0,
+          "f1": 0.0,
+          "roc_auc": 0.6892188208449533,
+          "average_precision": 0.3144296415838106,
+          "attack_prevalence": 0.24691,
+          "by_attack_type": {
+            "DoS Hulk": {
+              "rows": 24691,
+              "detected": 0,
+              "recall": 0.0
+            }
+          }
+        },
+        "delta_fpr_pp": 0.13942556666533876,
+        "delta_recall_pp": 0.0,
+        "scope_usage": {
+          "global": 248,
+          "protocol": 614,
+          "protocol_port": 99138
+        },
+        "resolution_counts": {
+          "insufficient_port_context": 614,
+          "insufficient_protocol": 142,
+          "matching_context": 99138,
+          "unknown_protocol": 106
+        },
+        "by_observed_context": [
+          {
+            "protocol": null,
+            "dst_port_group": null,
+            "benign": 106,
+            "global_fp": 0,
+            "context_fp": 0
+          },
+          {
+            "protocol": 1,
+            "dst_port_group": null,
+            "benign": 142,
+            "global_fp": 0,
+            "context_fp": 0
+          },
+          {
+            "protocol": 6,
+            "dst_port_group": "ftp",
+            "benign": 6,
+            "global_fp": 0,
+            "context_fp": 0
+          },
+          {
+            "protocol": 6,
+            "dst_port_group": "other",
+            "benign": 20210,
+            "global_fp": 4,
+            "context_fp": 206
+          },
+          {
+            "protocol": 6,
+            "dst_port_group": "ssh",
+            "benign": 21,
+            "global_fp": 0,
+            "context_fp": 0
+          },
+          {
+            "protocol": 6,
+            "dst_port_group": "web",
+            "attacks": 24691,
+            "global_tp": 0,
+            "context_tp": 0,
+            "benign": 21782,
+            "global_fp": 648,
+            "context_fp": 178
+          },
+          {
+            "protocol": 17,
+            "dst_port_group": "dns",
+            "benign": 32455,
+            "global_fp": 0,
+            "context_fp": 211
+          },
+          {
+            "protocol": 17,
+            "dst_port_group": "other",
+            "benign": 587,
+            "global_fp": 0,
+            "context_fp": 162
+          }
+        ]
+      }
+    },
+    "autoencoder": {
+      "score_scaling": {
+        "median": 0.014249359339871513,
+        "scale": 0.026400333637314942,
+        "method": "calibration median and IQR"
+      },
+      "calibration": {
+        "rows": 50000,
+        "global_alerts": 500,
+        "context_unadjusted_alerts": 734,
+        "context_alerts": 500,
+        "global_fpr": 0.01,
+        "context_unadjusted_fpr": 0.01468,
+        "context_fpr": 0.01,
+        "context_offset_scaled": 0.797599070390719,
+        "scope_usage": {
+          "global": 164,
+          "protocol": 456,
+          "protocol_port": 49380
+        }
+      },
+      "dev": {
+        "global": {
+          "confusion": {
+            "tn": 74653,
+            "fp": 656,
+            "fn": 24690,
+            "tp": 1
+          },
+          "fpr": 0.008710778260234501,
+          "recall": 4.050058725851525e-05,
+          "precision": 0.0015220700152207,
+          "f1": 7.890168849613381e-05,
+          "roc_auc": 0.7375332770911402,
+          "average_precision": 0.3696996822074507,
+          "attack_prevalence": 0.24691,
+          "by_attack_type": {
+            "DoS Hulk": {
+              "rows": 24691,
+              "detected": 1,
+              "recall": 4.050058725851525e-05
+            }
+          }
+        },
+        "context_unadjusted": {
+          "confusion": {
+            "tn": 74241,
+            "fp": 1068,
+            "fn": 24690,
+            "tp": 1
+          },
+          "fpr": 0.014181571923674462,
+          "recall": 4.050058725851525e-05,
+          "precision": 0.0009354536950420954,
+          "f1": 7.763975155279503e-05,
+          "roc_auc": 0.7375332770911402,
+          "average_precision": 0.3696996822074507,
+          "attack_prevalence": 0.24691,
+          "by_attack_type": {
+            "DoS Hulk": {
+              "rows": 24691,
+              "detected": 1,
+              "recall": 4.050058725851525e-05
+            }
+          }
+        },
+        "context": {
+          "confusion": {
+            "tn": 74601,
+            "fp": 708,
+            "fn": 24690,
+            "tp": 1
+          },
+          "fpr": 0.009401266780862845,
+          "recall": 4.050058725851525e-05,
+          "precision": 0.0014104372355430183,
+          "f1": 7.874015748031496e-05,
+          "roc_auc": 0.7375332770911402,
+          "average_precision": 0.3696996822074507,
+          "attack_prevalence": 0.24691,
+          "by_attack_type": {
+            "DoS Hulk": {
+              "rows": 24691,
+              "detected": 1,
+              "recall": 4.050058725851525e-05
+            }
+          }
+        },
+        "delta_fpr_pp": 0.06904885206283437,
+        "delta_recall_pp": 0.0,
+        "scope_usage": {
+          "global": 248,
+          "protocol": 614,
+          "protocol_port": 99138
+        },
+        "resolution_counts": {
+          "insufficient_port_context": 614,
+          "insufficient_protocol": 142,
+          "matching_context": 99138,
+          "unknown_protocol": 106
+        },
+        "by_observed_context": [
+          {
+            "protocol": null,
+            "dst_port_group": null,
+            "benign": 106,
+            "global_fp": 2,
+            "context_fp": 2
+          },
+          {
+            "protocol": 1,
+            "dst_port_group": null,
+            "benign": 142,
+            "global_fp": 22,
+            "context_fp": 22
+          },
+          {
+            "protocol": 6,
+            "dst_port_group": "ftp",
+            "benign": 6,
+            "global_fp": 2,
+            "context_fp": 2
+          },
+          {
+            "protocol": 6,
+            "dst_port_group": "other",
+            "benign": 20210,
+            "global_fp": 21,
+            "context_fp": 49
+          },
+          {
+            "protocol": 6,
+            "dst_port_group": "ssh",
+            "benign": 21,
+            "global_fp": 0,
+            "context_fp": 0
+          },
+          {
+            "protocol": 6,
+            "dst_port_group": "web",
+            "attacks": 24691,
+            "global_tp": 1,
+            "context_tp": 1,
+            "benign": 21782,
+            "global_fp": 313,
+            "context_fp": 178
+          },
+          {
+            "protocol": 17,
+            "dst_port_group": "dns",
+            "benign": 32455,
+            "global_fp": 1,
+            "context_fp": 237
+          },
+          {
+            "protocol": 17,
+            "dst_port_group": "other",
+            "benign": 587,
+            "global_fp": 295,
+            "context_fp": 218
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "dataset": "2018_corrected",
+  "variants": {
+    "history_only": [
+      "prior_flow_count",
+      "unique_dst_ip_count",
+      "unique_dst_port_count"
+    ],
+    "history_with_size": [
+      "prior_flow_count",
+      "unique_dst_ip_count",
+      "unique_dst_port_count",
+      "total_payload_bytes",
+      "total_packets",
+      "duration_us"
+    ]
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "selection": "Compare mean dev Recall then AP with the already saved 11-feature candidate",
+  "status": "Exploratory additional feature ablation after original and first-refinement test inspection; no confirmatory claim",
+  "model": {
+    "n_estimators": 300,
+    "max_samples": 1024
+  },
+  "alpha": 0.01,
+  "min_count": 1000
+}

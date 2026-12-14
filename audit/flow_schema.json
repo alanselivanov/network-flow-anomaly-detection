@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "primary_release": "2018_corrected",
+  "supplementary_release": "2017_corrected",
+  "release_evidence": "datasets.audit.json",
+  "unit_of_analysis": "One bidirectional network flow",
+  "source_fields": {
+    "flow_start_utc": {"column": "Timestamp", "type": "ISO 8601 timestamp", "source_timezone": "UTC"},
+    "flow_id_raw": {"column": "Flow ID", "type": "string", "unique": false},
+    "src_ip": {"column": "Src IP", "type": "IP address"},
+    "dst_ip": {"column": "Dst IP", "type": "IP address"},
+    "src_port": {"column": "Src Port", "type": "integer"},
+    "dst_port": {"column": "Dst Port", "type": "integer"},
+    "protocol": {"column": "Protocol", "type": "integer protocol code"},
+    "label_raw": {"column": "Label", "type": "string"},
+    "attempted_category_raw": {"column": "Attempted Category", "type": "integer"},
+    "duration_us": {"column": "Flow Duration", "type": "integer", "unit": "microsecond"},
+    "fwd_packets": {"column": "Total Fwd Packet", "type": "integer", "unit": "packet"},
+    "bwd_packets": {"column": "Total Bwd packets", "type": "integer", "unit": "packet"},
+    "fwd_payload_bytes": {"column": "Total Length of Fwd Packet", "type": "nonnegative number", "unit": "byte"},
+    "bwd_payload_bytes": {"column": "Total Length of Bwd Packet", "type": "nonnegative number", "unit": "byte"},
+    "flow_iat_mean_us": {"column": "Flow IAT Mean", "type": "number", "unit": "microsecond"},
+    "flow_iat_std_us": {"column": "Flow IAT Std", "type": "number", "unit": "microsecond"},
+    "packet_payload_mean_bytes": {"column": "Packet Length Mean", "type": "number", "unit": "byte"}
+  },
+  "baseline_model_inputs": [
+    "duration_us",
+    "fwd_packets",
+    "bwd_packets",
+    "fwd_payload_bytes",
+    "bwd_payload_bytes",
+    "flow_iat_mean_us",
+    "flow_iat_std_us",
+    "packet_payload_mean_bytes"
+  ],
+  "context": {
+    "primary_hierarchy": [["protocol", "dst_port_group"], ["protocol"], []],
+    "empty_key_means": "global",
+    "port_groups_for_pilot": {
+      "web": [80, 443],
+      "dns": [53],
+      "ssh": [22],
+      "ftp": [20, 21]
+    },
+    "remaining_valid_service_ports": "other",
+    "missing_or_inapplicable_port": "Use the protocol-level or global threshold",
+    "time_of_day": "Optional sensitivity experiment after checking time coverage by capture day"
+  },
+  "optional_derived_inputs": {
+    "payload_bytes_per_second": "Sum forward and backward payload bytes divided by duration in seconds. Undefined when duration is zero.",
+    "packets_per_second": "Sum forward and backward packet counts divided by duration in seconds. Undefined when duration is zero.",
+    "flow_end_proxy_utc": "flow_start_utc plus duration_us. This is the estimated last-packet time, not the export or arrival time.",
+    "history_window_seconds_for_pilot": 60,
+    "history_key": "src_ip within one dataset and uninterrupted capture window",
+    "history_time_rule": "Use only prior completed flows with estimated end times strictly earlier than the current estimated end time and within the lookback window.",
+    "history_features": ["prior_flow_count", "unique_dst_ip_count", "unique_dst_port_count"]
+  },
+  "first_label_policy": {
+    "benign": "Use the trimmed case-insensitive BENIGN label with Attempted Category equal to -1.",
+    "attempted": "Preserve the raw label and category, exclude attempted records from normal training and calibration, and report them as a separate evaluation slice.",
+    "unknown": "Keep unrecognized or missing labels out of labeled evaluation until reconciled."
+  }
+}

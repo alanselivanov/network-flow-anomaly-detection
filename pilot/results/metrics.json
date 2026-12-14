@@ -1,0 +1,94 @@
+{
+  "dataset": "2018_corrected",
+  "evaluation_split": "dev",
+  "sampling": "Lowest MD5 ranks by source_file, source_row and seed, after the eligibility filters",
+  "model_parameters": {
+    "n_estimators": 200,
+    "max_samples": 256,
+    "random_state": 42,
+    "n_jobs": 1
+  },
+  "features": [
+    "duration_us",
+    "fwd_packets",
+    "bwd_packets",
+    "fwd_payload_bytes",
+    "bwd_payload_bytes",
+    "flow_iat_mean_us",
+    "flow_iat_std_us",
+    "packet_payload_mean_bytes"
+  ],
+  "versions": {
+    "numpy": "2.2.6",
+    "sklearn": "1.7.2",
+    "duckdb": "1.4.4"
+  },
+  "samples": {
+    "train": {
+      "rows": 50000,
+      "attack_rows": 0,
+      "capture_days": [
+        "2018-02-14",
+        "2018-02-15"
+      ],
+      "sample_keys_sha256": "8321e113c923e2eaca60b39b3e9dfeade506edb4e858bf63929e3542b5a31864",
+      "source_crc32": {
+        "Wednesday-14-02-2018.csv": "af553b82",
+        "Thursday-15-02-2018.csv": "8aec59d2"
+      }
+    },
+    "calibration": {
+      "rows": 50000,
+      "attack_rows": 0,
+      "capture_days": [
+        "2018-02-20"
+      ],
+      "sample_keys_sha256": "0acf553d8b1e1cac0b0cb1cb9dadce8da503516b545c080aa9ee8aa72e1504e9",
+      "source_crc32": {
+        "Tuesday-20-02-2018.csv": "e0a48bbb"
+      }
+    },
+    "dev": {
+      "rows": 100000,
+      "attack_rows": 24691,
+      "capture_days": [
+        "2018-02-16"
+      ],
+      "sample_keys_sha256": "6c14db9415c6516a39b686823fbdf436c7ae3f529e18a348a1711a924a320ceb",
+      "source_crc32": {
+        "Friday-16-02-2018.csv": "e9afc9aa"
+      }
+    }
+  },
+  "threshold": {
+    "value": 0.7051626615247631,
+    "score": "-IsolationForest.score_samples",
+    "comparison": "score > threshold",
+    "calibration_target_fpr": 0.01,
+    "calibration_alerts": 500,
+    "calibration_fpr": 0.01,
+    "calibration_ties_at_threshold": 1
+  },
+  "dev": {
+    "confusion": {
+      "tn": 74657,
+      "fp": 652,
+      "fn": 24691,
+      "tp": 0
+    },
+    "fpr": 0.008657663758647705,
+    "recall": 0.0,
+    "precision": 0.0,
+    "f1": 0.0,
+    "roc_auc": 0.6892188208449533,
+    "average_precision": 0.3144296415838106,
+    "attack_prevalence": 0.24691,
+    "by_attack_type": {
+      "DoS Hulk": {
+        "rows": 24691,
+        "detected": 0,
+        "recall": 0.0
+      }
+    }
+  }
+}

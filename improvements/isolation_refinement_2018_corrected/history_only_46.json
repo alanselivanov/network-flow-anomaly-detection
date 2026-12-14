@@ -1,0 +1,107 @@
+{
+  "seed": 46,
+  "variant": "history_only",
+  "global": {
+    "confusion": {
+      "tn": 74817,
+      "fp": 492,
+      "fn": 1,
+      "tp": 24690
+    },
+    "fpr": 0.0065330836951758755,
+    "recall": 0.9999594994127415,
+    "precision": 0.9804622349297117,
+    "f1": 0.9901148918252362,
+    "roc_auc": 0.9999897639335592,
+    "average_precision": 0.9999820857920941,
+    "attack_prevalence": 0.24691,
+    "by_attack_type": {
+      "DoS Hulk": {
+        "rows": 24691,
+        "detected": 24690,
+        "recall": 0.9999594994127415
+      }
+    },
+    "pr_auc_trapezoid": 0.9999820987777105,
+    "accuracy": 0.99507
+  },
+  "calibration": {
+    "global_alerts": 499,
+    "unadjusted_context_alerts": 502,
+    "context_alerts": 499,
+    "offset": 0.00015167881957833806,
+    "scope_counts": {
+      "global": 248,
+      "protocol": 614,
+      "protocol_port": 99138
+    },
+    "threshold_table": [
+      {
+        "protocol": null,
+        "dst_port_group": null,
+        "calibration_rows": 50000,
+        "value": 0.6022791740193856
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": null,
+        "calibration_rows": 27757,
+        "value": 0.605462442729725
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": "other",
+        "calibration_rows": 13271,
+        "value": 0.626643122894716
+      },
+      {
+        "protocol": 17,
+        "dst_port_group": null,
+        "calibration_rows": 22079,
+        "value": 0.5964162446923592
+      },
+      {
+        "protocol": 17,
+        "dst_port_group": "dns",
+        "calibration_rows": 21647,
+        "value": 0.5964162446923592
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": "web",
+        "calibration_rows": 14462,
+        "value": 0.5970046236826207
+      },
+      {
+        "protocol": 17,
+        "dst_port_group": "other",
+        "calibration_rows": 431,
+        "value": null
+      },
+      {
+        "protocol": 1,
+        "dst_port_group": null,
+        "calibration_rows": 81,
+        "value": null
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": "ssh",
+        "calibration_rows": 21,
+        "value": null
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": "ftp",
+        "calibration_rows": 3,
+        "value": null
+      },
+      {
+        "protocol": 17,
+        "dst_port_group": "web",
+        "calibration_rows": 1,
+        "value": null
+      }
+    ]
+  }
+}

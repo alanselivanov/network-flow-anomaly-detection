@@ -1,0 +1,578 @@
+[
+  {
+    "scope": "global",
+    "protocol": null,
+    "dst_port_group": null,
+    "calibration_rows": 50000,
+    "features": {
+      "duration_us": {
+        "feature": "duration_us",
+        "value": 100902.0,
+        "p05": 291.0,
+        "median": 100902.0,
+        "p95": 116368171.19999999,
+        "direction": "within"
+      },
+      "fwd_packets": {
+        "feature": "fwd_packets",
+        "value": 3.0,
+        "p05": 1.0,
+        "median": 3.0,
+        "p95": 18.0,
+        "direction": "within"
+      },
+      "bwd_packets": {
+        "feature": "bwd_packets",
+        "value": 2.0,
+        "p05": 1.0,
+        "median": 2.0,
+        "p95": 18.0,
+        "direction": "within"
+      },
+      "fwd_payload_bytes": {
+        "feature": "fwd_payload_bytes",
+        "value": 77.5,
+        "p05": 0.0,
+        "median": 77.5,
+        "p95": 1460.0,
+        "direction": "within"
+      },
+      "bwd_payload_bytes": {
+        "feature": "bwd_payload_bytes",
+        "value": 174.0,
+        "p05": 0.0,
+        "median": 174.0,
+        "p95": 5606.0,
+        "direction": "within"
+      },
+      "flow_iat_mean_us": {
+        "feature": "flow_iat_mean_us",
+        "value": 28589.7998046875,
+        "p05": 257.0,
+        "median": 28589.7998046875,
+        "p95": 4507393.075,
+        "direction": "within"
+      },
+      "flow_iat_std_us": {
+        "feature": "flow_iat_std_us",
+        "value": 30042.162109375,
+        "p05": 0.0,
+        "median": 30042.162109375,
+        "p95": 15777961.899999961,
+        "direction": "within"
+      },
+      "packet_payload_mean_bytes": {
+        "feature": "packet_payload_mean_bytes",
+        "value": 72.0,
+        "p05": 0.0,
+        "median": 72.0,
+        "p95": 268.0518936157223,
+        "direction": "within"
+      },
+      "prior_flow_count": {
+        "feature": "prior_flow_count",
+        "value": 37.0,
+        "p05": 1.0,
+        "median": 37.0,
+        "p95": 243.0,
+        "direction": "within"
+      },
+      "unique_dst_ip_count": {
+        "feature": "unique_dst_ip_count",
+        "value": 7.0,
+        "p05": 1.0,
+        "median": 7.0,
+        "p95": 113.0,
+        "direction": "within"
+      },
+      "unique_dst_port_count": {
+        "feature": "unique_dst_port_count",
+        "value": 2.0,
+        "p05": 1.0,
+        "median": 2.0,
+        "p95": 4.0,
+        "direction": "within"
+      }
+    }
+  },
+  {
+    "scope": "protocol",
+    "protocol": 6,
+    "dst_port_group": null,
+    "calibration_rows": 27757,
+    "features": {
+      "duration_us": {
+        "feature": "duration_us",
+        "value": 2666758.0,
+        "p05": 1249.8000000000002,
+        "median": 2666758.0,
+        "p95": 117471804.8,
+        "direction": "within"
+      },
+      "fwd_packets": {
+        "feature": "fwd_packets",
+        "value": 8.0,
+        "p05": 3.0,
+        "median": 8.0,
+        "p95": 22.0,
+        "direction": "within"
+      },
+      "bwd_packets": {
+        "feature": "bwd_packets",
+        "value": 7.0,
+        "p05": 1.0,
+        "median": 7.0,
+        "p95": 23.0,
+        "direction": "within"
+      },
+      "fwd_payload_bytes": {
+        "feature": "fwd_payload_bytes",
+        "value": 749.0,
+        "p05": 0.0,
+        "median": 749.0,
+        "p95": 1959.0,
+        "direction": "within"
+      },
+      "bwd_payload_bytes": {
+        "feature": "bwd_payload_bytes",
+        "value": 1581.0,
+        "p05": 0.0,
+        "median": 1581.0,
+        "p95": 7684.0,
+        "direction": "within"
+      },
+      "flow_iat_mean_us": {
+        "feature": "flow_iat_mean_us",
+        "value": 172423.171875,
+        "p05": 139.20000610351565,
+        "median": 172423.171875,
+        "p95": 6000670.1,
+        "direction": "within"
+      },
+      "flow_iat_std_us": {
+        "feature": "flow_iat_std_us",
+        "value": 256511.78125,
+        "p05": 84.70779724121094,
+        "median": 256511.78125,
+        "p95": 17113542.4,
+        "direction": "within"
+      },
+      "packet_payload_mean_bytes": {
+        "feature": "packet_payload_mean_bytes",
+        "value": 143.63157653808594,
+        "p05": 0.0,
+        "median": 143.63157653808594,
+        "p95": 350.18916015624774,
+        "direction": "within"
+      },
+      "prior_flow_count": {
+        "feature": "prior_flow_count",
+        "value": 28.0,
+        "p05": 0.0,
+        "median": 28.0,
+        "p95": 262.0,
+        "direction": "within"
+      },
+      "unique_dst_ip_count": {
+        "feature": "unique_dst_ip_count",
+        "value": 11.0,
+        "p05": 0.0,
+        "median": 11.0,
+        "p95": 176.0,
+        "direction": "within"
+      },
+      "unique_dst_port_count": {
+        "feature": "unique_dst_port_count",
+        "value": 1.0,
+        "p05": 0.0,
+        "median": 1.0,
+        "p95": 3.0,
+        "direction": "within"
+      }
+    }
+  },
+  {
+    "scope": "protocol_port",
+    "protocol": 6,
+    "dst_port_group": "other",
+    "calibration_rows": 13271,
+    "features": {
+      "duration_us": {
+        "feature": "duration_us",
+        "value": 2130248.0,
+        "p05": 159942.5,
+        "median": 2130248.0,
+        "p95": 35256120.0,
+        "direction": "within"
+      },
+      "fwd_packets": {
+        "feature": "fwd_packets",
+        "value": 8.0,
+        "p05": 3.0,
+        "median": 8.0,
+        "p95": 12.0,
+        "direction": "within"
+      },
+      "bwd_packets": {
+        "feature": "bwd_packets",
+        "value": 7.0,
+        "p05": 3.0,
+        "median": 7.0,
+        "p95": 11.0,
+        "direction": "within"
+      },
+      "fwd_payload_bytes": {
+        "feature": "fwd_payload_bytes",
+        "value": 1128.0,
+        "p05": 0.0,
+        "median": 1128.0,
+        "p95": 1460.0,
+        "direction": "within"
+      },
+      "bwd_payload_bytes": {
+        "feature": "bwd_payload_bytes",
+        "value": 1581.0,
+        "p05": 0.0,
+        "median": 1581.0,
+        "p95": 1893.0,
+        "direction": "within"
+      },
+      "flow_iat_mean_us": {
+        "feature": "flow_iat_mean_us",
+        "value": 147098.3125,
+        "p05": 31690.5,
+        "median": 147098.3125,
+        "p95": 3604291.875,
+        "direction": "within"
+      },
+      "flow_iat_std_us": {
+        "feature": "flow_iat_std_us",
+        "value": 246833.6875,
+        "p05": 48225.68359375,
+        "median": 246833.6875,
+        "p95": 6791238.75,
+        "direction": "within"
+      },
+      "packet_payload_mean_bytes": {
+        "feature": "packet_payload_mean_bytes",
+        "value": 153.7894744873047,
+        "p05": 0.0,
+        "median": 153.7894744873047,
+        "p95": 187.22222900390625,
+        "direction": "within"
+      },
+      "prior_flow_count": {
+        "feature": "prior_flow_count",
+        "value": 28.0,
+        "p05": 0.0,
+        "median": 28.0,
+        "p95": 297.0,
+        "direction": "within"
+      },
+      "unique_dst_ip_count": {
+        "feature": "unique_dst_ip_count",
+        "value": 18.0,
+        "p05": 0.0,
+        "median": 18.0,
+        "p95": 248.0,
+        "direction": "within"
+      },
+      "unique_dst_port_count": {
+        "feature": "unique_dst_port_count",
+        "value": 1.0,
+        "p05": 0.0,
+        "median": 1.0,
+        "p95": 1.0,
+        "direction": "within"
+      }
+    }
+  },
+  {
+    "scope": "protocol",
+    "protocol": 17,
+    "dst_port_group": null,
+    "calibration_rows": 22079,
+    "features": {
+      "duration_us": {
+        "feature": "duration_us",
+        "value": 1114.0,
+        "p05": 263.0,
+        "median": 1114.0,
+        "p95": 148274.19999999998,
+        "direction": "within"
+      },
+      "fwd_packets": {
+        "feature": "fwd_packets",
+        "value": 1.0,
+        "p05": 1.0,
+        "median": 1.0,
+        "p95": 2.0,
+        "direction": "within"
+      },
+      "bwd_packets": {
+        "feature": "bwd_packets",
+        "value": 1.0,
+        "p05": 1.0,
+        "median": 1.0,
+        "p95": 2.0,
+        "direction": "within"
+      },
+      "fwd_payload_bytes": {
+        "feature": "fwd_payload_bytes",
+        "value": 42.0,
+        "p05": 30.0,
+        "median": 42.0,
+        "p95": 86.0,
+        "direction": "within"
+      },
+      "bwd_payload_bytes": {
+        "feature": "bwd_payload_bytes",
+        "value": 99.0,
+        "p05": 49.0,
+        "median": 99.0,
+        "p95": 264.0,
+        "direction": "within"
+      },
+      "flow_iat_mean_us": {
+        "feature": "flow_iat_mean_us",
+        "value": 1114.0,
+        "p05": 263.0,
+        "median": 1114.0,
+        "p95": 65131.89999999994,
+        "direction": "within"
+      },
+      "flow_iat_std_us": {
+        "feature": "flow_iat_std_us",
+        "value": 0.0,
+        "p05": 0.0,
+        "median": 0.0,
+        "p95": 45043.860546874894,
+        "direction": "within"
+      },
+      "packet_payload_mean_bytes": {
+        "feature": "packet_payload_mean_bytes",
+        "value": 65.0,
+        "p05": 41.0,
+        "median": 65.0,
+        "p95": 121.0,
+        "direction": "within"
+      },
+      "prior_flow_count": {
+        "feature": "prior_flow_count",
+        "value": 50.0,
+        "p05": 5.0,
+        "median": 50.0,
+        "p95": 227.09999999999854,
+        "direction": "within"
+      },
+      "unique_dst_ip_count": {
+        "feature": "unique_dst_ip_count",
+        "value": 6.0,
+        "p05": 1.0,
+        "median": 6.0,
+        "p95": 26.0,
+        "direction": "within"
+      },
+      "unique_dst_port_count": {
+        "feature": "unique_dst_port_count",
+        "value": 3.0,
+        "p05": 1.0,
+        "median": 3.0,
+        "p95": 4.0,
+        "direction": "within"
+      }
+    }
+  },
+  {
+    "scope": "protocol_port",
+    "protocol": 17,
+    "dst_port_group": "dns",
+    "calibration_rows": 21647,
+    "features": {
+      "duration_us": {
+        "feature": "duration_us",
+        "value": 1091.0,
+        "p05": 263.0,
+        "median": 1091.0,
+        "p95": 113061.50000000013,
+        "direction": "within"
+      },
+      "fwd_packets": {
+        "feature": "fwd_packets",
+        "value": 1.0,
+        "p05": 1.0,
+        "median": 1.0,
+        "p95": 2.0,
+        "direction": "within"
+      },
+      "bwd_packets": {
+        "feature": "bwd_packets",
+        "value": 1.0,
+        "p05": 1.0,
+        "median": 1.0,
+        "p95": 2.0,
+        "direction": "within"
+      },
+      "fwd_payload_bytes": {
+        "feature": "fwd_payload_bytes",
+        "value": 42.0,
+        "p05": 30.0,
+        "median": 42.0,
+        "p95": 85.0,
+        "direction": "within"
+      },
+      "bwd_payload_bytes": {
+        "feature": "bwd_payload_bytes",
+        "value": 100.0,
+        "p05": 51.0,
+        "median": 100.0,
+        "p95": 262.0,
+        "direction": "within"
+      },
+      "flow_iat_mean_us": {
+        "feature": "flow_iat_mean_us",
+        "value": 1091.0,
+        "p05": 263.0,
+        "median": 1091.0,
+        "p95": 47658.30000000005,
+        "direction": "within"
+      },
+      "flow_iat_std_us": {
+        "feature": "flow_iat_std_us",
+        "value": 0.0,
+        "p05": 0.0,
+        "median": 0.0,
+        "p95": 43696.357421875065,
+        "direction": "within"
+      },
+      "packet_payload_mean_bytes": {
+        "feature": "packet_payload_mean_bytes",
+        "value": 65.0,
+        "p05": 42.0,
+        "median": 65.0,
+        "p95": 119.0,
+        "direction": "within"
+      },
+      "prior_flow_count": {
+        "feature": "prior_flow_count",
+        "value": 51.0,
+        "p05": 6.0,
+        "median": 51.0,
+        "p95": 227.0,
+        "direction": "within"
+      },
+      "unique_dst_ip_count": {
+        "feature": "unique_dst_ip_count",
+        "value": 6.0,
+        "p05": 1.0,
+        "median": 6.0,
+        "p95": 25.0,
+        "direction": "within"
+      },
+      "unique_dst_port_count": {
+        "feature": "unique_dst_port_count",
+        "value": 3.0,
+        "p05": 1.0,
+        "median": 3.0,
+        "p95": 4.0,
+        "direction": "within"
+      }
+    }
+  },
+  {
+    "scope": "protocol_port",
+    "protocol": 6,
+    "dst_port_group": "web",
+    "calibration_rows": 14462,
+    "features": {
+      "duration_us": {
+        "feature": "duration_us",
+        "value": 15057759.0,
+        "p05": 1065.0,
+        "median": 15057759.0,
+        "p95": 118231894.0,
+        "direction": "within"
+      },
+      "fwd_packets": {
+        "feature": "fwd_packets",
+        "value": 9.0,
+        "p05": 2.0,
+        "median": 9.0,
+        "p95": 27.0,
+        "direction": "within"
+      },
+      "bwd_packets": {
+        "feature": "bwd_packets",
+        "value": 9.0,
+        "p05": 1.0,
+        "median": 9.0,
+        "p95": 36.0,
+        "direction": "within"
+      },
+      "fwd_payload_bytes": {
+        "feature": "fwd_payload_bytes",
+        "value": 444.0,
+        "p05": 0.0,
+        "median": 444.0,
+        "p95": 3343.399999999987,
+        "direction": "within"
+      },
+      "bwd_payload_bytes": {
+        "feature": "bwd_payload_bytes",
+        "value": 864.0,
+        "p05": 0.0,
+        "median": 864.0,
+        "p95": 21274.399999999987,
+        "direction": "within"
+      },
+      "flow_iat_mean_us": {
+        "feature": "flow_iat_mean_us",
+        "value": 843943.6875,
+        "p05": 118.33333587646484,
+        "median": 843943.6875,
+        "p95": 6001480.9,
+        "direction": "within"
+      },
+      "flow_iat_std_us": {
+        "feature": "flow_iat_std_us",
+        "value": 2359606.125,
+        "p05": 74.04003524780273,
+        "median": 2359606.125,
+        "p95": 17198766.1,
+        "direction": "within"
+      },
+      "packet_payload_mean_bytes": {
+        "feature": "packet_payload_mean_bytes",
+        "value": 81.22856903076172,
+        "p05": 0.0,
+        "median": 81.22856903076172,
+        "p95": 498.40669403076134,
+        "direction": "within"
+      },
+      "prior_flow_count": {
+        "feature": "prior_flow_count",
+        "value": 28.0,
+        "p05": 1.0,
+        "median": 28.0,
+        "p95": 234.0,
+        "direction": "within"
+      },
+      "unique_dst_ip_count": {
+        "feature": "unique_dst_ip_count",
+        "value": 10.0,
+        "p05": 1.0,
+        "median": 10.0,
+        "p95": 43.0,
+        "direction": "within"
+      },
+      "unique_dst_port_count": {
+        "feature": "unique_dst_port_count",
+        "value": 3.0,
+        "p05": 1.0,
+        "median": 3.0,
+        "p95": 4.0,
+        "direction": "within"
+      }
+    }
+  }
+]

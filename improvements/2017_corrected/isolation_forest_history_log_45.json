@@ -1,0 +1,142 @@
+{
+  "seed": 45,
+  "training": {},
+  "global": {
+    "confusion": {
+      "tn": 96852,
+      "fp": 1064,
+      "fn": 2084,
+      "tp": 0
+    },
+    "fpr": 0.010866456963111238,
+    "recall": 0.0,
+    "precision": 0.0,
+    "f1": 0.0,
+    "roc_auc": 0.9387914287298157,
+    "average_precision": 0.13965221811049852,
+    "attack_prevalence": 0.02084,
+    "by_attack_type": {
+      "FTP-Patator": {
+        "rows": 1194,
+        "detected": 0,
+        "recall": 0.0
+      },
+      "SSH-Patator": {
+        "rows": 890,
+        "detected": 0,
+        "recall": 0.0
+      }
+    },
+    "pr_auc_trapezoid": 0.1389892668567455,
+    "accuracy": 0.96852
+  },
+  "context": {
+    "confusion": {
+      "tn": 96937,
+      "fp": 979,
+      "fn": 2084,
+      "tp": 0
+    },
+    "fpr": 0.009998365946321336,
+    "recall": 0.0,
+    "precision": 0.0,
+    "f1": 0.0,
+    "roc_auc": 0.9387914287298157,
+    "average_precision": 0.13965221811049852,
+    "attack_prevalence": 0.02084,
+    "by_attack_type": {
+      "FTP-Patator": {
+        "rows": 1194,
+        "detected": 0,
+        "recall": 0.0
+      },
+      "SSH-Patator": {
+        "rows": 890,
+        "detected": 0,
+        "recall": 0.0
+      }
+    },
+    "pr_auc_trapezoid": 0.1389892668567455,
+    "accuracy": 0.96937
+  },
+  "calibration": {
+    "global_alerts": 500,
+    "unadjusted_context_alerts": 593,
+    "context_alerts": 500,
+    "offset": 0.0037742500314335015,
+    "scope_counts": {
+      "global": 135,
+      "protocol": 3636,
+      "protocol_port": 96229
+    },
+    "threshold_table": [
+      {
+        "protocol": null,
+        "dst_port_group": null,
+        "calibration_rows": 50000,
+        "value": 0.6401046753531545
+      },
+      {
+        "protocol": 17,
+        "dst_port_group": null,
+        "calibration_rows": 31805,
+        "value": 0.5945847829473488
+      },
+      {
+        "protocol": 17,
+        "dst_port_group": "dns",
+        "calibration_rows": 30646,
+        "value": 0.511944091102112
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": null,
+        "calibration_rows": 18134,
+        "value": 0.6479780877383988
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": "web",
+        "calibration_rows": 17332,
+        "value": 0.6372806715898169
+      },
+      {
+        "protocol": 17,
+        "dst_port_group": "other",
+        "calibration_rows": 1158,
+        "value": 0.7094931355802726
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": "other",
+        "calibration_rows": 528,
+        "value": null
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": "ssh",
+        "calibration_rows": 192,
+        "value": null
+      },
+      {
+        "protocol": 1,
+        "dst_port_group": null,
+        "calibration_rows": 6,
+        "value": null
+      },
+      {
+        "protocol": 6,
+        "dst_port_group": "ftp",
+        "calibration_rows": 82,
+        "value": null
+      },
+      {
+        "protocol": 17,
+        "dst_port_group": "web",
+        "calibration_rows": 1,
+        "value": null
+      }
+    ]
+  },
+  "elapsed_seconds": 5.591348499998276
+}
